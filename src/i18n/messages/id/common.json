@@ -21,6 +21,17 @@
     "cart": {
       "one": "Keranjang, {count} item",
       "other": "Keranjang, {count} item"
+    },
+    "quote": {
+      "one": "Penawaran, {count} produk",
+      "other": "Penawaran, {count} produk",
+      "title": "Penawaran",
+      "empty": "Belum ada produk di penawaran Anda.",
+      "browse": "Lihat Merchandise",
+      "total": "Estimasi Total",
+      "request": "Minta Penawaran",
+      "remove": "Hapus {name}",
+      "close": "Tutup"
     }
   },
   "language": {

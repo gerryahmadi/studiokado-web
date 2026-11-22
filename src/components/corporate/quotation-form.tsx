@@ -4,6 +4,7 @@ import { ArrowLeft, X } from "lucide-react";
 import Link from "next/link";
 import { useActionState, useEffect } from "react";
 import { QuantityStepper } from "@/components/shared/quantity-stepper";
+import { DatePicker } from "@/components/ui/date-picker";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
@@ -105,9 +106,8 @@ export function QuotationForm({ defaults }: { defaults: { name: string; company_
 
           <fieldset className="flex flex-col gap-2.5">
             <legend className="mb-2 font-heading text-xl">Preferred Delivery Date</legend>
-            <Input
+            <DatePicker
               name="request_date"
-              type="date"
               required
               min={tomorrow()}
               defaultValue={value("request_date")}

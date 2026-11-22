@@ -21,6 +21,17 @@
     "cart": {
       "one": "Cart, {count} item",
       "other": "Cart, {count} items"
+    },
+    "quote": {
+      "one": "Quotation, {count} product",
+      "other": "Quotation, {count} products",
+      "title": "Quotation",
+      "empty": "No products in your quotation yet.",
+      "browse": "Browse Merchandise",
+      "total": "Estimated Total",
+      "request": "Request Quotation",
+      "remove": "Remove {name}",
+      "close": "Close"
     }
   },
   "language": {

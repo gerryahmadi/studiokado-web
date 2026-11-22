@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ChevronDown, User } from "lucide-react";
+import { User } from "lucide-react";
 import { getDictionary, getLocale } from "@/i18n/server";
 import { CartButton } from "./cart-button";
 import { CurrencySelector } from "./currency-selector";
@@ -10,7 +10,7 @@ import { LanguageSwitcher } from "./language-switcher";
 const links = [
   { key: "quickHampers", href: "/quick-hampers" },
   { key: "createHampers", href: "/create-hampers/package" },
-  { key: "corporateHampers", href: "/corporate-gift", chevron: true },
+  { key: "corporateHampers", href: "/corporate-gift" },
   { key: "journal", href: "/journal" },
   { key: "faqs", href: "/faqs" },
   { key: "trackOrder", href: "/tracking-order" },
@@ -40,7 +40,6 @@ export async function Navbar() {
             <li key={l.key}>
               <Link href={l.href} className="flex items-center gap-1 whitespace-nowrap transition-colors hover:text-aloeswood">
                 {t[l.key]}
-                {"chevron" in l && <ChevronDown className="size-3.5 text-neutral-500" />}
               </Link>
             </li>
           ))}
@@ -48,7 +47,7 @@ export async function Navbar() {
 
         <div className="flex items-center gap-1">
           <CurrencySelector label={t.currency} />
-          <CartButton labels={t.cart} />
+          <CartButton labels={t.cart} quoteLabels={t.quote} />
           {/* Guests are sent on to /login by the account pages. */}
           <Link href="/my-account" aria-label={t.account} className="grid size-12 place-items-center">
             <User className="size-6" strokeWidth={1.3} />

@@ -84,7 +84,7 @@ export default async function ProductPage({ params }: PageProps<"/[lang]/p/[slug
                 <div className="flex flex-col gap-2.5">
                   <div className="flex items-center gap-5">
                     <h1 className="flex-1 font-heading text-4xl">{p.name}</h1>
-                    <FavoriteButton />
+                    <FavoriteButton productId={p.id} />
                   </div>
                   {p.height || p.width ? (
                     <div className="flex items-center gap-6 text-sm text-neutral-600">

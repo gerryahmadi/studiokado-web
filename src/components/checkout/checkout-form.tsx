@@ -5,6 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useActionState, useState } from "react";
 import { VoucherBox } from "@/components/shared/voucher-box";
+import { DatePicker } from "@/components/ui/date-picker";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { useI18n } from "@/i18n/client";
@@ -129,9 +130,8 @@ export function CheckoutForm({ cart, initialMode = "single" }: { cart: Cart; ini
       >
         <Card title={t.shippingDate.title}>
           <Field label={t.shippingDate.label} id="delivery-date" error={err("delivery_date")}>
-            <Input
+            <DatePicker
               id="delivery-date"
-              type="date"
               name="delivery_date"
               min={cart.min_delivery_date}
               required

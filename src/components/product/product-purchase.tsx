@@ -1,22 +1,54 @@
 "use client";
 
 import { Heart, Minus, Plus } from "lucide-react";
-import { useState } from "react";
+import { useRouter } from "next/navigation";
+import { useEffect, useState, useTransition } from "react";
 import { useI18n } from "@/i18n/client";
 import { format as fill } from "@/i18n/format";
 import { useCurrency } from "@/lib/currency-store";
+import { setWishlisted, wishlistStatus, type WishlistState } from "@/lib/wishlist-actions";
 import { PRODUCT_FORM_ID } from "./card-options";
 
-export function FavoriteButton() {
+// Saved to the customer's wishlist (lib/wishlist-actions). Guests are sent to /login and back here.
+export function FavoriteButton({ productId }: { productId: number }) {
   const [on, setOn] = useState(false);
+  const [pending, startTransition] = useTransition();
+  const router = useRouter();
   const { t } = useI18n();
+
+  useEffect(() => {
+    let active = true;
+    wishlistStatus(productId)
+      .then((state) => {
+        if (active && state.status === "ok") setOn(state.wishlisted);
+      })
+      .catch(() => {});
+    return () => {
+      active = false;
+    };
+  }, [productId]);
+
+  const toggle = () => {
+    const next = !on;
+    setOn(next); // Optimistic; reverted below if Laravel rejects it.
+    startTransition(async () => {
+      const state = await setWishlisted(productId, next).catch((): WishlistState => ({ status: "error" }));
+      if (state.status === "ok") return setOn(state.wishlisted);
+      setOn(!next);
+      if (state.status === "signed-out") {
+        router.push(`/login?next=${encodeURIComponent(window.location.pathname + window.location.search)}`);
+      }
+    });
+  };
+
   return (
     <button
       type="button"
-      onClick={() => setOn((v) => !v)}
+      onClick={toggle}
+      disabled={pending}
       aria-pressed={on}
       aria-label={t.product.favorite}
-      className="grid size-8 place-items-center"
+      className="grid size-8 cursor-pointer place-items-center disabled:cursor-wait"
     >
       <Heart className={`size-6 ${on ? "fill-[#b10000] text-[#b10000]" : ""}`} strokeWidth={1.5} />
     </button>

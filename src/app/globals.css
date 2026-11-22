@@ -135,6 +135,14 @@
   html {
     @apply font-sans;
   }
+  /* Tailwind v4 dropped the pointer cursor on buttons; restore it site-wide. */
+  button:not(:disabled),
+  [role="button"]:not([aria-disabled="true"]),
+  summary,
+  label[for],
+  select:not(:disabled) {
+    cursor: pointer;
+  }
 }
 /* Infinite horizontal ticker (logo strips). The track holds the items twice. */
 @keyframes marquee {

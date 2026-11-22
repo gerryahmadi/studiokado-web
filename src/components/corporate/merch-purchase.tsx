@@ -11,7 +11,7 @@ import { addToQuote, useQuoteItems } from "@/lib/quote-store";
 export function MerchFavorite() {
   const [on, setOn] = useState(false);
   return (
-    <button type="button" onClick={() => setOn((v) => !v)} aria-pressed={on} aria-label="Add to favorites" className="grid size-8 place-items-center">
+    <button type="button" onClick={() => setOn((v) => !v)} aria-pressed={on} aria-label="Add to favorites" className="grid size-8 cursor-pointer place-items-center">
       <Heart className={`size-6 ${on ? "fill-[#b10000] text-[#b10000]" : ""}`} strokeWidth={1.5} />
     </button>
   );

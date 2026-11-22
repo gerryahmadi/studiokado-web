@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useActionState, useState } from "react";
 import { WordReveal } from "@/components/shared/reveal";
+import { DatePicker } from "@/components/ui/date-picker";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import {
@@ -155,10 +156,9 @@ export function InquiryForm({ t }: { t: Dictionary["inquiry"] }) {
             <FieldError message={error("occasion")} />
           </Field>
           <Field label={t.fields.deliveryDate} htmlFor="delivery_date">
-            <Input
+            <DatePicker
               id="delivery_date"
               name="delivery_date"
-              type="date"
               min={today()}
               defaultValue={typed("delivery_date")}
               className={fieldClass}

@@ -1,13 +1,26 @@
 "use client";
 
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { plural } from "@/i18n/format";
 import { CART_UPDATED_EVENT } from "@/lib/cart";
+import { useQuoteItems } from "@/lib/quote-store";
+import { QuoteAside, type QuoteLabels } from "./quote-aside";
 
-// Mirrors "Cart Button" in the Framer navbar: 48px button, 20x18 bag icon at (14,15) and an 18px
-// "Cart Counter" badge at (7,23), hidden when the cart is empty.
-export function CartButton({ labels }: { labels: { one: string; other: string } }) {
+type CountLabels = { one: string; other: string };
+
+// Corporate pages (the "Corporate Hampers" menu): the cart button shows the quotation list instead
+// of the shop cart, and opens it in a right-side drawer rather than going to /cart.
+const QUOTE_ROUTES = ["/corporate-gift", "/corporate-merchandise"];
+const isQuoteRoute = (path: string) => QUOTE_ROUTES.some((r) => path === r || path.startsWith(`${r}/`));
+
+export function CartButton({ labels, quoteLabels }: { labels: CountLabels; quoteLabels: CountLabels & QuoteLabels }) {
+  const pathname = usePathname();
+  return isQuoteRoute(pathname) ? <QuoteButton labels={quoteLabels} /> : <ShopCartButton labels={labels} />;
+}
+
+function ShopCartButton({ labels }: { labels: CountLabels }) {
   const [count, setCount] = useState(0);
 
   useEffect(() => {
@@ -27,6 +40,36 @@ export function CartButton({ labels }: { labels: { one: string; other: string } 
 
   return (
     <Link href="/cart" aria-label={plural(labels, count)} className="relative size-12">
+      <BagIcon count={count} />
+    </Link>
+  );
+}
+
+function QuoteButton({ labels }: { labels: CountLabels & QuoteLabels }) {
+  const items = useQuoteItems();
+  const [open, setOpen] = useState(false);
+
+  return (
+    <>
+      <button
+        type="button"
+        onClick={() => setOpen(true)}
+        aria-label={plural(labels, items.length)}
+        aria-haspopup="dialog"
+        className="relative size-12"
+      >
+        <BagIcon count={items.length} />
+      </button>
+      <QuoteAside open={open} onOpenChange={setOpen} items={items} labels={labels} />
+    </>
+  );
+}
+
+// Mirrors "Cart Button" in the Framer navbar: 48px button, 20x18 bag icon at (14,15) and an 18px
+// "Cart Counter" badge at (7,23), hidden when empty.
+function BagIcon({ count }: { count: number }) {
+  return (
+    <>
       <svg
         viewBox="0 0 20 18"
         aria-hidden="true"
@@ -49,6 +92,6 @@ export function CartButton({ labels }: { labels: { one: string; other: string } 
           {count > 99 ? "99+" : count}
         </span>
       )}
-    </Link>
+    </>
   );
 }
