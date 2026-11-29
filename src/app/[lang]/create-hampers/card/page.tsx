@@ -14,7 +14,7 @@ export default async function CardPage() {
 
   return (
     <SiteShell footer={false}>
-      <div className="min-h-screen bg-white px-6 pb-[180px] pt-[160px] md:px-[60px]">
+      <div className="min-h-screen bg-white px-6 pb-[180px] pt-[calc(var(--top-bar-h)+123px)] md:px-[60px]">
         <CardStep cards={cards} />
       </div>
     </SiteShell>

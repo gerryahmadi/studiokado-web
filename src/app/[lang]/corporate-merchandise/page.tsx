@@ -21,7 +21,7 @@ export default async function CorporateMerchandisePage({ searchParams }: PagePro
   return (
     <SiteShell>
       <div className="bg-white px-5">
-        <div className="mx-auto flex max-w-[1380px] flex-col gap-8 px-0 pb-12 pt-[160px] md:px-[50px]">
+        <div className="mx-auto flex max-w-[1380px] flex-col gap-8 px-0 pb-12 pt-[calc(var(--top-bar-h)+123px)] md:px-[50px]">
           <Breadcrumb
             items={[
               { label: "Home", href: "/corporate-gift" },

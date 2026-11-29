@@ -54,7 +54,7 @@ export function TocRail({ items, children }: { items: TocItem[]; children?: Reac
   const active = useActiveHeading(items);
 
   return (
-    <aside aria-label={t.tocTitle} className="sticky top-[136px] flex max-h-[calc(100vh-160px)] flex-col">
+    <aside aria-label={t.tocTitle} className="sticky top-[calc(var(--top-bar-h)+99px)] flex max-h-[calc(100vh-123px-var(--top-bar-h))] flex-col">
       <div className="mb-3 flex items-baseline justify-between gap-2 border-b border-bistre/15 pb-3 text-xs">
         <span className="font-semibold">{t.tocTitle}</span>
         <span className="text-bistre/70 tabular-nums">{format(t.tocRead, { percent })}</span>

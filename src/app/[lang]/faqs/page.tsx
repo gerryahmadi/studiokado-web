@@ -28,7 +28,7 @@ export default async function FaqsPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd(groups)).replace(/</g, "\\u003c") }}
       />
-      <div className="bg-[#fffef5] px-6 pb-[150px] pt-[150px] md:px-[60px]">
+      <div className="bg-[#fffef5] px-6 pb-[150px] pt-[calc(var(--top-bar-h)+113px)] md:px-[60px]">
         <div className="mx-auto flex max-w-[900px] flex-col gap-14">
           <header className="flex flex-col items-center gap-4 text-center">
             <SectionLabel className="normal-case">{t.label}</SectionLabel>

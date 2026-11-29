@@ -65,7 +65,7 @@ export function QuotationForm({ defaults }: { defaults: { name: string; company_
   }
 
   return (
-    <div className="mx-auto flex max-w-[90%] flex-col gap-10 pb-20 pt-[160px]">
+    <div className="mx-auto flex max-w-[90%] flex-col gap-10 pb-20 pt-[calc(var(--top-bar-h)+123px)]">
       <Link href={q.backHref} className="flex w-fit items-center gap-2 text-base">
         <ArrowLeft className="size-[27px] text-aloeswood" strokeWidth={1.5} />
         {q.backLabel}

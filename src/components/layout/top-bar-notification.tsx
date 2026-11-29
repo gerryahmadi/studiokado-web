@@ -1,18 +1,28 @@
 import Link from "next/link";
-import { getDictionary } from "@/i18n/server";
-import { topBarNotification } from "@/lib/home-data";
+import { getTopBar } from "@/lib/top-bar";
 
 // Highlight bar above the navbar (brown, centered white text with an underlined link).
+// Active flag, text and link come from the Laravel admin settings (see src/lib/top-bar.ts).
 export async function TopBarNotification() {
-  if (!topBarNotification.active) return null;
-  const { topBar } = (await getDictionary()).common;
+  const topBar = await getTopBar();
+  if (!topBar.active) return null;
+
+  const external = /^https?:\/\//i.test(topBar.href);
 
   return (
     <div className="fixed inset-x-0 top-0 z-[60] flex h-[37px] items-center justify-center gap-1.5 bg-aloeswood px-2.5 text-center text-sm text-white">
-      <span>{topBar.text}</span>
-      <Link href={topBarNotification.href} className="underline underline-offset-4 transition-opacity hover:opacity-80">
-        {topBar.cta}
-      </Link>
+      {/* Pushes the navbar and page content down by the bar's height (see --top-bar-h in globals.css). */}
+      <style>{":root{--top-bar-h:37px}"}</style>
+      <span className="truncate">{topBar.text}</span>
+      {topBar.href && (
+        <Link
+          href={topBar.href}
+          {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+          className="shrink-0 underline underline-offset-4 transition-opacity hover:opacity-80"
+        >
+          {topBar.cta}
+        </Link>
+      )}
     </div>
   );
 }

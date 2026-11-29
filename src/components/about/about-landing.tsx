@@ -75,7 +75,7 @@ export async function AboutLanding() {
   const whatsapp = aboutLinks.whatsapp;
 
   return (
-    <div className="bg-[#fffef5] pt-[117px]">
+    <div className="bg-[#fffef5] pt-[calc(var(--top-bar-h)+80px)]">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd(t.faq.items)).replace(/</g, "\\u003c") }}
@@ -122,7 +122,7 @@ export async function AboutLanding() {
       </section>
 
       {/* Anchor navigation */}
-      <nav aria-label={t.nav.label} className="sticky top-[125px] z-20 mt-16 px-6 md:px-[60px]">
+      <nav aria-label={t.nav.label} className="sticky top-[calc(var(--top-bar-h)+88px)] z-20 mt-16 px-6 md:px-[60px]">
         <ul className="mx-auto flex max-w-[1200px] gap-2 overflow-x-auto rounded-full border border-bistre/10 bg-[#fffef5]/90 p-2 backdrop-blur [scrollbar-width:none] md:justify-center">
           {aboutAnchors.map((key) => (
             <li key={key} className="shrink-0">

@@ -44,7 +44,7 @@ export default async function BecomeAVendorPage() {
 
   return (
     <SiteShell>
-      <div className="bg-[#fffef5] px-6 pt-[117px] md:px-[60px]">
+      <div className="bg-[#fffef5] px-6 pt-[calc(var(--top-bar-h)+80px)] md:px-[60px]">
         {/* Hero */}
         <section className="mx-auto flex max-w-[1200px] flex-col gap-10 py-16 md:flex-row md:items-center md:gap-16 md:py-[100px]">
           <div className="flex flex-1 flex-col gap-6">
@@ -160,7 +160,7 @@ export default async function BecomeAVendorPage() {
             <div className="min-w-0 flex-1 rounded-xl border border-black/5 bg-white p-6 md:p-10">
               <VendorForm t={t.form} />
             </div>
-            <div className="hidden w-[320px] shrink-0 md:sticky md:top-[150px] md:block">
+            <div className="hidden w-[320px] shrink-0 md:sticky md:top-[calc(var(--top-bar-h)+113px)] md:block">
               <div className="relative aspect-[0.854] w-full">
                 <Image src="/images/inquiry/side.png" alt="" fill sizes="320px" className="object-contain" />
               </div>

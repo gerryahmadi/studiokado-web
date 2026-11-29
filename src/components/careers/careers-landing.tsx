@@ -37,7 +37,7 @@ export async function CareersLanding() {
   const t = (await getDictionary()).careers;
 
   return (
-    <div className="bg-white px-5 pt-[117px]">
+    <div className="bg-white px-5 pt-[calc(var(--top-bar-h)+80px)]">
       {/* Hero */}
       <section className="-mx-5 bg-[#fffef5] px-6 py-16 md:px-[60px] md:py-24">
         <div className="mx-auto flex max-w-[1200px] flex-col items-center gap-10 md:flex-row md:gap-16">

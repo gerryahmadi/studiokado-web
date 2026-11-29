@@ -196,7 +196,7 @@ function Facts({ rows }: { rows: readonly (readonly [string, string])[] }) {
 export function ConversionSidebar({ postId, title }: { postId: number; title: string }) {
   const s = t.sidebar;
   return (
-    <aside aria-label="Studiokado services" className="space-y-6 lg:sticky lg:top-[136px]">
+    <aside aria-label="Studiokado services" className="space-y-6 lg:sticky lg:top-[calc(var(--top-bar-h)+99px)]">
       <div className="rounded-xl border border-bistre/15 bg-cream p-5">
         <h3 className="text-base font-bold tracking-tight">{s.personalTitle}</h3>
         <p className="mt-1.5 text-xs leading-relaxed text-bistre/80">{s.personalText}</p>
@@ -257,7 +257,7 @@ export function ArticleFaq({ id, items }: { id: string; items: { question: strin
   if (items.length === 0) return null;
   return (
     <section aria-labelledby={id} className="mt-10">
-      <h2 id={id} className="scroll-mt-[140px] border-b border-bistre/15 pb-2 text-2xl font-bold leading-snug">
+      <h2 id={id} className="scroll-mt-[calc(var(--top-bar-h)+103px)] border-b border-bistre/15 pb-2 text-2xl font-bold leading-snug">
         {t.faqTitle}
       </h2>
       <dl className="divide-y divide-bistre/15 border-b border-bistre/15">

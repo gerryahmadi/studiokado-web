@@ -59,7 +59,7 @@ export async function CorporateLanding({ data }: { data: CorporateLandingRespons
   const whatsapp = whatsappHref(data.whatsapp);
 
   return (
-    <div className="bg-white px-5 pt-[117px]">
+    <div className="bg-white px-5 pt-[calc(var(--top-bar-h)+80px)]">
       {/* Hero */}
       {/* Full-bleed: cancels the page's 20px side padding. Image is the Framer banner, not the admin one. */}
       <section className="relative -mx-5 flex min-h-[560px] items-end overflow-hidden p-6 md:h-[746px] md:p-[60px]">

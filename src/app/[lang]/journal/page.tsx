@@ -25,7 +25,7 @@ export default async function JournalPage({ searchParams }: PageProps<"/[lang]/j
 
   return (
     <SiteShell>
-      <div className="bg-white px-5 pb-40 pt-40">
+      <div className="bg-white px-5 pb-40 pt-[calc(var(--top-bar-h)+123px)]">
         <div className="mx-auto flex max-w-[1200px] flex-col gap-[120px] px-0 md:px-12">
           <section className="flex flex-col items-center gap-20">
             <WordReveal as="h1" text={journalPage.title} className="font-heading text-5xl md:text-7xl" />

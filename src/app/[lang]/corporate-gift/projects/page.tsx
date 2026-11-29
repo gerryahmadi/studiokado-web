@@ -20,7 +20,7 @@ export default async function CorporateProjectsPage() {
   return (
     <SiteShell>
       <div className="bg-white px-5">
-        <section className="relative flex min-h-[520px] items-end overflow-hidden p-6 pt-[157px] md:p-[60px]">
+        <section className="relative flex min-h-[520px] items-end overflow-hidden p-6 pt-[calc(var(--top-bar-h)+120px)] md:p-[60px]">
           <Image src={hero_image ?? corporateHero.image} alt="" fill priority sizes="100vw" className="object-cover" />
           <div className="absolute inset-0 bg-black/40" />
           <div className="relative z-10 flex max-w-[80%] flex-col gap-6 pb-8 text-white md:pl-[50px]">

@@ -15,7 +15,7 @@ import { policyContact } from "./policy-data";
 // kept in the `shipping` / `returns` dictionaries).
 
 export function PolicyPage({ children }: { children: React.ReactNode }) {
-  return <div className="bg-[#fffef5] px-6 pb-[150px] pt-[150px] md:px-[60px]">{children}</div>;
+  return <div className="bg-[#fffef5] px-6 pb-[150px] pt-[calc(var(--top-bar-h)+113px)] md:px-[60px]">{children}</div>;
 }
 
 export function PolicyHero({

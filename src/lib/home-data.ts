@@ -4,11 +4,6 @@
 
 const img = (name: string) => `/images/home/${name}`;
 
-export const topBarNotification = {
-  active: true,
-  href: "/quick-hampers",
-};
-
 export const hero = {
   // Background loop video (asset from the Framer "Hero" component).
   video: "/videos/home-hero.mp4",

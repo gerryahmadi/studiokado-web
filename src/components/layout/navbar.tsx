@@ -21,7 +21,7 @@ export async function Navbar() {
   const t = common.nav;
 
   return (
-    <header className="fixed inset-x-0 top-[37px] z-50 bg-[#fffef5]">
+    <header className="fixed inset-x-0 top-[var(--top-bar-h)] z-50 bg-[#fffef5]">
       <nav className="relative mx-auto flex items-center justify-between px-6 py-4 md:px-10">
         <Link href="/" aria-label="Studiokado">
           <Image

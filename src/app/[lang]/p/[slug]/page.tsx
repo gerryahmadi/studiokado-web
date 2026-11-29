@@ -61,11 +61,11 @@ export default async function ProductPage({ params }: PageProps<"/[lang]/p/[slug
 
   return (
     <SiteShell>
-      <div className="bg-[#fffef5] pt-[117px]">
+      <div className="bg-[#fffef5] pt-[calc(var(--top-bar-h)+80px)]">
         {/* Product */}
         <section className="px-6 pb-10 pt-10 md:px-10 md:pt-[110px]">
           <div className="mx-auto flex max-w-[1240px] flex-col gap-10 md:flex-row md:items-start">
-            <div className="md:sticky md:top-[150px] md:w-1/2 md:shrink-0">
+            <div className="md:sticky md:top-[calc(var(--top-bar-h)+113px)] md:w-1/2 md:shrink-0">
               <ProductGallery images={images} alt={p.name} />
             </div>
 

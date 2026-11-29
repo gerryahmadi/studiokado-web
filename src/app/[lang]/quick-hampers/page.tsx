@@ -25,7 +25,7 @@ export default async function QuickHampersPage({ searchParams }: PageProps<"/[la
 
   return (
     <SiteShell>
-      <div className="pt-[117px]">
+      <div className="pt-[calc(var(--top-bar-h)+80px)]">
         <div className="relative h-[75vh] min-h-[320px] w-full">
           <Image src={shopPage.banner} alt={page.title} fill priority sizes="100vw" className="object-cover" />
         </div>

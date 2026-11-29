@@ -30,9 +30,9 @@ export default async function CartPage() {
   return (
     <>
       <TopBarNotification />
-      <MinimalHeader offsetTopBar />
+      <MinimalHeader />
       <main className="bg-white">
-        <section className="min-h-[80vh] px-6 pb-10 pt-[157px] md:px-[60px]">
+        <section className="min-h-[80vh] px-6 pb-10 pt-[calc(var(--top-bar-h)+120px)] md:px-[60px]">
           <CartView initialCart={cart} />
         </section>
 

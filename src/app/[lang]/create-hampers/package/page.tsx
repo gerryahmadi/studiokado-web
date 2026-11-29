@@ -20,7 +20,7 @@ export default async function PackagePage() {
 
   return (
     <SiteShell>
-      <div className="min-h-screen bg-[#fdfdfd] px-6 pb-[100px] pt-[160px] md:px-[60px]" style={dots}>
+      <div className="min-h-screen bg-[#fdfdfd] px-6 pb-[100px] pt-[calc(var(--top-bar-h)+123px)] md:px-[60px]" style={dots}>
         <PackageStep boxes={boxes} />
       </div>
     </SiteShell>

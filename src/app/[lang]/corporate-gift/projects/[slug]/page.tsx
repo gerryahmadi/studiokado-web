@@ -27,7 +27,7 @@ export default async function CorporateProjectDetailPage({ params }: PageProps<"
   return (
     <SiteShell>
       <div className="bg-white px-5">
-        <div className="mx-auto flex max-w-[80%] flex-col gap-7 px-0 pb-12 pt-[160px] md:px-[50px]">
+        <div className="mx-auto flex max-w-[80%] flex-col gap-7 px-0 pb-12 pt-[calc(var(--top-bar-h)+123px)] md:px-[50px]">
           <Link href={projectDetailBackHref} className="flex w-fit items-center gap-2 text-base">
             <ArrowLeft className="size-[27px] text-aloeswood" strokeWidth={1.5} />
             {t.back}

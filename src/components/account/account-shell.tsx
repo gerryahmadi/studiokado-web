@@ -6,7 +6,7 @@ import { accountMenu, type AccountMenuKey } from "@/lib/account-data";
 // Layout shared by every /my-account page: title, side menu, content.
 export function AccountShell({ active, children }: { active: AccountMenuKey; children: React.ReactNode }) {
   return (
-    <div className="bg-white px-5 pb-16 pt-[128px]">
+    <div className="bg-white px-5 pb-16 pt-[calc(var(--top-bar-h)+91px)]">
       <div className="mx-auto flex max-w-[90%] flex-col gap-6 px-0 md:px-[60px]">
         <h1 className="font-heading text-xl">My Account</h1>
         <div className="flex flex-col gap-6 md:flex-row md:items-start">

@@ -12,7 +12,7 @@ export async function Hero() {
   const t = (await getDictionary()).home.hero;
 
   return (
-    <div className="pt-[117px]">
+    <div className="pt-[calc(var(--top-bar-h)+80px)]">
       <section className="sticky top-0 h-[75vh] min-h-[480px] w-full overflow-hidden bg-bistre">
         <video
           src={hero.video}

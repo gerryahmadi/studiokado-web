@@ -2,11 +2,10 @@ import Image from "next/image";
 import Link from "next/link";
 
 // Logo-only header used on the cart / checkout flow ("Navbar white" in Framer).
-export function MinimalHeader({ offsetTopBar = false }: { offsetTopBar?: boolean }) {
+// Sits below the highlight bar when the page shows one (--top-bar-h, 0px otherwise).
+export function MinimalHeader() {
   return (
-    <header
-      className={`fixed inset-x-0 z-50 bg-white px-6 py-4 md:px-12 ${offsetTopBar ? "top-[37px]" : "top-0"}`}
-    >
+    <header className="fixed inset-x-0 top-[var(--top-bar-h)] z-50 bg-white px-6 py-4 md:px-12">
       <Link href="/" aria-label="Studiokado" className="inline-block">
         <Image
           src="/images/layout/logo-navbar.png"

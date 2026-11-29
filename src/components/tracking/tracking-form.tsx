@@ -35,7 +35,7 @@ export function TrackingForm({
 
   return (
     <>
-      <section className="flex flex-col items-center gap-6 px-6 pb-10 pt-[157px] md:flex-row md:px-20">
+      <section className="flex flex-col items-center gap-6 px-6 pb-10 pt-[calc(var(--top-bar-h)+120px)] md:flex-row md:px-20">
         <div className="flex w-full flex-1 flex-col items-center gap-8 p-6 md:p-[50px]">
           <div className="flex flex-col items-center gap-2 text-center">
             <WordReveal as="h1" text={t.title} className="font-heading text-3xl md:text-4xl" />

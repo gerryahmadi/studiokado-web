@@ -36,7 +36,7 @@ export default async function MerchandiseDetailPage({ params }: PageProps<"/[lan
   return (
     <SiteShell>
       <div className="bg-white px-5">
-        <div className="mx-auto flex max-w-[1380px] flex-col gap-20 px-0 pb-12 pt-[157px] md:px-[50px]">
+        <div className="mx-auto flex max-w-[1380px] flex-col gap-20 px-0 pb-12 pt-[calc(var(--top-bar-h)+120px)] md:px-[50px]">
           <div className="flex flex-col gap-5">
             <Breadcrumb
               items={[

@@ -115,7 +115,7 @@ export default async function JournalArticlePage({ params }: PageProps<"/[lang]/
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />
       <ReadingProgress />
 
-      <div className="bg-white px-5 pt-[150px]">
+      <div className="bg-white px-5 pt-[calc(var(--top-bar-h)+113px)]">
         <div className="mx-auto max-w-[1340px] md:px-8">
           <ArticleTopRow title={post.title} category={post.category} />
           <header className="max-w-[820px]">

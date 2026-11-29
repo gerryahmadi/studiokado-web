@@ -13,7 +13,7 @@ export default async function RegisterPage({ searchParams }: PageProps<"/[lang]/
 
   return (
     <SiteShell>
-      <div className="bg-white px-6 pb-24 pt-[140px]">
+      <div className="bg-white px-6 pb-24 pt-[calc(var(--top-bar-h)+103px)]">
         <RegisterForm next={returnTo} />
       </div>
     </SiteShell>

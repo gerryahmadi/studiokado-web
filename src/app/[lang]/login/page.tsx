@@ -13,7 +13,7 @@ export default async function LoginPage({ searchParams }: PageProps<"/[lang]/log
 
   return (
     <SiteShell>
-      <div className="bg-white px-6 pb-24 pt-[140px]">
+      <div className="bg-white px-6 pb-24 pt-[calc(var(--top-bar-h)+103px)]">
         <LoginForm next={returnTo} />
       </div>
     </SiteShell>

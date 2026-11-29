@@ -11,7 +11,7 @@ export default async function LoginFailedPage({ searchParams }: PageProps<"/[lan
 
   return (
     <SiteShell>
-      <div className="bg-white px-6 pb-24 pt-[200px]">
+      <div className="bg-white px-6 pb-24 pt-[calc(var(--top-bar-h)+163px)]">
         <LoginForm failed next={safeReturnPath(next)} />
       </div>
     </SiteShell>

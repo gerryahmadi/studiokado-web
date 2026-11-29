@@ -15,7 +15,7 @@ export default async function InquiryFormPage() {
 
   return (
     <SiteShell>
-      <section className="bg-[#fffef5] px-6 pt-[150px] md:px-[50px]">
+      <section className="bg-[#fffef5] px-6 pt-[calc(var(--top-bar-h)+113px)] md:px-[50px]">
         <div className="mx-auto flex max-w-[1200px] flex-col gap-10 pb-[50px] md:flex-row md:items-start md:gap-[103px]">
           <div className="min-w-0 flex-1">
             <InquiryForm t={inquiry} />
