@@ -16,6 +16,9 @@ export type PostSummary = {
   excerpt: string | null;
   image: string | null;
   published_at: string | null;
+  // Filled for the "You may also like" cards (first occasion/season of the post).
+  category?: string | null;
+  reading_minutes?: number;
 };
 
 export type PostDetail = {
@@ -29,6 +32,13 @@ export type PostDetail = {
   content: string | null;
   published_at: string | null;
   updated_at: string | null;
+  // Optional so the page still renders against a Laravel build that doesn't send them yet.
+  // First occasion (else season) picked in the admin.
+  category?: string | null;
+  reading_minutes?: number;
+  // Admin "Summary & FAQ" tab; empty when not filled in.
+  key_takeaways?: string[];
+  faqs?: { question: string; answer: string }[];
   meta: { title: string; description: string | null };
 };
 

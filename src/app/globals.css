@@ -14,6 +14,7 @@
   --color-aloeswood: #69452f;
   --color-sandwisp: #f1e79f;
   --color-ivory: #f2f0df;
+  --color-cream: #fffef5;
   --color-paper: #fff7f2;
   --color-blush: #ffede3;
   --color-teal-deep: #324d52;
@@ -181,20 +182,28 @@
 
 /* Admin-authored journal HTML (/journal/[slug]); preflight strips the defaults. */
 @layer components {
-  .article-content { @apply flex flex-col gap-5 text-base leading-relaxed; }
-  .article-content h2 { @apply mt-4 text-2xl font-bold leading-snug; }
-  .article-content h3 { @apply mt-2 text-xl font-bold leading-snug; }
+  .article-content { @apply flex flex-col gap-5 text-base leading-[1.7] sm:text-[1.03rem]; }
+  /* scroll-margin clears the fixed top bar + navbar when jumping from the table of contents. */
+  .article-content h2,
+  .article-content h3 { scroll-margin-top: 140px; text-wrap: balance; }
+  .article-content h2 { @apply mt-6 border-b border-bistre/15 pb-2 text-2xl font-bold leading-snug tracking-[-0.018em]; }
+  .article-content h3 { @apply mt-3 text-xl font-bold leading-snug tracking-[-0.018em]; }
   .article-content h4 { @apply text-lg font-bold; }
-  .article-content a { @apply underline underline-offset-4; }
-  .article-content ul { @apply list-disc pl-6; }
-  .article-content ol { @apply list-decimal pl-6; }
-  .article-content li + li { @apply mt-1; }
+  .article-content p,
+  .article-content li { text-wrap: pretty; }
+  .article-content a { @apply font-medium text-aloeswood underline underline-offset-4 hover:text-bistre; }
+  .article-content ul { @apply list-disc pl-6 marker:text-aloeswood; }
+  .article-content ol { @apply list-decimal pl-6 marker:text-aloeswood; }
+  .article-content li + li { @apply mt-1.5; }
   .article-content hr { @apply border-bistre/15; }
-  .article-content blockquote { @apply border-l-2 border-bistre/30 pl-4 italic; }
+  .article-content blockquote { @apply rounded-r-lg border-l-2 border-aloeswood bg-cream px-5 py-4 italic; }
   /* The editor writes fixed inline width/height on images. */
   .article-content img { @apply rounded-md; max-width: 100%; height: auto !important; }
-  .article-content table { @apply block w-full overflow-x-auto text-sm; }
+  .article-content table { @apply block w-full overflow-x-auto rounded-lg text-sm tabular-nums; }
   .article-content th,
   .article-content td { @apply border border-bistre/15 px-3 py-2 text-left align-top; }
-  .article-content th { @apply bg-ivory font-medium; }
+  .article-content th { @apply bg-ivory font-semibold; }
 }
+
+/* Thin warm scrollbar (journal table of contents). */
+.custom-scrollbar { scrollbar-width: thin; scrollbar-color: #d5c7bd transparent; }
