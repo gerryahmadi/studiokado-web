@@ -62,16 +62,6 @@ export const homeTestimonials = [
   { key: "ben", name: "Ben F.", photo: img("testi-ben.png") },
 ] as const;
 
-// Placeholder posts from the Framer CMS.
-export const journal = {
-  articles: [
-    { key: "materials", image: img("journal-1.png"), href: "/journal" },
-    { key: "trust", image: img("journal-2.png"), href: "/journal" },
-    { key: "edge", image: img("journal-3.png"), href: "/journal" },
-    { key: "restraint", image: img("journal-4.png"), href: "/journal" },
-  ],
-} as const;
-
 // Questions and answers taken from the /corporate-gift FAQ.
 export const homeFaqKeys = ["recipients", "nationwide", "international"] as const;
 
