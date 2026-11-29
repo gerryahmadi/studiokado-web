@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { SiteShell } from "@/components/layout/site-shell";
+import { AnchorLink } from "@/components/shared/anchor-link";
 import { SectionLabel } from "@/components/shared/section-label";
 import {
   Accordion,
@@ -7,18 +8,18 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from "@/components/ui/accordion";
-import { getDictionary } from "@/i18n/server";
+import { getDictionary, getLocale } from "@/i18n/server";
 import { faqJsonLd, getFaqs } from "@/lib/faq-data";
 
 // Title and description from Laravel's seo.faqs translations.
 export async function generateMetadata(): Promise<Metadata> {
-  const { meta } = await getFaqs();
+  const { meta } = await getFaqs(await getLocale());
   return { title: `${meta.title} | Studiokado`, description: meta.description };
 }
 
 // All FAQ groups on one page; the chips jump to each group (Laravel used /faqs/{group} per group).
 export default async function FaqsPage() {
-  const [{ groups }, { common }] = await Promise.all([getFaqs(), getDictionary()]);
+  const [{ groups }, { common }] = await Promise.all([getFaqs(await getLocale()), getDictionary()]);
   const t = common.faq;
 
   return (
@@ -38,13 +39,13 @@ export default async function FaqsPage() {
           {groups.length > 1 && (
             <nav aria-label={t.label} className="flex flex-wrap justify-center gap-2">
               {groups.map((g) => (
-                <a
+                <AnchorLink
                   key={g.slug}
                   href={`#${g.slug}`}
                   className="rounded-full border border-bistre/20 px-4 py-1.5 text-sm transition-colors hover:bg-bistre/5"
                 >
                   {g.name}
-                </a>
+                </AnchorLink>
               ))}
             </nav>
           )}

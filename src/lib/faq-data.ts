@@ -1,6 +1,7 @@
 // FAQs page (/faqs, same path as Laravel's HomeController@faqs). Groups and questions are managed in the
 // Laravel admin (FAQ / FAQ Group) and come from GET /api/faqs.
 
+import type { Locale } from "@/i18n/config";
 import { laravelHeaders, laravelUrl } from "./api";
 
 export type FaqEntry = {
@@ -17,8 +18,10 @@ export type FaqsResponse = {
   groups: FaqGroup[];
 };
 
-export async function getFaqs(): Promise<FaqsResponse> {
-  const res = await fetch(laravelUrl("/api/faqs"), {
+// Questions and group names are translated in the admin (en/id); the URL differs per locale, so each
+// language is cached separately.
+export async function getFaqs(locale: Locale): Promise<FaqsResponse> {
+  const res = await fetch(laravelUrl(`/api/faqs?locale=${locale}`), {
     headers: laravelHeaders(),
     next: { revalidate: 3600 },
   });
@@ -41,3 +44,14 @@ export function faqJsonLd(groups: FaqGroup[]) {
     ),
   };
 }
+
+// FAQ group slugs before the November 2026 content -> the group that now covers the same topic.
+// Old /faqs/{group} links (Laravel) land on the right section of the single FAQs page.
+export const legacyFaqGroups: Record<string, string> = {
+  general: "ordering",
+  service: "products-packaging",
+  shop: "shipping",
+  refund: "replacements",
+  return: "replacements",
+  contact: "support",
+};
