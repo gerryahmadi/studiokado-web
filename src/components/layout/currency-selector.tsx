@@ -2,7 +2,7 @@
 
 import { Accordion } from "@base-ui/react/accordion";
 import { Dialog } from "@base-ui/react/dialog";
-import { ChevronDown, Globe, X } from "lucide-react";
+import { Check, ChevronDown, Globe, X } from "lucide-react";
 import { useState } from "react";
 import { currencyName } from "@/lib/currency";
 import { useCurrency } from "@/lib/currency-store";
@@ -42,43 +42,68 @@ export function CurrencySelector({ label = "Currency" }: { label?: string }) {
 
           <h3 className="mt-12 font-heading text-lg">Select your location</h3>
 
-          <Accordion.Root className="mt-4 flex flex-col">
-            {data.regions.map((region) => (
-              <Accordion.Item key={region.name} value={region.name} className="border-b border-black/10">
-                <Accordion.Header>
-                  <Accordion.Trigger className="group flex w-full items-center justify-between py-5 text-left font-heading">
-                    {region.name}
-                    <ChevronDown
-                      className="size-5 shrink-0 transition-transform group-data-[panel-open]:rotate-180"
-                      strokeWidth={1.2}
-                    />
-                  </Accordion.Trigger>
-                </Accordion.Header>
-                <Accordion.Panel className="h-[var(--accordion-panel-height)] overflow-hidden transition-[height] duration-200 data-[ending-style]:h-0 data-[starting-style]:h-0">
-                  <ul className="flex flex-col pb-5">
-                    {region.countries.map((c) => {
-                      const selected = c.code === country.code;
-                      return (
-                        <li key={c.code}>
-                          <button
-                            type="button"
-                            aria-current={selected || undefined}
-                            onClick={() => {
-                              setCountry(c.code);
-                              setOpen(false);
-                            }}
-                            className={`flex w-full items-center justify-between py-2.5 text-left text-lg transition-colors hover:text-aloeswood ${selected ? "font-medium" : ""}`}
-                          >
-                            <span>{c.name}</span>
-                            <span>{c.currency}</span>
-                          </button>
-                        </li>
-                      );
-                    })}
-                  </ul>
-                </Accordion.Panel>
-              </Accordion.Item>
-            ))}
+          <Accordion.Root
+            className="mt-4 flex flex-col"
+            defaultValue={data.regions
+              .filter((r) => r.countries.some((c) => c.code === country.code))
+              .map((r) => r.name)}
+          >
+            {data.regions.map((region) => {
+              const activeRegion = region.countries.some((c) => c.code === country.code);
+              return (
+                <Accordion.Item key={region.name} value={region.name} className="border-b border-black/10">
+                  <Accordion.Header>
+                    <Accordion.Trigger className="group flex w-full items-center justify-between gap-3 py-5 text-left font-heading">
+                      <span className="flex items-center gap-2.5">
+                        {activeRegion && <span aria-hidden className="size-2 rounded-full bg-cta" />}
+                        <span className={activeRegion ? "font-semibold" : ""}>{region.name}</span>
+                      </span>
+                      <span className="flex items-center gap-3">
+                        {activeRegion && (
+                          <span className="rounded-full bg-blush px-2.5 py-0.5 font-sans text-xs font-semibold text-aloeswood">
+                            {code}
+                          </span>
+                        )}
+                        <ChevronDown
+                          className="size-5 shrink-0 transition-transform group-data-[panel-open]:rotate-180"
+                          strokeWidth={1.2}
+                        />
+                      </span>
+                    </Accordion.Trigger>
+                  </Accordion.Header>
+                  <Accordion.Panel className="h-[var(--accordion-panel-height)] overflow-hidden transition-[height] duration-200 data-[ending-style]:h-0 data-[starting-style]:h-0">
+                    <ul className="flex flex-col gap-0.5 pb-5 pl-1">
+                      {region.countries.map((c) => {
+                        const selected = c.code === country.code;
+                        return (
+                          <li key={c.code}>
+                            <button
+                              type="button"
+                              aria-current={selected || undefined}
+                              onClick={() => {
+                                setCountry(c.code);
+                                setOpen(false);
+                              }}
+                              className={`flex w-full items-center justify-between rounded-md px-3 py-2.5 text-left text-base transition-colors ${
+                                selected
+                                  ? "bg-blush font-semibold text-aloeswood"
+                                  : "hover:bg-paper hover:text-aloeswood"
+                              }`}
+                            >
+                              <span className="flex items-center gap-2">
+                                {c.name}
+                                {selected && <Check className="size-4" strokeWidth={2.5} />}
+                              </span>
+                              <span>{c.currency}</span>
+                            </button>
+                          </li>
+                        );
+                      })}
+                    </ul>
+                  </Accordion.Panel>
+                </Accordion.Item>
+              );
+            })}
           </Accordion.Root>
         </Dialog.Popup>
       </Dialog.Portal>
