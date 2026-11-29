@@ -1,10 +1,10 @@
 import { laravelHeaders, laravelUrl } from "@/lib/api";
 
-// Latest Instagram posts, scraped daily at 02:00 WIB by Laravel (`php artisan instagram:sync`)
-// and served from GET /api/instagram with locally stored images.
+// Latest Instagram posts, synced daily at 02:00 WIB by Laravel (`php artisan instagram:sync`,
+// from the Elfsight widget data) and served from GET /api/instagram with locally stored images.
 export type InstagramPost = {
   shortcode: string;
-  type: "post" | "reel";
+  type: "image" | "video" | "carousel";
   permalink: string;
   caption: string | null;
   like_count: number | null;
@@ -13,7 +13,7 @@ export type InstagramPost = {
   image_url: string;
 };
 
-// Server-side. Never throws: an empty list makes the section fall back to the Elfsight widget.
+// Server-side. Never throws: an empty list hides the section.
 export async function getInstagramPosts(): Promise<InstagramPost[]> {
   try {
     const res = await fetch(laravelUrl("/api/instagram"), {

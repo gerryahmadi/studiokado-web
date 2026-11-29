@@ -62,13 +62,6 @@ export const homeTestimonials = [
   { key: "ben", name: "Ben F.", photo: img("testi-ben.png") },
 ] as const;
 
-export const instagram = {
-  href: "https://www.instagram.com/studiokado.co.id/",
-  // Elfsight widget used by the Laravel site; `slots` is the skeleton count shown while it loads.
-  elfsightAppId: "dcd70629-e326-4d52-8d56-ff2ef7b9cbed",
-  slots: 5,
-};
-
 // Placeholder posts from the Framer CMS.
 export const journal = {
   articles: [

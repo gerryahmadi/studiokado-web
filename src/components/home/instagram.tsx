@@ -1,41 +1,34 @@
 import Image from "next/image";
-import Script from "next/script";
-import { Heart, MessageCircle, SquarePlay } from "lucide-react";
+import { Copy, Heart, MessageCircle, Video } from "lucide-react";
 import { SectionHeading } from "@/components/home/section-heading";
 import { getDictionary } from "@/i18n/server";
-import { instagram } from "@/lib/home-data";
 import { getInstagramPosts, type InstagramPost } from "@/lib/instagram";
 
-// Striped skeleton shown until the Elfsight widget injects the feed into its container.
-const placeholder = {
-  backgroundImage:
-    "repeating-linear-gradient(135deg, rgba(60,43,33,0.06) 0 2px, transparent 2px 22px)",
-};
-
+// Latest Instagram posts from Laravel's daily sync. Hidden until the first sync has data.
 export async function Instagram() {
   const [t, posts] = await Promise.all([
     getDictionary().then((d) => d.home.instagram),
     getInstagramPosts(),
   ]);
+  if (!posts.length) return null;
 
   return (
     <section className="relative z-10 flex flex-col gap-8 bg-[#fffef5] px-6 pb-20 pt-10 md:px-[50px]">
       <SectionHeading title={t.title} description={t.description} />
-      {posts.length ? (
-        <div className="grid grid-cols-2 gap-2.5 md:grid-cols-4 md:gap-5">
-          {posts.map((post) => (
-            <PostCard key={post.shortcode} post={post} label={t.viewPost} />
-          ))}
-        </div>
-      ) : (
-        <ElfsightFeed label={t.title} />
-      )}
+      <div className="grid grid-cols-2 gap-2.5 md:grid-cols-4 md:gap-5">
+        {posts.map((post) => (
+          <PostCard key={post.shortcode} post={post} label={t.viewPost} />
+        ))}
+      </div>
     </section>
   );
 }
 
+const typeIcon = { video: Video, carousel: Copy } as const;
+
 function PostCard({ post, label }: { post: InstagramPost; label: string }) {
   const caption = post.caption?.replace(/\s+/g, " ").trim() ?? "";
+  const TypeIcon = post.type === "image" ? null : typeIcon[post.type];
 
   return (
     <a
@@ -52,8 +45,8 @@ function PostCard({ post, label }: { post: InstagramPost; label: string }) {
         sizes="(min-width: 768px) 25vw, 50vw"
         className="object-cover transition-transform duration-500 group-hover:scale-105"
       />
-      {post.type === "reel" && (
-        <SquarePlay
+      {TypeIcon && (
+        <TypeIcon
           aria-hidden
           className="absolute right-3 top-3 size-5 text-white drop-shadow-[0_1px_2px_rgba(0,0,0,0.5)]"
         />
@@ -80,27 +73,5 @@ function PostCard({ post, label }: { post: InstagramPost; label: string }) {
         <span className="text-xs uppercase tracking-wider underline underline-offset-4">{label}</span>
       </div>
     </a>
-  );
-}
-
-// Fallback until the first `instagram:sync` has filled the feed.
-function ElfsightFeed({ label }: { label: string }) {
-  return (
-    <>
-      {/* Same Elfsight Instagram feed as the Laravel site (resources/views/inc/instagram-feed.blade.php). */}
-      <div className={`peer elfsight-app-${instagram.elfsightAppId}`} data-elfsight-app-lazy />
-      <a
-        href={instagram.href}
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label={label}
-        className="hidden grid-cols-2 gap-2.5 peer-empty:grid md:grid-cols-5"
-      >
-        {Array.from({ length: instagram.slots }, (_, i) => (
-          <span key={i} className="block h-[232px] bg-[#e7e5dc]" style={placeholder} />
-        ))}
-      </a>
-      <Script src="https://elfsightcdn.com/platform.js" strategy="lazyOnload" />
-    </>
   );
 }
