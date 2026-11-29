@@ -1,258 +1,269 @@
-// Long-form legal documents (English). Copied from the Laravel CMS pages (Backpack PageManager slugs
-// `terms-and-conditions` and `privacy-policy`) as served on studiokado.co.id.
+// Long-form legal documents (English), from the Notion "Company Page Studiokado" drafts (10 November 2026).
+// Same HTML as studiokado/database/data/legal/*.en.html, which a Laravel migration loads into the CMS pages
+// `terms-and-conditions` and `privacy-policy`; keep both in sync.
 // Kept as HTML strings outside the JSON dictionaries because of their size and markup.
 
 export const terms = `
-<p>Last updated: 2021-01-01</p>
-<p>1. <strong>Introduction</strong></p>
-<p>Welcome to <strong>PT Studio Kado Indonesia</strong> (“Company”, “we”, “our”, “us”)!</p>
-<p>These Terms of Service (“Terms”, “Terms of Service”) govern your use of our website located at <a href="/"><strong>studiokado.co.id</strong></a> (together or individually “Service”) operated by <strong>PT Studio Kado Indonesia</strong>.</p>
-<p>Our Privacy Policy also governs your use of our Service and explains how we collect, safeguard and disclose information that results from your use of our web pages.</p>
-<p>Your agreement with us includes these Terms and our Privacy Policy (“Agreements”). You acknowledge that you have read and understood Agreements, and agree to be bound of them.</p>
-<p>If you do not agree with (or cannot comply with) Agreements, then you may not use the Service, but please let us know by emailing at <a href="mailto:info@studiokado.co.id"><strong>info@studiokado.co.id</strong></a> so we can try to find a solution. These Terms apply to all visitors, users and others who wish to access or use Service.</p>
-<p>2. <strong>Communications</strong></p>
-<p>By using our Service, you agree to subscribe to newsletters, marketing or promotional materials and other information we may send. However, you may opt out of receiving any, or all, of these communications from us by following the unsubscribe link or by emailing at <a href="mailto:info@studiokado.co.id">info@studiokado.co.id</a>.</p>
-<p>3. <strong>Purchases</strong></p>
-<p>If you wish to purchase any product or service made available through Service (“Purchase”), you may be asked to supply certain information relevant to your Purchase including but not limited to, your credit or debit card number, the expiration date of your card, your billing address, and your shipping information.</p>
-<p>You represent and warrant that: (i) you have the legal right to use any card(s) or other payment method(s) in connection with any Purchase; and that (ii) the information you supply to us is true, correct and complete.</p>
-<p>We may employ the use of third party services for the purpose of facilitating payment and the completion of Purchases. By submitting your information, you grant us the right to provide the information to these third parties subject to our Privacy Policy.</p>
-<p>We reserve the right to refuse or cancel your order at any time for reasons including but not limited to: product or service availability, errors in the description or price of the product or service, error in your order or other reasons.</p>
-<p>We reserve the right to refuse or cancel your order if fraud or an unauthorized or illegal transaction is suspected.</p>
-<p>4. <strong>Contests, Sweepstakes and Promotions</strong></p>
-<p>Any contests, sweepstakes or other promotions (collectively, “Promotions”) made available through Service may be governed by rules that are separate from these Terms of Service. If you participate in any Promotions, please review the applicable rules as well as our Privacy Policy. If the rules for a Promotion conflict with these Terms of Service, Promotion rules will apply.</p>
-<p>5. <strong>Refunds</strong></p>
-<p>We do generally not issue refunds for purchased items, but we do offer returns. In case of damaged or broken items, we provide replacements. More info on our Return Policy you can find in our FAQ under the "Return" section. </p>
-<p>6. <strong>Content</strong></p>
-<p>Content found on or through this Service are the property of PT Studio Kado Indonesia or used with permission. You <strong>may not</strong> distribute, modify, transmit, reuse, download, repost, copy, or use said Content, whether in whole or in part, for commercial purposes or for personal gain, without express advance written permission from us.</p>
-<p>7. <strong>Prohibited Uses</strong></p>
-<p>You may use Service only for lawful purposes and in accordance with Terms. You agree not to use Service:</p>
-<p>0.1. In any way that violates any applicable national or international law or regulation.</p>
-<p>0.2. For the purpose of exploiting, harming, or attempting to exploit or harm minors in any way by exposing them to inappropriate content or otherwise.</p>
-<p>0.3. To transmit, or procure the sending of, any advertising or promotional material, including any “junk mail”, “chain letter,” “spam,” or any other similar solicitation.</p>
-<p>0.4. To impersonate or attempt to impersonate Company, a Company employee, another user, or any other person or entity.</p>
-<p>0.5. In any way that infringes upon the rights of others, or in any way is illegal, threatening, fraudulent, or harmful, or in connection with any unlawful, illegal, fraudulent, or harmful purpose or activity.</p>
-<p>0.6. To engage in any other conduct that restricts or inhibits anyone’s use or enjoyment of Service, or which, as determined by us, may harm or offend Company or users of Service or expose them to liability.</p>
-<p>Additionally, you agree not to:</p>
-<p>0.1. Use Service in any manner that could disable, overburden, damage, or impair Service or interfere with any other party’s use of Service, including their ability to engage in real time activities through Service.</p>
-<p>0.2. Use any robot, spider, or other automatic device, process, or means to access Service for any purpose, including monitoring or copying any of the material on Service.</p>
-<p>0.3. Use any manual process to monitor or copy any of the material on Service or for any other unauthorized purpose without our prior written consent.</p>
-<p>0.4. Use any device, software, or routine that interferes with the proper working of Service.</p>
-<p>0.5. Introduce any viruses, trojan horses, worms, logic bombs, or other material which is malicious or technologically harmful.</p>
-<p>0.6. Attempt to gain unauthorized access to, interfere with, damage, or disrupt any parts of Service, the server on which Service is stored, or any server, computer, or database connected to Service.</p>
-<p>0.7. Attack Service via a denial-of-service attack or a distributed denial-of-service attack.</p>
-<p>0.8. Take any action that may damage or falsify Company rating.</p>
-<p>0.9. Otherwise attempt to interfere with the proper working of Service.</p>
-<p>8. <strong>Analytics</strong></p>
-<p>We may use third-party Service Providers to monitor and analyze the use of our Service.</p>
-<p>9. <strong>No Use By Minors</strong></p>
-<p>Service is intended only for access and use by individuals at least eighteen (18) years old. By accessing or using Service, you warrant and represent that you are at least eighteen (18) years of age and with the full authority, right, and capacity to enter into this agreement and abide by all of the terms and conditions of Terms. If you are not at least eighteen (18) years old, you are prohibited from both the access and usage of Service.</p>
-<p>10. <strong>Accounts</strong></p>
-<p>When you create an account with us, you guarantee that you are above the age of 18, and that the information you provide us is accurate, complete, and current at all times. Inaccurate, incomplete, or obsolete information may result in the immediate termination of your account on Service.</p>
-<p>You are responsible for maintaining the confidentiality of your account and password, including but not limited to the restriction of access to your computer and/or account. You agree to accept responsibility for any and all activities or actions that occur under your account and/or password, whether your password is with our Service or a third-party service. You must notify us immediately upon becoming aware of any breach of security or unauthorized use of your account.</p>
-<p>You may not use as a username the name of another person or entity or that is not lawfully available for use, a name or trademark that is subject to any rights of another person or entity other than you, without appropriate authorization. You may not use as a username any name that is offensive, vulgar or obscene.</p>
-<p>We reserve the right to refuse service, terminate accounts, remove or edit content, or cancel orders in our sole discretion.</p>
-<p>11. <strong>Intellectual Property</strong></p>
-<p>Service and its original content (excluding Content provided by users), features and functionality are and will remain the exclusive property of PT Studio Kado Indonesia and its licensors. Service is protected by copyright, trademark, and other laws of and foreign countries. Our trademarks may not be used in connection with any product or service without the prior written consent of PT Studio Kado Indonesia.</p>
-<p>12. <strong>Copyright Policy</strong></p>
-<p>We respect the intellectual property rights of others. It is our policy to respond to any claim that Content posted on Service infringes on the copyright or other intellectual property rights (“Infringement”) of any person or entity.</p>
-<p>If you are a copyright owner, or authorized on behalf of one, and you believe that the copyrighted work has been copied in a way that constitutes copyright infringement, please submit your claim via email to <a href="mailto:info@studiokado.co.id">info@studiokado.co.id</a>, with the subject line: “Copyright Infringement” and include in your claim a detailed description of the alleged Infringement as detailed below, under “DMCA Notice and Procedure for Copyright Infringement Claims”</p>
-<p>You may be held accountable for damages (including costs and attorneys’ fees) for misrepresentation or bad-faith claims on the infringement of any Content found on and/or through Service on your copyright.</p>
-<p>13. <strong>DMCA Notice and Procedure for Copyright Infringement Claims</strong></p>
-<p>You may submit a notification pursuant to the Digital Millennium Copyright Act (DMCA) by providing our Copyright Agent with the following information in writing (see 17 U.S.C 512(c)(3) for further detail):</p>
-<p>0.1. an electronic or physical signature of the person authorized to act on behalf of the owner of the copyright’s interest;</p>
-<p>0.2. a description of the copyrighted work that you claim has been infringed, including the URL (i.e., web page address) of the location where the copyrighted work exists or a copy of the copyrighted work;</p>
-<p>0.3. identification of the URL or other specific location on Service where the material that you claim is infringing is located;</p>
-<p>0.4. your address, telephone number, and email address;</p>
-<p>0.5. a statement by you that you have a good faith belief that the disputed use is not authorized by the copyright owner, its agent, or the law;</p>
-<p>0.6. a statement by you, made under penalty of perjury, that the above information in your notice is accurate and that you are the copyright owner or authorized to act on the copyright owner’s behalf.</p>
-<p>You can contact our Copyright Agent via email at <a href="mailto:info@studiokado.co.id">info@studiokado.co.id</a>.</p>
-<p>14. <strong>Error Reporting and Feedback</strong></p>
-<p>You may provide us either directly at <a href="mailto:info@studiokado.co.id">info@studiokado.co.id</a> or via third party sites and tools with information and feedback concerning errors, suggestions for improvements, ideas, problems, complaints, and other matters related to our Service (“Feedback”). You acknowledge and agree that: (i) you shall not retain, acquire or assert any intellectual property right or other right, title or interest in or to the Feedback; (ii) Company may have development ideas similar to the Feedback; (iii) Feedback does not contain confidential information or proprietary information from you or any third party; and (iv) Company is not under any obligation of confidentiality with respect to the Feedback. In the event the transfer of the ownership to the Feedback is not possible due to applicable mandatory laws, you grant Company and its affiliates an exclusive, transferable, irrevocable, free-of-charge, sub-licensable, unlimited and perpetual right to use (including copy, modify, create derivative works, publish, distribute and commercialize) Feedback in any manner and for any purpose.</p>
-<p>15. <strong>Links To Other Web Sites</strong></p>
-<p>Our Service may contain links to third party web sites or services that are not owned or controlled by PT Studio Kado Indonesia.</p>
-<p>PT Studio Kado Indonesia has no control over, and assumes no responsibility for the content, privacy policies, or practices of any third party web sites or services. We do not warrant the offerings of any of these entities/individuals or their websites.</p>
-<p>For example, the outlined <a href="https://policymaker.io/terms-and-conditions/">Terms of Use</a> have been created using <a href="https://policymaker.io/">PolicyMaker.io</a>, a free web application for generating high-quality legal documents. PolicyMaker’s <a href="https://policymaker.io/terms-and-conditions/">Terms and Conditions generator</a> is an easy-to-use free tool for creating an excellent standard Terms of Service template for a website, blog, e-commerce store or app.</p>
-<p>YOU ACKNOWLEDGE AND AGREE THAT COMPANY SHALL NOT BE RESPONSIBLE OR LIABLE, DIRECTLY OR INDIRECTLY, FOR ANY DAMAGE OR LOSS CAUSED OR ALLEGED TO BE CAUSED BY OR IN CONNECTION WITH USE OF OR RELIANCE ON ANY SUCH CONTENT, GOODS OR SERVICES AVAILABLE ON OR THROUGH ANY SUCH THIRD PARTY WEB SITES OR SERVICES.</p>
-<p>WE STRONGLY ADVISE YOU TO READ THE TERMS OF SERVICE AND PRIVACY POLICIES OF ANY THIRD PARTY WEB SITES OR SERVICES THAT YOU VISIT.</p>
-<p>16. <strong>Disclaimer Of Warranty</strong></p>
-<p>THESE SERVICES ARE PROVIDED BY COMPANY ON AN “AS IS” AND “AS AVAILABLE” BASIS. COMPANY MAKES NO REPRESENTATIONS OR WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED, AS TO THE OPERATION OF THEIR SERVICES, OR THE INFORMATION, CONTENT OR MATERIALS INCLUDED THEREIN. YOU EXPRESSLY AGREE THAT YOUR USE OF THESE SERVICES, THEIR CONTENT, AND ANY SERVICES OR ITEMS OBTAINED FROM US IS AT YOUR SOLE RISK.</p>
-<p>NEITHER COMPANY NOR ANY PERSON ASSOCIATED WITH COMPANY MAKES ANY WARRANTY OR REPRESENTATION WITH RESPECT TO THE COMPLETENESS, SECURITY, RELIABILITY, QUALITY, ACCURACY, OR AVAILABILITY OF THE SERVICES. WITHOUT LIMITING THE FOREGOING, NEITHER COMPANY NOR ANYONE ASSOCIATED WITH COMPANY REPRESENTS OR WARRANTS THAT THE SERVICES, THEIR CONTENT, OR ANY SERVICES OR ITEMS OBTAINED THROUGH THE SERVICES WILL BE ACCURATE, RELIABLE, ERROR-FREE, OR UNINTERRUPTED, THAT DEFECTS WILL BE CORRECTED, THAT THE SERVICES OR THE SERVER THAT MAKES IT AVAILABLE ARE FREE OF VIRUSES OR OTHER HARMFUL COMPONENTS OR THAT THE SERVICES OR ANY SERVICES OR ITEMS OBTAINED THROUGH THE SERVICES WILL OTHERWISE MEET YOUR NEEDS OR EXPECTATIONS.</p>
-<p>COMPANY HEREBY DISCLAIMS ALL WARRANTIES OF ANY KIND, WHETHER EXPRESS OR IMPLIED, STATUTORY, OR OTHERWISE, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF MERCHANTABILITY, NON-INFRINGEMENT, AND FITNESS FOR PARTICULAR PURPOSE.</p>
-<p>THE FOREGOING DOES NOT AFFECT ANY WARRANTIES WHICH CANNOT BE EXCLUDED OR LIMITED UNDER APPLICABLE LAW.</p>
-<p>17. <strong>Limitation Of Liability</strong></p>
-<p>EXCEPT AS PROHIBITED BY LAW, YOU WILL HOLD US AND OUR OFFICERS, DIRECTORS, EMPLOYEES, AND AGENTS HARMLESS FOR ANY INDIRECT, PUNITIVE, SPECIAL, INCIDENTAL, OR CONSEQUENTIAL DAMAGE, HOWEVER IT ARISES (INCLUDING ATTORNEYS’ FEES AND ALL RELATED COSTS AND EXPENSES OF LITIGATION AND ARBITRATION, OR AT TRIAL OR ON APPEAL, IF ANY, WHETHER OR NOT LITIGATION OR ARBITRATION IS INSTITUTED), WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE, OR OTHER TORTIOUS ACTION, OR ARISING OUT OF OR IN CONNECTION WITH THIS AGREEMENT, INCLUDING WITHOUT LIMITATION ANY CLAIM FOR PERSONAL INJURY OR PROPERTY DAMAGE, ARISING FROM THIS AGREEMENT AND ANY VIOLATION BY YOU OF ANY FEDERAL, STATE, OR LOCAL LAWS, STATUTES, RULES, OR REGULATIONS, EVEN IF COMPANY HAS BEEN PREVIOUSLY ADVISED OF THE POSSIBILITY OF SUCH DAMAGE. EXCEPT AS PROHIBITED BY LAW, IF THERE IS LIABILITY FOUND ON THE PART OF COMPANY, IT WILL BE LIMITED TO THE AMOUNT PAID FOR THE PRODUCTS AND/OR SERVICES, AND UNDER NO CIRCUMSTANCES WILL THERE BE CONSEQUENTIAL OR PUNITIVE DAMAGES. SOME STATES DO NOT ALLOW THE EXCLUSION OR LIMITATION OF PUNITIVE, INCIDENTAL OR CONSEQUENTIAL DAMAGES, SO THE PRIOR LIMITATION OR EXCLUSION MAY NOT APPLY TO YOU.</p>
-<p>18. <strong>Termination</strong></p>
-<p>We may terminate or suspend your account and bar access to Service immediately, without prior notice or liability, under our sole discretion, for any reason whatsoever and without limitation, including but not limited to a breach of Terms.</p>
-<p>If you wish to terminate your account, you may simply discontinue using Service.</p>
-<p>All provisions of Terms which by their nature should survive termination shall survive termination, including, without limitation, ownership provisions, warranty disclaimers, indemnity and limitations of liability.</p>
-<p>19. <strong>Governing Law</strong></p>
-<p>These Terms shall be governed and construed in accordance with the laws of Indonesia, which governing law applies to agreement without regard to its conflict of law provisions.</p>
-<p>Our failure to enforce any right or provision of these Terms will not be considered a waiver of those rights. If any provision of these Terms is held to be invalid or unenforceable by a court, the remaining provisions of these Terms will remain in effect. These Terms constitute the entire agreement between us regarding our Service and supersede and replace any prior agreements we might have had between us regarding Service.</p>
-<p>20. <strong>Changes To Service</strong></p>
-<p>We reserve the right to withdraw or amend our Service, and any service or material we provide via Service, in our sole discretion without notice. We will not be liable if for any reason all or any part of Service is unavailable at any time or for any period. From time to time, we may restrict access to some parts of Service, or the entire Service, to users, including registered users.</p>
-<p>21. <strong>Amendments To Terms</strong></p>
-<p>We may amend Terms at any time by posting the amended terms on this site. It is your responsibility to review these Terms periodically.</p>
-<p>Your continued use of the Platform following the posting of revised Terms means that you accept and agree to the changes. You are expected to check this page frequently so you are aware of any changes, as they are binding on you.</p>
-<p>By continuing to access or use our Service after any revisions become effective, you agree to be bound by the revised terms. If you do not agree to the new terms, you are no longer authorized to use Service.</p>
-<p>22. <strong>Waiver And Severability</strong></p>
-<p>No waiver by Company of any term or condition set forth in Terms shall be deemed a further or continuing waiver of such term or condition or a waiver of any other term or condition, and any failure of Company to assert a right or provision under Terms shall not constitute a waiver of such right or provision.</p>
-<p>If any provision of Terms is held by a court or other tribunal of competent jurisdiction to be invalid, illegal or unenforceable for any reason, such provision shall be eliminated or limited to the minimum extent such that the remaining provisions of Terms will continue in full force and effect.</p>
-<p>23. <strong>Acknowledgement</strong></p>
-<p>BY USING SERVICE OR OTHER SERVICES PROVIDED BY US, YOU ACKNOWLEDGE THAT YOU HAVE READ THESE TERMS OF SERVICE AND AGREE TO BE BOUND BY THEM.</p>
-<p>24. <strong>Contact Us</strong></p>
-<p>Please send your feedback, comments, requests for technical support by email: <a href="mailto:info@studiokado.co.id"><strong>info@studiokado.co.id</strong></a>.</p>
-<p>These <a href="https://policymaker.io/terms-and-conditions/">Terms of Service</a> were created for <a href="/"><strong>studiokado.co.id</strong></a> by <a href="https://policymaker.io/">PolicyMaker.io</a> on 2021-01-01.</p>
+<p><strong>Last Updated:</strong> 10 November 2026</p>
+<p>Welcome to Studiokado!</p>
+<p>These Terms and Conditions (“Terms”, “Terms of Service”) govern your access to and use of the website located at <a href="https://studiokado.co.id">https://studiokado.co.id</a> (the “Site” or “Service”), operated by <strong>PT Studio Kado Indonesia</strong> (“Company”, “we”, “our”, or “us”), a limited liability company duly established and existing under the laws of the Republic of Indonesia, having its operational office at Menara Rajawali, Ground Floor, Jl. DR. Ide Anak Agung Gde Agung, Kawasan Mega Kuningan, Jakarta Selatan 12950, Indonesia.</p>
+<p>By accessing, browsing, registering, placing an order, or otherwise using the Service, you acknowledge that you have read, understood, and agree to be bound by these Terms and our <a href="/privacy-policy">Privacy Policy</a>. If you do not agree with any part of these Terms, you must immediately discontinue your use of the Service.</p>
+
+<h2>1. Eligibility &amp; Capacity</h2>
+<p>The Service is intended exclusively for individuals who are at least eighteen (18) years of age, or the age of legal majority in their jurisdiction, or emancipated minors with legal capacity under Indonesian law (Article 330 of the Indonesian Civil Code). By accessing or making transactions on our Service, you warrant that you possess the full legal right, capacity, and authority to enter into these Terms and perform all obligations hereunder. If you represent a legal entity or corporation, you warrant that you are duly authorized to bind such entity to these Terms.</p>
+
+<h2>2. Electronic Communications &amp; Notices</h2>
+<p>2.1. By creating an account or placing an order, you consent to receive transactional and operational communications from us electronically (via email, WhatsApp, or notifications on the Site).</p>
+<p>2.2. You may also receive promotional newsletters or marketing materials. You may opt out of promotional communications at any time by clicking the “unsubscribe” link included in our emails or by contacting us at <a href="mailto:info@studiokado.co.id">info@studiokado.co.id</a>. Operational and transactional notices regarding your orders cannot be opted out of.</p>
+
+<h2>3. Orders, Purchases, and Contract Formation</h2>
+<p>3.1. <strong>Personal Orders (Retail / B2C):</strong> Orders placed directly through our automated catalog (including “Quick Hampers” and “Build Your Own Hamper”) constitute a binding offer to purchase once payment is successfully authorized.</p>
+<p>3.2. <strong>Corporate &amp; Bespoke Projects (B2B):</strong> For bulk corporate orders, custom branding, and employee onboarding kits:</p>
+<ul>
+<li>Quotations provided are valid for the period specified therein.</li>
+<li>Production commences only upon receipt of an authorized Purchase Order (PO) or signed proposal, down payment (as agreed in the quotation), and formal sign-off of digital artwork/mockups.</li>
+<li>Official Tax Invoices (Faktur Pajak) will be issued in accordance with applicable Indonesian tax regulations upon submission of valid corporate tax identity (NPWP/NIK).</li>
+</ul>
+<p>3.3. <strong>Accuracy of Information:</strong> You warrant that all information provided during checkout (including recipient names, complete shipping addresses, phone numbers, and custom greeting messages) is accurate, current, and complete. We are not liable for delayed, failed, or misdirected deliveries caused by inaccurate or incomplete shipping information provided by the customer.</p>
+<p>3.4. <strong>Right of Cancellation / Refusal:</strong> We reserve the right to decline, hold, or cancel any order at any time due to:</p>
+<ul>
+<li>Product unavailability or supply chain constraints;</li>
+<li>Obvious pricing or descriptive errors on the Site;</li>
+<li>Suspected unauthorized, fraudulent, or unlawful transactions;</li>
+<li>Inappropriate, defamatory, or unlawful wording submitted for custom engravings or greeting cards.</li>
+</ul>
+
+<h2>4. Pricing, Payments, and Billing Security</h2>
+<p>4.1. All prices displayed on the Site are quoted in Indonesian Rupiah (IDR) unless expressly stated otherwise, and may be subject to applicable taxes (including VAT / PPN) and shipping fees calculated at checkout.</p>
+<p>4.2. <strong>Payment Processing:</strong> Online transactions are processed through licensed third-party payment gateways (e.g., Xendit) complying with Bank Indonesia regulations, the National Open API Payment Standard (SNAP), and PCI-DSS security certifications. Available payment channels include Virtual Accounts, QRIS, Credit/Debit Cards, and direct corporate bank transfers to the official bank account of PT Studio Kado Indonesia.</p>
+<p>4.3. You warrant that you have lawful authorization to utilize any payment instrument applied to your transaction. We do not store sensitive credit card numbers or banking credentials on our local servers.</p>
+
+<h2>5. Custom, Personalized &amp; Perishable Goods Policy</h2>
+<p>5.1. <strong>Personalized Products:</strong> Items that have been customized with bespoke laser engraving, UV printing, embroidery, custom logo sleeves, or individualized greeting cards are produced strictly based on your submitted brief and approval.</p>
+<p>5.2. <strong>Perishable &amp; Food Items:</strong> Hampers containing artisanal snacks, confectionery, coffee, tea, or beverages are sourced from licensed producers (complying with BPOM / P-IRT regulations). Customers are responsible for verifying dietary restrictions, allergies, and storage instructions upon receipt.</p>
+<p>5.3. <strong>No Cancellation on Custom Production:</strong> Once production of personalized items or corporate branding has commenced following your approval, the order cannot be cancelled, modified, or refunded.</p>
+
+<h2>6. Shipping, Delivery, and Damage Claims</h2>
+<p>6.1. <strong>Shipping Coverage:</strong> We arrange deliveries across all 34 provinces in Indonesia and select international destinations via reputable courier partners. Estimated delivery timeframes are guidelines and not guaranteed transit deadlines, as remote destinations, public holidays, or extreme weather events may affect transit times.</p>
+<p>6.2. <strong>Transfer of Risk &amp; Inspection:</strong> Risk of loss and title for items pass to you upon delivery by the carrier to the specified destination address.</p>
+<p>6.3. <strong>Damaged or Broken Items (Replacement Policy):</strong></p>
+<ul>
+<li>We generally do not issue cash refunds for purchases; however, we provide replacements for items damaged or broken during transit.</li>
+<li><strong>Mandatory Unboxing Video Requirement:</strong> To be eligible for a replacement, you must report the issue within forty-eight (48) hours of delivery by contacting our customer care along with an unbroken, unedited video unboxing from the unopened outer package to the damaged item, showing the shipping label clearly.</li>
+<li>If a damaged item is out of stock, we will offer a replacement item of equal or higher value, or a store credit voucher.</li>
+</ul>
+
+<h2>7. Intellectual Property Rights</h2>
+<p>7.1. All content, designs, concepts, logos, graphics, icons, images, photographs, text, website source code, and arrangement thereof on the Service are the exclusive intellectual property of PT Studio Kado Indonesia or its content licensors, protected under Law No. 28 of 2014 on Copyright and Law No. 20 of 2016 on Trademarks and Geographical Indications.</p>
+<p>7.2. You may not copy, reproduce, scrape, mirror, reverse engineer, distribute, publish, or commercially exploit any material from our Service without prior express written consent from us.</p>
+<p>7.3. <strong>Customer Trademarks (Corporate Clients):</strong> For B2B orders involving company branding, you grant us a non-exclusive, royalty-free license to reproduce your company name, logo, and trademark solely for the purpose of fulfilling your order and displaying completed non-confidential project references in our portfolio, unless a non-disclosure agreement (NDA) specifying otherwise has been executed.</p>
+
+<h2>8. Intellectual Property Infringement &amp; Takedown</h2>
+<p>We respect the intellectual property rights of others. If you believe in good faith that any content available on or through the Service infringes your copyright or trademark, please send a written notification to our designated compliance officer at <a href="mailto:info@studiokado.co.id">info@studiokado.co.id</a> containing:</p>
+<ol>
+<li>Physical or electronic signature of the authorized intellectual property owner;</li>
+<li>Clear identification of the protected work claimed to be infringed;</li>
+<li>Direct URL or exact location on the Service where the allegedly infringing material is located;</li>
+<li>Your contact details (full name, address, phone number, and email);</li>
+<li>A statement of good faith belief that the disputed use is unauthorized;</li>
+<li>A statement made under penalty of perjury that the information in your notice is accurate.</li>
+</ol>
+
+<h2>9. Prohibited Uses of the Service</h2>
+<p>You agree not to use the Service:</p>
+<p>9.1. For any unlawful purpose or in violation of any applicable local, national (e.g., Law No. 1 of 2024 on ITE), or international law or regulation;</p>
+<p>9.2. To submit or transmit fraudulent, deceptive, defamatory, obscene, harassing, or discriminatory content;</p>
+<p>9.3. To scrape, crawl, harvest, data-mine, or extract content using automated bots, spiders, or AI scraping tools without our explicit authorization;</p>
+<p>9.4. To introduce malicious code, trojan horses, viruses, worms, or attempt unauthorized access to our servers, databases, or API endpoints;</p>
+<p>9.5. To attack the Service via denial-of-service (DoS/DDoS) attacks or deliberately overburden our infrastructure;</p>
+<p>9.6. To impersonate the Company, our staff, or another user, or misrepresent an affiliation with any person or entity.</p>
+
+<h2>10. Data Protection &amp; Privacy Compliance</h2>
+<p>We are committed to safeguarding personal data in compliance with Law No. 27 of 2022 on Personal Data Protection (UU PDP). Personal data processed in connection with your orders (including sender and recipient names, addresses, phone numbers, and payment records) is collected and processed strictly to perform contractual obligations and deliver our services. Full details on data retention, security measures, and your rights as a data subject are set forth in our <a href="/privacy-policy">Privacy Policy</a>.</p>
+
+<h2>11. Disclaimer of Warranties</h2>
+<p>11.1. THE SERVICE AND ALL PRODUCTS OFFERED ARE PROVIDED ON AN “AS IS” AND “AS AVAILABLE” BASIS WITHOUT WARRANTIES OF ANY KIND, EITHER EXPRESS OR IMPLIED.</p>
+<p>11.2. TO THE MAXIMUM EXTENT PERMITTED BY LAW, WE DISCLAIM ALL WARRANTIES, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT.</p>
+<p>11.3. WE DO NOT WARRANT THAT THE SERVICE WILL BE UNINTERRUPTED, COMPLETELY ERROR-FREE, SECURE, OR FREE FROM HARMFUL COMPONENTS, OR THAT DELAYS CAUSED BY THIRD-PARTY CARRIERS OR FORCE MAJEURE EVENTS WILL NOT OCCUR.</p>
+
+<h2>12. Limitation of Liability</h2>
+<p>12.1. TO THE FULLEST EXTENT PERMITTED BY APPLICABLE INDONESIAN LAW, IN NO EVENT SHALL PT STUDIO KADO INDONESIA, ITS DIRECTORS, EMPLOYEES, AGENTS, OR AFFILIATES BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, PUNITIVE, OR CONSEQUENTIAL DAMAGES (INCLUDING LOSS OF PROFITS, GOODWILL, DATA, OR BUSINESS INTERRUPTION) ARISING OUT OF OR IN CONNECTION WITH YOUR USE OF THE SERVICE OR PURCHASED PRODUCTS.</p>
+<p>12.2. OUR TOTAL AGGREGATE LIABILITY FOR ANY CLAIM ARISING OUT OF OR RELATING TO THESE TERMS OR ANY PURCHASE SHALL BE LIMITED TO THE TOTAL AMOUNT ACTUALLY PAID BY YOU TO THE COMPANY FOR THE SPECIFIC ORDER GIVING RISE TO SUCH CLAIM.</p>
+
+<h2>13. Force Majeure</h2>
+<p>Neither party shall be held liable for any failure or delay in performance resulting from causes beyond its reasonable control, including but not limited to acts of God, earthquakes, floods, fires, epidemics, pandemics, government restrictions, embargos, national courier service disruptions, civil disturbances, strikes, or widespread internet/infrastructure failures.</p>
+
+<h2>14. Termination</h2>
+<p>14.1. We reserve the right to suspend or terminate your account and restrict your access to the Service immediately, without prior notice, in our sole discretion, if we reasonably determine that you have violated these Terms, engaged in fraudulent activities, or infringed the rights of others.</p>
+<p>14.2. All provisions that by their nature should survive termination shall survive, including ownership of intellectual property, indemnity, warranty disclaimers, and limitation of liability.</p>
+
+<h2>15. Governing Law and Dispute Resolution</h2>
+<p>15.1. These Terms shall be governed by, interpreted, and construed in accordance with the laws of the Republic of Indonesia, without regard to conflict of law principles.</p>
+<p>15.2. In the event of any dispute, controversy, or claim arising out of or relating to these Terms or our Service, the parties agree to first seek an amicable resolution through good-faith mutual negotiations.</p>
+<p>15.3. If such dispute cannot be resolved amicably within thirty (30) calendar days, the dispute shall be submitted to the exclusive jurisdiction of the District Court of South Jakarta (Pengadilan Negeri Jakarta Selatan).</p>
+
+<h2>16. Language &amp; Prevailing Version</h2>
+<p>These Terms are prepared in English and may be translated into Bahasa Indonesia. In the event of any inconsistency or divergence between the English version and the Bahasa Indonesia version, the relevant provisions shall be interpreted in accordance with Law No. 24 of 2009 of the Republic of Indonesia.</p>
+
+<h2>17. Severability &amp; Entire Agreement</h2>
+<p>17.1. If any provision of these Terms is found to be invalid, unlawful, or unenforceable by a court of competent jurisdiction, that provision shall be severed or limited to the minimum extent necessary, and the remaining provisions shall remain in full force and effect.</p>
+<p>17.2. These Terms, together with our Privacy Policy and any written commercial quotation/contract executed for corporate orders, constitute the entire agreement between you and PT Studio Kado Indonesia regarding the Service.</p>
+
+<h2>18. Amendments to Terms</h2>
+<p>We reserve the right to revise or update these Terms at any time by publishing the amended version on this page with an updated “Last Updated” date. Your continued use of the Site or placement of orders after any amendments become effective constitutes your acceptance of the updated Terms.</p>
+
+<h2>19. Contact and Inquiries</h2>
+<p>For questions, notices, corporate legal inquiries, or customer support regarding these Terms, please contact us via:</p>
+<ul>
+<li><strong>Company Name:</strong> PT Studio Kado Indonesia</li>
+<li><strong>Operational Address:</strong> Menara Rajawali, Ground Floor, Jl. DR. Ide Anak Agung Gde Agung, Kawasan Mega Kuningan, Jakarta Selatan, DKI Jakarta 12950, Indonesia</li>
+<li><strong>Official Email:</strong> <a href="mailto:info@studiokado.co.id">info@studiokado.co.id</a> / <a href="mailto:contact@studiokado.co.id">contact@studiokado.co.id</a></li>
+<li><strong>Official WhatsApp:</strong> <a href="https://wa.me/6281282098155">+62 812-8209-8155</a></li>
+</ul>
 `;
 
 export const privacy = `
-<p>Effective date: 2021-01-01</p>
-<p>1. <strong>Introduction</strong></p>
-<p>Welcome to <strong>PT Studio Kado Indonesia</strong>.</p>
-<p><strong>PT Studio Kado Indonesia</strong> (“us”, “we”, or “our”) operates <a href="/"><strong>studiokado.co.id</strong></a> (hereinafter referred to as <strong>“Service”</strong>).</p>
-<p>Our Privacy Policy governs your visit to <a href="/"><strong>studiokado.co.id</strong></a>, and explains how we collect, safeguard and disclose information that results from your use of our Service.</p>
-<p>We use your data to provide and improve Service. By using Service, you agree to the collection and use of information in accordance with this policy. Unless otherwise defined in this Privacy Policy, the terms used in this Privacy Policy have the same meanings as in our Terms and Conditions.</p>
-<p>Our Terms and Conditions (<strong>“Terms”</strong>) govern all use of our Service and together with the Privacy Policy constitutes your agreement with us (<strong>“agreement”</strong>).</p>
-<p>2. <strong>Definitions</strong></p>
-<p><strong>SERVICE</strong> means the <a href="/">studiokado.co.id</a> website operated by PT Studio Kado Indonesia.</p>
-<p><strong>PERSONAL DATA</strong> means data about a living individual who can be identified from those data (or from those and other information either in our possession or likely to come into our possession).</p>
-<p><strong>USAGE DATA</strong> is data collected automatically either generated by the use of Service or from Service infrastructure itself (for example, the duration of a page visit).</p>
-<p><strong>COOKIES</strong> are small files stored on your device (computer or mobile device).</p>
-<p><strong>DATA CONTROLLER</strong> means a natural or legal person who (either alone or jointly or in common with other persons) determines the purposes for which and the manner in which any personal data are, or are to be, processed. For the purpose of this Privacy Policy, we are a Data Controller of your data.</p>
-<p><strong>DATA PROCESSORS (OR SERVICE PROVIDERS)</strong> means any natural or legal person who processes the data on behalf of the Data Controller. We may use the services of various Service Providers in order to process your data more effectively.</p>
-<p><strong>DATA SUBJECT</strong> is any living individual who is the subject of Personal Data.</p>
-<p><strong>THE USER</strong> is the individual using our Service. The User corresponds to the Data Subject, who is the subject of Personal Data.</p>
-<p>3. <strong>Information Collection and Use</strong></p>
-<p>We collect several different types of information for various purposes to provide and improve our Service to you.</p>
-<p>4. <strong>Types of Data Collected</strong></p>
-<p><strong>Personal Data</strong></p>
-<p>While using our Service, we may ask you to provide us with certain personally identifiable information that can be used to contact or identify you (<strong>“Personal Data”</strong>). Personally identifiable information may include, but is not limited to:</p>
-<p>0.1. Email address</p>
-<p>0.2. First name and last name</p>
-<p>0.3. Phone number</p>
-<p>0.4. Address, Country, State, Province, ZIP/Postal code, City</p>
-<p>0.5. Cookies and Usage Data</p>
-<p>We may use your Personal Data to contact you with newsletters, marketing or promotional materials and other information that may be of interest to you. You may opt out of receiving any, or all, of these communications from us by following the unsubscribe link.</p>
-<p><strong>Usage Data</strong></p>
-<p>We may also collect information that your browser sends whenever you visit our Service or when you access Service by or through any device (<strong>“Usage Data”</strong>).</p>
-<p>This Usage Data may include information such as your computer’s Internet Protocol address (e.g. IP address), browser type, browser version, the pages of our Service that you visit, the time and date of your visit, the time spent on those pages, unique device identifiers and other diagnostic data.</p>
-<p>When you access Service with a device, this Usage Data may include information such as the type of device you use, your device unique ID, the IP address of your device, your device operating system, the type of Internet browser you use, unique device identifiers and other diagnostic data.</p>
-<p><strong>Location Data</strong></p>
-<p>We may use and store information about your location if you give us permission to do so (<strong>“Location Data”</strong>). We use this data to provide features of our Service, to improve and customize our Service.</p>
-<p>You can enable or disable location services when you use our Service at any time by way of your device settings.</p>
-<p><strong>Tracking Cookies Data</strong></p>
-<p>We use cookies and similar tracking technologies to track the activity on our Service and we hold certain information.</p>
-<p>Cookies are files with a small amount of data which may include an anonymous unique identifier. Cookies are sent to your browser from a website and stored on your device. Other tracking technologies are also used such as beacons, tags and scripts to collect and track information and to improve and analyze our Service.</p>
-<p>You can instruct your browser to refuse all cookies or to indicate when a cookie is being sent. However, if you do not accept cookies, you may not be able to use some portions of our Service.</p>
-<p>Examples of Cookies we use:</p>
-<p>0.1. <strong>Session Cookies:</strong> We use Session Cookies to operate our Service.</p>
-<p>0.2. <strong>Preference Cookies:</strong> We use Preference Cookies to remember your preferences and various settings.</p>
-<p>0.3. <strong>Security Cookies:</strong> We use Security Cookies for security purposes.</p>
-<p>0.4. <strong>Advertising Cookies:</strong> Advertising Cookies are used to serve you with advertisements that may be relevant to you and your interests.</p>
-<p><strong>Other Data</strong></p>
-<p>While using our Service, we may also collect the following information: sex, age, date of birth, place of birth, citizenship, location, telephone number (work, mobile), information on marital status and other data.</p>
-<p>5. <strong>Use of Data</strong></p>
-<p>PT Studio Kado Indonesia uses the collected data for various purposes:</p>
-<p>0.1. to provide and maintain our Service;</p>
-<p>0.2. to notify you about changes to our Service;</p>
-<p>0.3. to allow you to participate in interactive features of our Service when you choose to do so;</p>
-<p>0.4. to provide customer support;</p>
-<p>0.5. to gather analysis or valuable information so that we can improve our Service;</p>
-<p>0.6. to monitor the usage of our Service;</p>
-<p>0.7. to detect, prevent and address technical issues;</p>
-<p>0.8. to fulfil any other purpose for which you provide it;</p>
-<p>0.9. to carry out our obligations and enforce our rights arising from any contracts entered into between you and us, including for billing and collection;</p>
-<p>0.10. to provide you with notices about your account and/or subscription, including expiration and renewal notices, email-instructions, etc.;</p>
-<p>0.11. to provide you with news, special offers and general information about other goods, services and events which we offer that are similar to those that you have already purchased or enquired about unless you have opted not to receive such information;</p>
-<p>0.12. in any other way we may describe when you provide the information;</p>
-<p>0.13. for any other purpose with your consent.</p>
-<p>6. <strong>Retention of Data</strong></p>
-<p>We will retain your Personal Data only for as long as is necessary for the purposes set out in this Privacy Policy. We will retain and use your Personal Data to the extent necessary to comply with our legal obligations (for example, if we are required to retain your data to comply with applicable laws), resolve disputes, and enforce our legal agreements and policies.</p>
-<p>We will also retain Usage Data for internal analysis purposes. Usage Data is generally retained for a shorter period, except when this data is used to strengthen the security or to improve the functionality of our Service, or we are legally obligated to retain this data for longer time periods.</p>
-<p>7. <strong>Transfer of Data</strong></p>
-<p>Your information, including Personal Data, may be transferred to – and maintained on – computers located outside of your state, province, country or other governmental jurisdiction where the data protection laws may differ from those of your jurisdiction.</p>
-<p>If you are located outside Indonesia and choose to provide information to us, please note that we transfer the data, including Personal Data, to Indonesia and process it there.</p>
-<p>Your consent to this Privacy Policy followed by your submission of such information represents your agreement to that transfer.</p>
-<p>PT Studio Kado Indonesia will take all the steps reasonably necessary to ensure that your data is treated securely and in accordance with this Privacy Policy and no transfer of your Personal Data will take place to an organisation or a country unless there are adequate controls in place including the security of your data and other personal information.</p>
-<p>8. <strong>Disclosure of Data</strong></p>
-<p>We may disclose personal information that we collect, or you provide:</p>
-<p>0.1. <strong>Disclosure for Law Enforcement.</strong></p>
-<p>Under certain circumstances, we may be required to disclose your Personal Data if required to do so by law or in response to valid requests by public authorities.</p>
-<p>0.2. <strong>Business Transaction.</strong></p>
-<p>If we or our subsidiaries are involved in a merger, acquisition or asset sale, your Personal Data may be transferred.</p>
-<p>0.3. <strong>Other cases. We may disclose your information also:</strong></p>
-<p>0.3.1. to our subsidiaries and affiliates;</p>
-<p>0.3.2. to contractors, service providers, and other third parties we use to support our business;</p>
-<p>0.3.3. to fulfill the purpose for which you provide it;</p>
-<p>0.3.4. for the purpose of including your company’s logo on our website;</p>
-<p>0.3.5. for any other purpose disclosed by us when you provide the information;</p>
-<p>0.3.6. with your consent in any other cases;</p>
-<p>0.3.7. if we believe disclosure is necessary or appropriate to protect the rights, property, or safety of the Company, our customers, or others.</p>
-<p>9. <strong>Security of Data</strong></p>
-<p>The security of your data is important to us but remember that no method of transmission over the Internet or method of electronic storage is 100% secure. While we strive to use commercially acceptable means to protect your Personal Data, we cannot guarantee its absolute security.</p>
-<p>10. <strong>Your Data Protection Rights Under General Data Protection Regulation (GDPR)</strong></p>
-<p>If you are a resident of the European Union (EU) and European Economic Area (EEA), you have certain data protection rights, covered by GDPR.</p>
-<p>We aim to take reasonable steps to allow you to correct, amend, delete, or limit the use of your Personal Data.</p>
-<p>If you wish to be informed what Personal Data we hold about you and if you want it to be removed from our systems, please email us at <a href="mailto:info@studiokado.co.id"><strong>info@studiokado.co.id</strong></a>.</p>
-<p>In certain circumstances, you have the following data protection rights:</p>
-<p>0.1. the right to access, update or to delete the information we have on you;</p>
-<p>0.2. the right of rectification. You have the right to have your information rectified if that information is inaccurate or incomplete;</p>
-<p>0.3. the right to object. You have the right to object to our processing of your Personal Data;</p>
-<p>0.4. the right of restriction. You have the right to request that we restrict the processing of your personal information;</p>
-<p>0.5. the right to data portability. You have the right to be provided with a copy of your Personal Data in a structured, machine-readable and commonly used format;</p>
-<p>0.6. the right to withdraw consent. You also have the right to withdraw your consent at any time where we rely on your consent to process your personal information;</p>
-<p>Please note that we may ask you to verify your identity before responding to such requests. Please note, we may not able to provide Service without some necessary data.</p>
-<p>You have the right to complain to a Data Protection Authority about our collection and use of your Personal Data. For more information, please contact your local data protection authority in the European Economic Area (EEA).</p>
-<p>11. <strong>Your Data Protection Rights under the California Privacy Protection Act (CalOPPA)</strong></p>
-<p>CalOPPA is the first state law in the nation to require commercial websites and online services to post a privacy policy. The law’s reach stretches well beyond California to require a person or company in the United States (and conceivable the world) that operates websites collecting personally identifiable information from California consumers to post a conspicuous privacy policy on its website stating exactly the information being collected and those individuals with whom it is being shared, and to comply with this policy.</p>
-<p>According to CalOPPA we agree to the following:</p>
-<p>0.1. users can visit our site anonymously;</p>
-<p>0.2. our Privacy Policy link includes the word “Privacy”, and can easily be found on the home page of our website;</p>
-<p>0.3. users will be notified of any privacy policy changes on our Privacy Policy Page;</p>
-<p>0.4. users are able to change their personal information by emailing us at <a href="mailto:info@studiokado.co.id"><strong>info@studiokado.co.id</strong></a>.</p>
-<p>Our Policy on “Do Not Track” Signals:</p>
-<p>We honor Do Not Track signals and do not track, plant cookies, or use advertising when a Do Not Track browser mechanism is in place. Do Not Track is a preference you can set in your web browser to inform websites that you do not want to be tracked.</p>
-<p>You can enable or disable Do Not Track by visiting the Preferences or Settings page of your web browser.</p>
-<p>12. <strong>Your Data Protection Rights under the California Consumer Privacy Act (CCPA)</strong></p>
-<p>If you are a California resident, you are entitled to learn what data we collect about you, ask to delete your data and not to sell (share) it. To exercise your data protection rights, you can make certain requests and ask us:</p>
-<p><strong>0.1. What personal information we have about you. If you make this request, we will return to you:</strong></p>
-<p>0.0.1. The categories of personal information we have collected about you.</p>
-<p>0.0.2. The categories of sources from which we collect your personal information.</p>
-<p>0.0.3. The business or commercial purpose for collecting or selling your personal information.</p>
-<p>0.0.4. The categories of third parties with whom we share personal information.</p>
-<p>0.0.5. The specific pieces of personal information we have collected about you.</p>
-<p>0.0.6. A list of categories of personal information that we have sold, along with the category of any other company we sold it to. If we have not sold your personal information, we will inform you of that fact.</p>
-<p>0.0.7. A list of categories of personal information that we have disclosed for a business purpose, along with the category of any other company we shared it with.</p>
-<p>Please note, you are entitled to ask us to provide you with this information up to two times in a rolling twelve-month period. When you make this request, the information provided may be limited to the personal information we collected about you in the previous 12 months.</p>
-<p><strong>0.2. To delete your personal information. If you make this request, we will delete the personal information we hold about you as of the date of your request from our records and direct any service providers to do the same. In some cases, deletion may be accomplished through de-identification of the information. If you choose to delete your personal information, you may not be able to use certain functions that require your personal information to operate.</strong></p>
-<p><strong>0.3. To stop selling your personal information. We don’t sell or rent your personal information to any third parties for any purpose. We do not sell your personal information for monetary consideration. However, under some circumstances, a transfer of personal information to a third party, or within our family of companies, without monetary consideration may be considered a “sale” under California law. You are the only owner of your Personal Data and can request disclosure or deletion at any time.</strong></p>
-<p>If you submit a request to stop selling your personal information, we will stop making such transfers.</p>
-<p>Please note, if you ask us to delete or stop selling your data, it may impact your experience with us, and you may not be able to participate in certain programs or membership services which require the usage of your personal information to function. But in no circumstances, we will discriminate against you for exercising your rights.</p>
-<p>To exercise your California data protection rights described above, please send your request(s) by email: <a href="mailto:info@studiokado.co.id"><strong>info@studiokado.co.id</strong></a>.</p>
-<p>Your data protection rights, described above, are covered by the CCPA, short for the California Consumer Privacy Act. To find out more, visit the official California Legislative Information website. The CCPA took effect on 01/01/2020.</p>
-<p>13. <strong>Service Providers</strong></p>
-<p>We may employ third party companies and individuals to facilitate our Service (<strong>“Service Providers”</strong>), provide Service on our behalf, perform Service-related services or assist us in analysing how our Service is used.</p>
-<p>These third parties have access to your Personal Data only to perform these tasks on our behalf and are obligated not to disclose or use it for any other purpose.</p>
-<p>14. <strong>Analytics</strong></p>
-<p>We may use third-party Service Providers to monitor and analyze the use of our Service.</p>
-<p>15. <strong>CI/CD tools</strong></p>
-<p>We may use third-party Service Providers to automate the development process of our Service.</p>
-<p>16. <strong>Behavioral Remarketing</strong></p>
-<p>We may use remarketing services to advertise on third party websites to you after you visited our Service. We and our third-party vendors use cookies to inform, optimise and serve ads based on your past visits to our Service.</p>
-<p>17. <strong>Payments</strong></p>
-<p>We may provide paid products and/or services within Service. In that case, we use third-party services for payment processing (e.g. payment processors).</p>
-<p>We will not store or collect your payment card details. That information is provided directly to our third-party payment processors whose use of your personal information is governed by their Privacy Policy. These payment processors adhere to the standards set by PCI-DSS as managed by the PCI Security Standards Council, which is a joint effort of brands like Visa, Mastercard, American Express and Discover. PCI-DSS requirements help ensure the secure handling of payment information.</p>
-<p>18. <strong>Links to Other Sites</strong></p>
-<p>Our Service may contain links to other sites that are not operated by us. If you click a third party link, you will be directed to that third party’s site. We strongly advise you to review the Privacy Policy of every site you visit.</p>
-<p>We have no control over and assume no responsibility for the content, privacy policies or practices of any third party sites or services.</p>
-<p>For example, the outlined <a href="https://policymaker.io/privacy-policy/">privacy policy</a> has been made using <a href="https://policymaker.io/">PolicyMaker.io</a>, a free tool that helps create high-quality legal documents. PolicyMaker’s <a href="https://policymaker.io/privacy-policy/">privacy policy generator</a> is an easy-to-use tool for creating a <a href="https://policymaker.io/blog-privacy-policy/">privacy policy for blog</a>, website, e-commerce store or mobile app.</p>
-<p>19. <strong>Children’s Privacy</strong></p>
-<p>Our Services are not intended for use by children under the age of 18 (<strong>“Child”</strong> or <strong>“Children”</strong>).</p>
-<p>We do not knowingly collect personally identifiable information from Children under 18. If you become aware that a Child has provided us with Personal Data, please contact us. If we become aware that we have collected Personal Data from Children without verification of parental consent, we take steps to remove that information from our servers.</p>
-<p>20. <strong>Changes to This Privacy Policy</strong></p>
-<p>We may update our Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page.</p>
-<p>We will let you know via email and/or a prominent notice on our Service, prior to the change becoming effective and update “effective date” at the top of this Privacy Policy.</p>
-<p>You are advised to review this Privacy Policy periodically for any changes. Changes to this Privacy Policy are effective when they are posted on this page.</p>
-<p>21. <strong>Contact Us</strong></p>
-<p>If you have any questions about this Privacy Policy, please contact us by email: <a href="mailto:info@studiokado.co.id"><strong>info@studiokado.co.id</strong></a>.</p>
-<p>This <a href="https://policymaker.io/privacy-policy/">Privacy Policy</a> was created for <a href="/"><strong>studiokado.co.id</strong></a> by <a href="https://policymaker.io/">PolicyMaker.io</a> on 2021-01-01.</p>
+<p><strong>Effective Date:</strong> 10 November 2026<br><strong>Last Reviewed / Updated:</strong> 2026</p>
+
+<h2>1. Introduction &amp; Identity of Data Controller</h2>
+<p>Welcome to Studiokado!</p>
+<p><strong>PT Studio Kado Indonesia</strong> (“Company”, “we”, “our”, or “us”), operating through <a href="https://studiokado.co.id">https://studiokado.co.id</a> (the “Service” or “Site”), is committed to safeguarding the privacy and personal data of our customers, website visitors, and gift recipients.</p>
+<p>This Privacy Policy explains how we collect, use, process, disclose, retain, and protect your personal data in full compliance with Law No. 27 of 2022 on Personal Data Protection of the Republic of Indonesia (UU PDP), as well as applicable global standards including the EU General Data Protection Regulation (GDPR) and the California Consumer Privacy Act as amended by the California Privacy Rights Act (CCPA/CPRA).</p>
+<p>For the purpose of applicable data protection laws, PT Studio Kado Indonesia, having its registered and operational office at Menara Rajawali, Ground Floor, Jl. DR. Ide Anak Agung Gde Agung, Kawasan Mega Kuningan, Jakarta Selatan 12950, Indonesia, acts as the Data Controller (<em>Pengendali Data Pribadi</em>).</p>
+
+<h2>2. Definitions</h2>
+<ul>
+<li><strong>Personal Data:</strong> Any data regarding an identified or identifiable natural person, either individually or combined with other information, directly or indirectly through electronic or non-electronic systems.</li>
+<li><strong>Data Subject:</strong> The individual to whom the Personal Data relates (including buyers, corporate representatives, and gift recipients).</li>
+<li><strong>Data Controller:</strong> PT Studio Kado Indonesia, which determines the purposes and methods of processing Personal Data.</li>
+<li><strong>Data Processor:</strong> Any third-party partner, vendor, or contractor processing Personal Data on our behalf under a valid data processing agreement.</li>
+<li><strong>Service:</strong> The website studiokado.co.id, custom hamper builders, customer service channels, and related online gifting services.</li>
+</ul>
+
+<h2>3. Categories of Personal Data We Collect</h2>
+<h3>3.1. Data Provided Directly by You (The Purchaser / Client)</h3>
+<ul>
+<li><strong>Identity &amp; Contact Details:</strong> Full name, email address, mobile/WhatsApp telephone number, and billing address.</li>
+<li><strong>Account Information:</strong> Username, encrypted password, order history, and saved addresses.</li>
+<li><strong>Corporate B2B Data:</strong> Company name, business registration, Tax Identification Number (NPWP/NIK) for issuing official Tax Invoices (Faktur Pajak), job title, and company email.</li>
+</ul>
+<h3>3.2. Gift Recipient Data (Third-Party Information)</h3>
+<p>When you order gifts or hampers to be delivered directly to third parties:</p>
+<ul>
+<li>We collect the Recipient’s full name, delivery address, phone number, and any custom message written on the gift card.</li>
+<li><strong>Our Commitment:</strong> Recipient data is utilized strictly to fulfill delivery and transit logistics. We never sell recipient data, nor do we enroll gift recipients in unsolicited promotional mailing lists without their independent consent.</li>
+</ul>
+<h3>3.3. Customization &amp; Personalization Content</h3>
+<ul>
+<li>Names, dates, initials, or bespoke wording submitted for laser engraving, UV printing, or hot-stamping foil.</li>
+<li>Custom logos, corporate branding guidelines, or photographs submitted for greeting cards, box packaging, and personalized merchandise.</li>
+</ul>
+<h3>3.4. Automatically Collected Technical &amp; Usage Data</h3>
+<ul>
+<li><strong>Device &amp; Connection Data:</strong> IP address, browser type and version, operating system, device identifiers, and network information.</li>
+<li><strong>Site Interaction Data:</strong> Pages visited, duration of visit, bounce rate, referrers, and hamper builder session progress.</li>
+<li><strong>Cookies and Tracking Technologies:</strong> Session, security, analytical, and marketing cookies (see Section 12).</li>
+</ul>
+<h3>3.5. Financial and Payment Data</h3>
+<ul>
+<li>Payments are routed directly through licensed, PCI-DSS compliant third-party payment gateways (e.g., Xendit) and financial institutions.</li>
+<li>We do not collect or store raw credit/debit card numbers, CVVs, or bank PINs on our servers. We receive only transaction authorization tokens and payment confirmation statuses.</li>
+</ul>
+
+<h2>4. Legal Basis for Data Processing (UU PDP Article 20)</h2>
+<p>We process your Personal Data under one or more of the following lawful bases:</p>
+<ol>
+<li><strong>Performance of a Contract:</strong> Processing is necessary to build, customize, invoice, package, and deliver your gift orders.</li>
+<li><strong>Consent:</strong> Where you have granted explicit, recorded consent (e.g., subscribing to promotional newsletters or non-essential marketing cookies).</li>
+<li><strong>Legal Obligations:</strong> Complying with statutory reporting, accounting, tax invoice regulations (Faktur Pajak PPN), and law enforcement requests.</li>
+<li><strong>Legitimate Interests:</strong> Maintaining service security, preventing fraud, managing customer inquiries, and improving site functionality, balanced against your fundamental privacy rights.</li>
+</ol>
+
+<h2>5. Purposes of Processing Personal Data</h2>
+<p>We use the collected data for the following specific purposes:</p>
+<ul>
+<li><strong>Order Fulfillment:</strong> Processing transactions, assembling custom gift boxes, engraving personalized items, and arranging courier delivery.</li>
+<li><strong>Customer Support:</strong> Resolving order inquiries, order modifications, tracking shipments, and handling transit damage replacement claims.</li>
+<li><strong>Tax and Accounting:</strong> Issuing invoices, payment receipts, and corporate tax compliance.</li>
+<li><strong>Service Optimization:</strong> Diagnosing technical errors, conducting website analytics, and improving online usability.</li>
+<li><strong>Marketing Communications:</strong> Delivering seasonal hamper catalogs, promotions, and corporate gifting guides, subject to your opt-out right at any time.</li>
+</ul>
+
+<h2>6. Sharing and Disclosure of Personal Data</h2>
+<p>We do not sell, rent, or trade your Personal Data. We share data only with trusted third parties under strict confidentiality and security terms:</p>
+<ol>
+<li><strong>Logistics &amp; Courier Partners:</strong> Third-party logistics carriers (e.g., JNE, J&amp;T, SiCepat, DHL, GoSend/GrabExpress) solely to complete physical delivery to the recipient’s address.</li>
+<li><strong>Payment Gateways:</strong> Licensed payment processors (e.g., Xendit) to authorize transactions securely.</li>
+<li><strong>Cloud Infrastructure &amp; IT Service Providers:</strong> Secure cloud hosting, database management, and transactional messaging platforms (email and WhatsApp API providers).</li>
+<li><strong>Corporate Client Portfolio References:</strong> With corporate clients’ prior consent or contract terms, displaying completed non-confidential project merchandise in our portfolio.</li>
+<li><strong>Legal &amp; Law Enforcement:</strong> When required by valid subpoenas, court orders, or Indonesian regulatory authorities under applicable laws.</li>
+<li><strong>Corporate Transactions:</strong> In connection with any merger, acquisition, or restructuring of PT Studio Kado Indonesia, subject to confidentiality covenants.</li>
+</ol>
+
+<h2>7. Cross-Border Data Transfers</h2>
+<p>As a company operating in Indonesia, your data is primarily hosted and processed in Indonesia. Where we utilize cloud infrastructure, analytics, or enterprise tools hosted abroad, we ensure that:</p>
+<ul>
+<li>The destination jurisdiction has equal or higher data protection standards; or</li>
+<li>Adequate binding contractual safeguards (such as standard contractual clauses) and encryption are in place, in compliance with Article 56 of the Indonesian UU PDP.</li>
+</ul>
+
+<h2>8. Data Retention and Destruction</h2>
+<p>8.1. We retain Personal Data only for as long as necessary to fulfill the purposes set out in this Policy, or as required by Indonesian statutory regulations (e.g., retaining transactional and tax records for a minimum of five (5) to ten (10) years under Indonesian tax and corporate laws).</p>
+<p>8.2. Once the retention period expires or upon a verified deletion request from the Data Subject, we will securely delete, anonymize, or destroy the Personal Data in accordance with Article 43 and 44 of the UU PDP.</p>
+
+<h2>9. Data Security &amp; Breach Notification (SLA 72 Hours)</h2>
+<p>9.1. We employ administrative, organizational, and technical safeguards—including SSL/TLS data-in-transit encryption, access control protocols, and vulnerability monitoring—to protect your Personal Data against unauthorized access, loss, or alteration.</p>
+<p>9.2. <strong>Mandatory Breach Notification:</strong> In the unlikely event of a verified personal data breach, we will notify affected Data Subjects and the relevant Indonesian Data Protection Authority within a maximum of 3 x 24 hours (72 hours) of becoming aware of the breach, specifying the nature of the breach, affected data categories, and remediation steps taken (Article 46 of the UU PDP).</p>
+
+<h2>10. Rights of Data Subjects Under Indonesian Law (UU PDP)</h2>
+<p>Under Articles 5 to 13 of Law No. 27 of 2022 (UU PDP), you have the right to:</p>
+<ol>
+<li><strong>Right to Information:</strong> Obtain clear information regarding our identity, purpose of processing, and accountability.</li>
+<li><strong>Right to Rectification:</strong> Update, supplement, or correct inaccurate or incomplete Personal Data.</li>
+<li><strong>Right of Access &amp; Copy:</strong> Request confirmation of and access to a copy of your Personal Data held by us.</li>
+<li><strong>Right to Erasure / Deletion:</strong> Request the deletion, termination, or destruction of your Personal Data, subject to our statutory retention requirements.</li>
+<li><strong>Right to Withdraw Consent:</strong> Revoke any previously granted consent for data processing.</li>
+<li><strong>Right to Object / Restrict Processing:</strong> Object to or limit processing for automated profiling, direct marketing, or decision-making.</li>
+<li><strong>Right to Data Portability:</strong> Obtain your Personal Data in a structured, commonly used, and machine-readable format to transmit to another controller.</li>
+<li><strong>Right to Compensation:</strong> File a claim for compensation regarding unlawful processing of your Personal Data in accordance with prevailing laws.</li>
+</ol>
+<p>To exercise any of these rights, please submit a written request to <a href="mailto:dpo@studiokado.co.id">dpo@studiokado.co.id</a> or <a href="mailto:info@studiokado.co.id">info@studiokado.co.id</a>. We verify identity before processing all requests.</p>
+
+<h2>11. International Data Protection Provisions</h2>
+<h3>11.1. European Union / European Economic Area &amp; UK Residents (GDPR)</h3>
+<p>If you reside in the EU/EEA or UK, you enjoy full rights under the GDPR, including the right to lodge a complaint with your local Supervisory Authority. We ensure lawful international transfers through Standard Contractual Clauses (SCCs).</p>
+<h3>11.2. California Residents (CCPA / CPRA)</h3>
+<p>Under the California Consumer Privacy Act as amended by the CPRA:</p>
+<ul>
+<li><strong>No Sale of Personal Data:</strong> We do not sell or share your Personal Data for monetary or cross-context behavioral advertising.</li>
+<li><strong>Right to Know and Delete:</strong> You may request disclosure of data categories collected, sources, and commercial purposes, or request deletion twice in any 12-month period.</li>
+<li><strong>Non-Discrimination:</strong> We will never deny services, charge different prices, or provide a lower quality of service for exercising your statutory privacy rights.</li>
+</ul>
+
+<h2>12. Cookies and Tracking Technologies</h2>
+<p>12.1. We use cookies and similar technologies (web beacons, local storage) to provide essential site functionality, enhance performance, analyze trends, and deliver relevant promotions.</p>
+<p>12.2. <strong>Cookie Categories:</strong></p>
+<ul>
+<li><strong>Strictly Necessary Cookies:</strong> Essential for page navigation, session management, and shopping cart persistence.</li>
+<li><strong>Performance &amp; Analytics Cookies:</strong> (e.g., Google Analytics 4) Anonymously aggregate traffic data to evaluate user journeys.</li>
+<li><strong>Functional Cookies:</strong> Remember language choices (ID/EN) and saved gift preferences.</li>
+<li><strong>Marketing Cookies:</strong> Track engagement across promotional campaigns.</li>
+</ul>
+<p>12.3. You can configure your browser to decline non-essential cookies or notify you when cookies are placed. However, disabling essential cookies may impact certain interactive features (e.g., custom hamper builders).</p>
+
+<h2>13. Protection of Minors</h2>
+<p>Our Service is not directed to individuals under eighteen (18) years of age. We do not knowingly solicit or collect personal information from minors. If you believe a minor has provided us with personal information without parental consent, please contact us immediately, and we will take prompt action to delete such data from our systems.</p>
+
+<h2>14. Changes to This Privacy Policy</h2>
+<p>We may review and update this Privacy Policy periodically to reflect changes in our operational practices, new features, or evolving legal frameworks. Any changes will be posted on this page with an updated “Effective Date”. For material changes affecting your rights, we will provide conspicuous notice via our website or email.</p>
+
+<h2>15. Contact Us &amp; Data Protection Officer (DPO)</h2>
+<p>For any questions, requests to exercise your data subject rights, or privacy-related complaints, please reach out to our dedicated privacy contact:</p>
+<ul>
+<li><strong>Company Name:</strong> PT Studio Kado Indonesia</li>
+<li><strong>Attention:</strong> Data Protection Officer / Privacy Team</li>
+<li><strong>Operational Address:</strong> Menara Rajawali, Ground Floor, Jl. DR. Ide Anak Agung Gde Agung, Kawasan Mega Kuningan, Jakarta Selatan 12950, Indonesia</li>
+<li><strong>Email:</strong> <a href="mailto:dpo@studiokado.co.id">dpo@studiokado.co.id</a> / <a href="mailto:info@studiokado.co.id">info@studiokado.co.id</a></li>
+<li><strong>WhatsApp Customer Care:</strong> <a href="https://wa.me/6281282098155">+62 812-8209-8155</a></li>
+</ul>
 `;
