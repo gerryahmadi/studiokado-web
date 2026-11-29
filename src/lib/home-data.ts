@@ -72,8 +72,8 @@ export const journal = {
   ],
 } as const;
 
-// Answers are "lorem ipsum" in Framer.
-export const homeFaqKeys = ["returns", "shipping", "international"] as const;
+// Questions and answers taken from the /corporate-gift FAQ.
+export const homeFaqKeys = ["recipients", "nationwide", "international"] as const;
 
 export const specialEvent = {
   href: "/inquiry-form",
