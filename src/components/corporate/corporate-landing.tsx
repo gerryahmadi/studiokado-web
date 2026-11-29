@@ -106,6 +106,8 @@ export async function CorporateLanding({ data }: { data: CorporateLandingRespons
         <FeatureCards cards={whyUsCards.map((key) => t.whyUs.cards[key])} />
       </section>
 
+      <Testimonials items={data.testimonials} className="bg-white px-0 py-[100px]" />
+
       {/* Custom gift boxes: image grid of featured projects */}
       <section className="mx-auto flex max-w-[1200px] flex-col items-center gap-12 py-[100px] md:px-[60px]">
         <Heading label={t.customGifts.label} title={t.customGifts.title} description={t.customGifts.description} />
@@ -180,8 +182,6 @@ export async function CorporateLanding({ data }: { data: CorporateLandingRespons
           <Image src={reachMap} alt="" width={1200} height={625} unoptimized className="h-auto w-full" />
         </Reveal>
       </section>
-
-      <Testimonials items={data.testimonials} className="bg-white px-0 py-[100px]" />
 
       <Faq items={data.faq} className="bg-white px-0" />
 
