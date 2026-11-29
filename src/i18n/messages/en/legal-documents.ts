@@ -1,6 +1,7 @@
 // Long-form legal documents (English), from the Notion "Company Page Studiokado" drafts (10 November 2026).
-// Same HTML as studiokado/database/data/legal/*.en.html, which a Laravel migration loads into the CMS pages
-// `terms-and-conditions` and `privacy-policy`; keep both in sync.
+// Default copy only: the live text is edited in the CMS (Pages, templates revamp_terms / revamp_privacy) and
+// laid over this by getDictionary() (src/lib/cms-content.ts). Seeded from the same HTML
+// (studiokado/database/data/revamp/{terms,privacy}.en.json).
 // Kept as HTML strings outside the JSON dictionaries because of their size and markup.
 
 export const terms = `

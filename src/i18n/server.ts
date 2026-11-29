@@ -4,6 +4,8 @@
 // imported from a Client Component; pass client components the strings they need as props.
 import { notFound } from "next/navigation";
 import { lang } from "next/root-params";
+import { cache } from "react";
+import { getCmsContent, mergeContent } from "@/lib/cms-content";
 import { isLocale, type Locale } from "./config";
 import type { Dictionary } from "./messages/en";
 
@@ -18,6 +20,13 @@ export async function getLocale(): Promise<Locale> {
   return locale;
 }
 
+// Bundled copy with the page copy edited in the CMS laid over it (see src/lib/cms-content.ts).
+// cache(): one fetch + merge per locale per request, however many components ask for the dictionary.
+const loadDictionary = cache(async (locale: Locale): Promise<Dictionary> => {
+  const [bundled, cms] = await Promise.all([dictionaries[locale](), getCmsContent(locale)]);
+  return mergeContent(bundled, cms);
+});
+
 export async function getDictionary(locale?: Locale): Promise<Dictionary> {
-  return dictionaries[locale ?? (await getLocale())]();
+  return loadDictionary(locale ?? (await getLocale()));
 }

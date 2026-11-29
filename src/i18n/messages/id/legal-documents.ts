@@ -1,6 +1,7 @@
 // Dokumen legal (Bahasa Indonesia). Terjemahan dari ../en/legal-documents.ts (versi Notion, 10 November 2026)
 // dengan struktur HTML yang sama; sumbernya studiokado/database/data/legal/*.id.html.
 // Jika versi bahasa Inggris berubah, perbarui juga file ini.
+// Hanya copy bawaan: teks yang tampil diedit di CMS (Pages, template revamp_terms / revamp_privacy).
 
 export const terms = `
 <p><strong>Terakhir Diperbarui:</strong> 10 November 2026</p>
