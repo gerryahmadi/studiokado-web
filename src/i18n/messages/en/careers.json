@@ -1,0 +1,144 @@
+{
+  "meta": {
+    "title": "Careers at Studiokado: Grow & Create With Our Team",
+    "description": "Join PT Studio Kado Indonesia in Jakarta. Explore job openings in creative design, B2B sales, product curation, and logistics operations."
+  },
+  "hero": {
+    "eyebrow": "Work with PT Studio Kado Indonesia",
+    "title": "Create Joy and Meaning Behind Every Gift",
+    "description": "At Studiokado, our work is more than putting things in a box. We help people celebrate life's milestones, strengthen friendships, and build memorable business relationships. If you love aesthetics, care about the details, and want to grow in a dynamic creative industry, there's a place for you here.",
+    "primary": "See Open Positions",
+    "secondary": "Discover Our Culture",
+    "imageAlt": "Illustration of two people holding a gift box together"
+  },
+  "culture": {
+    "label": "Culture & Benefits",
+    "title": "What Makes Working at Studiokado Different?",
+    "description": "We believe a happy, valued team is the secret behind the thousands of perfect gifts we send out every month.",
+    "cards": [
+      {
+        "title": "Meaningful, Tangible Work",
+        "description": "Every design, every assembled box, and every idea you contribute reaches and warms thousands of gift recipients across the country."
+      },
+      {
+        "title": "Room to Create & Innovate",
+        "description": "Our culture is open, with little rigid bureaucracy. Fresh ideas for packaging, new products, and better systems are always welcome."
+      },
+      {
+        "title": "Large-Scale B2B Experience",
+        "description": "Work with and manage prestigious corporate projects for well-known clients (such as PwC, TikTok, Bank Indonesia, and more)."
+      },
+      {
+        "title": "Growth & Wellbeing",
+        "description": "Competitive compensation, BPJS coverage, performance incentives, access to artisan products, and a comfortable, supportive studio environment."
+      }
+    ]
+  },
+  "values": {
+    "label": "What We Value",
+    "title": "The Qualities We Look For in Every Team Member",
+    "items": [
+      {
+        "title": "Detail-Obsessed",
+        "description": "To us, the difference between an ordinary gift and an extraordinary one lies in a millimetre of ribbon neatness, clean paper edges, and a warmly written message."
+      },
+      {
+        "title": "Customer-Centric Heart",
+        "description": "We always put ourselves in the shoes of both the sender and the recipient, making sure every expectation is met perfectly."
+      },
+      {
+        "title": "Ownership Mindset",
+        "description": "We value people who proactively look for solutions when problems arise, take full responsibility for their work, and are always eager to learn."
+      },
+      {
+        "title": "Empowering Community",
+        "description": "We take pride in supporting and championing local artisans and Indonesian small businesses in every gift we curate."
+      }
+    ]
+  },
+  "positions": {
+    "label": "Open Positions",
+    "title": "Roles We're Hiring For",
+    "description": "Find the role that matches your skills and interests. Positions are based at our office/studio in Mega Kuningan, South Jakarta (unless stated otherwise).",
+    "location": "Mega Kuningan, South Jakarta",
+    "responsibilities": "Responsibilities",
+    "requirements": "Requirements",
+    "apply": "Apply for This Role",
+    "subject": "[APPLICATION] - {position} - [Your Full Name]",
+    "items": [
+      {
+        "title": "Creative & Design",
+        "responsibilities": "Design packaging box layouts, sleeve boxes, B2B corporate catalogues, custom greeting cards, and digital visuals for social media and the website.",
+        "requirements": "Proficient in Adobe Creative Suite (Illustrator, Photoshop, InDesign), a strong understanding of print production (foil, offset, die-cutting), and an aesthetically strong portfolio."
+      },
+      {
+        "title": "Sales & Partnerships (Commercial)",
+        "responsibilities": "Handle inbound corporate requests, prepare quotations, present corporate gifting proposals to HR/Procurement teams, and maintain strong relationships with institutional clients.",
+        "requirements": "Communicative and target-driven, with at least 1–2 years of experience in B2B sales, hospitality, or the merchandise/events industry."
+      },
+      {
+        "title": "Studio Operations & Assembly",
+        "responsibilities": "Assemble and pack hampers to SOP standards, operate the laser engraving machine (training provided), check the quality of partner products, and make sure packaging is safe for shipping.",
+        "requirements": "Nimble with excellent manual precision, used to neat crafting work, and able to work in an organised way under festive peak-season deadlines."
+      },
+      {
+        "title": "Customer Service",
+        "responsibilities": "Assist personal customers via WhatsApp and email, enter orders into our internal system, coordinate express courier schedules, and handle shipment tracking.",
+        "requirements": "Friendly and patient, fast and accurate at typing, and quick to resolve customers' delivery issues."
+      }
+    ]
+  },
+  "openApplication": {
+    "label": "Open Application",
+    "title": "Didn't Find the Right Role?",
+    "description": "If your skills aren't listed above, we'd still love to get to know you! We always welcome talent in Product Curation, Digital Marketing, Photography, and Internships.",
+    "subjectLabel": "Send your CV and portfolio to our email with the subject:",
+    "subject": "[OPEN APPLICATION] - [Your Field of Expertise] - [Full Name]",
+    "cta": "Send an Open Application"
+  },
+  "process": {
+    "label": "Recruitment Process",
+    "title": "Our Selection Stages",
+    "steps": [
+      {
+        "title": "Application Review",
+        "description": "Our team reviews your CV, portfolio, and cover letter (within 5 working days)."
+      },
+      {
+        "title": "Initial Screening",
+        "description": "A relaxed 15–20 minute video call to get to know your personality and work expectations."
+      },
+      {
+        "title": "Skill / Practical Test",
+        "description": "A simple test relevant to your day-to-day role (for example a graphic layout, a B2B quotation simulation, or a logistics case study)."
+      },
+      {
+        "title": "User & Culture Interview",
+        "description": "An in-person interview with the Team Lead and Founder at our studio."
+      },
+      {
+        "title": "Offer & Warm Welcome",
+        "description": "A formal compensation offer and a warm welcome into the Studiokado family!"
+      }
+    ]
+  },
+  "apply": {
+    "label": "How to Apply",
+    "title": "Ready to Join Us?",
+    "emailLabel": "Send to",
+    "ccLabel": "CC",
+    "subjectLabel": "Email subject format",
+    "subjectExample": "[APPLICATION] - [Position Name] - [Your Full Name]",
+    "subjectHint": "Example: [APPLICATION] - Packaging Designer - Sarah Melati",
+    "checklistTitle": "Please attach:",
+    "checklist": [
+      "Your latest Curriculum Vitae (CV) / resume.",
+      "A portfolio link (required for Design & Creative roles).",
+      "A short cover letter telling us why you're interested in Studiokado."
+    ],
+    "cta": "Apply via Email",
+    "genericPosition": "[Position Name]",
+    "company": "PT Studio Kado Indonesia",
+    "address": "Menara Rajawali, Ground Floor, Jl. DR. Ide Anak Agung Gde Agung, Mega Kuningan, South Jakarta 12950"
+  }
+}

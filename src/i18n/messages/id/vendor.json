@@ -1,0 +1,220 @@
+{
+  "meta": {
+    "title": "Jadi Mitra Vendor Studiokado: Tumbuh Bersama Brand Lokal",
+    "description": "Daftarkan brand & produk Anda sebagai mitra vendor Studiokado. Jangkau ribuan pelanggan ritel dan klien korporat terkemuka di seluruh Indonesia."
+  },
+  "hero": {
+    "eyebrow": "Kemitraan & Kolaborasi Brand Lokal",
+    "title": "Bawa Karya & Produk Terbaik Anda ke Dalam Ribuan Kotak Kado Berkesan",
+    "description": "Studiokado percaya bahwa kekuatan sebuah bingkisan terletak pada cerita dan kualitas produk di dalamnya. Kami membuka pintu kolaborasi bagi para perajin (artisans), kreator lokal, dan pemilik brand independen untuk hadir di momen-momen istimewa pelanggan personal maupun proyek corporate gifting perusahaan nasional dan multinasional.",
+    "primary": "Daftarkan Brand Anda Sekarang",
+    "secondary": "Pelajari Kriteria Produk",
+    "imageAlt": "Produk mitra UMKM dan artisan lokal Indonesia di dalam custom gift box Studiokado"
+  },
+  "benefits": {
+    "label": "Mengapa Bermitra dengan Kami",
+    "title": "Keuntungan Menjadi Mitra Brand Studiokado",
+    "description": "Kami bukan sekadar reseller biasa; kami adalah kurator dan pencerita merek (brand storyteller) yang menghubungkan karya Anda dengan audiens yang tepat.",
+    "cards": {
+      "corporate": {
+        "title": "Eksposur ke Sektor Korporat",
+        "description": "Produk Anda berpeluang masuk ke dalam pengadaan skala besar (bulk orders) untuk klien ternama kami, seperti PwC, TikTok, Bank Indonesia, dan ratusan institusi lain."
+      },
+      "retail": {
+        "title": "Penjualan B2C yang Konsisten",
+        "description": "Produk Anda hadir di katalog interaktif \"Build Your Own Hamper\" dan \"Quick Hampers\", dibeli oleh ribuan pelanggan ritel untuk momen ulang tahun, hari raya, dan wisuda."
+      },
+      "identity": {
+        "title": "Integritas & Identitas Merek",
+        "description": "Kami tidak pernah menghapus identitas brand Anda. Brand story dan kemasan asli produk tetap tampil autentik sebagai karya mitra."
+      },
+      "transparent": {
+        "title": "Skema Kerja Sama Transparan",
+        "description": "Kami menawarkan proses pengadaan yang adil, mulai dari pesanan rutin katalog ritel hingga purchase order (PO) pasti untuk volume B2B."
+      }
+    }
+  },
+  "categories": {
+    "label": "Yang Kami Cari",
+    "title": "Kategori Produk yang Cocok untuk Hamper Box Kami",
+    "description": "Produk harus memiliki daya tarik visual yang estetis, nilai fungsional nyata, serta dimensi yang proporsional untuk kemasan box kami.",
+    "groups": {
+      "food": {
+        "title": "Makanan & Minuman Artisan",
+        "description": "Teh artisan, biji kopi spesialti, kue kering (cookies), madu murni, selai artisan, cokelat lokal (craft chocolate), dan camilan sehat kering."
+      },
+      "aroma": {
+        "title": "Aromaterapi & Wewangian",
+        "description": "Scented candles (lilin kedelai/alami), reed diffuser, room mist, essential oils, dan dupa aromatik modern."
+      },
+      "bodycare": {
+        "title": "Perawatan Tubuh",
+        "description": "Sabun mandi artisan (handcrafted soap), body scrub, lip balm, hand cream, dan produk spa alami."
+      },
+      "lifestyle": {
+        "title": "Lifestyle & Alat Tulis",
+        "description": "Buku jurnal bersampul kain/kulit, pulpen eksklusif, cangkir/mug keramik estetik, coaster kayu/marmer, dan scented pouch."
+      },
+      "eco": {
+        "title": "Produk Ramah Lingkungan",
+        "description": "Sedotan ramah lingkungan, kantong serbaguna berbahan rami/kanvas, dan produk daur ulang berkelas."
+      }
+    }
+  },
+  "criteria": {
+    "label": "Kriteria & Standar Seleksi",
+    "title": "Standar Kurasi & Kelayakan Produk",
+    "description": "Untuk memastikan kepuasan penerima kado dan menjaga mutu, setiap calon produk dinilai berdasarkan kriteria berikut:",
+    "items": {
+      "foodPermit": {
+        "title": "Izin edar pangan",
+        "description": "Produk makanan/minuman wajib memiliki izin edar resmi (BPOM atau P-IRT) dan masa kedaluwarsa (shelf-life) minimal 3–6 bulan."
+      },
+      "carePermit": {
+        "title": "Keamanan perawatan & wewangian",
+        "description": "Produk perawatan kulit dan wewangian wajib aman digunakan, teruji bebas bahan berbahaya, dan memiliki izin notifikasi BPOM / sertifikasi keamanan terkait."
+      },
+      "packaging": {
+        "title": "Kemasan yang kokoh",
+        "description": "Kemasan produk asli harus kokoh, tersegel rapi, tahan guncangan ekspedisi, dan memiliki desain visual yang menarik."
+      },
+      "consistency": {
+        "title": "Mutu & kapasitas konsisten",
+        "description": "Mampu menjaga mutu fisik yang konsisten serta memiliki kapasitas produksi yang dapat diandalkan, baik untuk pasokan berkala maupun pesanan korporat mendadak (dengan lead time yang disepakati)."
+      },
+      "size": {
+        "title": "Ukuran proporsional",
+        "description": "Proporsional untuk masuk ke dalam ukuran hardbox kami (Small: 17,5 × 17,5 × 10 cm atau Regular: 20 × 20 × 10 cm)."
+      }
+    }
+  },
+  "steps": {
+    "label": "Alur Kemitraan",
+    "title": "4 Langkah Mudah Menjadi Vendor Studiokado",
+    "items": {
+      "apply": {
+        "title": "Pendaftaran",
+        "description": "Isi data brand, tautan produk, dan daftar harga grosir (wholesale/B2B price list) melalui formulir di bawah ini."
+      },
+      "review": {
+        "title": "Kurasi & Pengujian Sampel",
+        "description": "Tim kurator kami meninjau kecocokan estetika dan legalitas, lalu meminta 1–2 unit sampel fisik untuk pengujian mutu dan fit test ke dalam kotak."
+      },
+      "agreement": {
+        "title": "Kesepakatan Komersial",
+        "description": "Penyusunan nota kesepahaman: skema pembelian putus/PO terjadwal, SLA produksi, termin pembayaran, dan standar pengemasan."
+      },
+      "live": {
+        "title": "Go-Live & Promosi",
+        "description": "Produk Anda difoto secara profesional oleh tim Studiokado, dimasukkan ke katalog hampers online, dan dipromosikan ke klien-klien korporat kami."
+      }
+    }
+  },
+  "form": {
+    "label": "Formulir Pendaftaran",
+    "title": "Formulir Pendaftaran Mitra Vendor",
+    "description": "Silakan lengkapi formulir di bawah ini. Tim kurasi kami akan menghubungi Anda melalui WhatsApp atau email dalam waktu 3–5 hari kerja.",
+    "groups": {
+      "contact": "Data Penanggung Jawab",
+      "brand": "Data Brand",
+      "product": "Produk & Legalitas"
+    },
+    "fields": {
+      "name": "Nama lengkap PIC",
+      "role": "Jabatan / role",
+      "phone": "Nomor WhatsApp aktif",
+      "email": "Email resmi bisnis",
+      "brand": "Nama brand / usaha",
+      "city": "Kota asal / lokasi workshop",
+      "category": "Kategori produk",
+      "website": "Website",
+      "instagram": "Akun Instagram",
+      "marketplace": "Tokopedia / Shopee",
+      "priceRange": "Rentang harga grosir (B2B)",
+      "licenses": "Legalitas & izin edar",
+      "catalog": "Unggah katalog / pricelist",
+      "catalogHint": "PDF, maksimal 10MB.",
+      "notes": "Catatan singkat tentang keunikan brand Anda"
+    },
+    "placeholders": {
+      "name": "Nama lengkap Anda",
+      "phone": "+62 8xxxxxxxxxx",
+      "email": "nama@brand.com",
+      "brand": "Nama brand Anda",
+      "city": "Jakarta / Bandung / Bali / dll.",
+      "website": "https://...",
+      "instagram": "@brand.id",
+      "marketplace": "https://tokopedia.com/...",
+      "notes": "Ceritakan bahan, proses, atau cerita di balik produk Anda",
+      "select": "Pilih salah satu"
+    },
+    "options": {
+      "role": {
+        "owner": "Owner",
+        "marketing": "Marketing",
+        "sales": "Sales",
+        "other": "Lainnya"
+      },
+      "category": {
+        "fnb": "Makanan & minuman (F&B)",
+        "aromatherapy": "Aromaterapi",
+        "bodycare": "Perawatan tubuh",
+        "lifestyle": "Lifestyle & alat tulis",
+        "ceramics": "Keramik",
+        "eco": "Ramah lingkungan",
+        "other": "Lainnya"
+      },
+      "priceRange": {
+        "20k-50k": "Rp20.000 – Rp50.000",
+        "50k-150k": "Rp50.000 – Rp150.000",
+        "150k+": "Di atas Rp150.000"
+      },
+      "licenses": {
+        "bpom": "BPOM",
+        "pirt": "P-IRT",
+        "halal": "Sertifikat Halal",
+        "trademark": "HKI / merek terdaftar",
+        "none": "Lainnya / belum ada"
+      }
+    },
+    "submit": "Kirim Pendaftaran",
+    "submitting": "Mengirim…",
+    "catalogTooLarge": "Ukuran katalog maksimal 10MB.",
+    "checkFields": "Mohon periksa kembali isian yang ditandai.",
+    "success": {
+      "title": "Pendaftaran Terkirim",
+      "message": "Terima kasih! Tim kurasi kami akan menghubungi Anda melalui WhatsApp atau email dalam waktu 3–5 hari kerja.",
+      "cta": "Kembali ke beranda"
+    }
+  },
+  "faq": {
+    "label": "Pertanyaan Umum Vendor",
+    "title": "Pertanyaan Seputar Kemitraan",
+    "items": {
+      "scheme": {
+        "q": "Bagaimana skema kerja sama yang diterapkan Studiokado?",
+        "a": "Kami menerapkan skema pembelian langsung (Purchase Order / Cash on Delivery / Termin) untuk proyek korporat dan kebutuhan stok rutin katalog. Detail termin dan marjin akan didiskusikan secara transparan pada tahap perjanjian kerja sama."
+      },
+      "fee": {
+        "q": "Apakah vendor dikenakan biaya pendaftaran (listing fee)?",
+        "a": "Tidak ada biaya pendaftaran (zero listing fee). Kami tidak memungut biaya apa pun bagi brand lokal untuk dikurasi atau ditampilkan di website kami. Kerja sama murni berbasis pembelian produk sesuai pesanan."
+      },
+      "outsideJakarta": {
+        "q": "Bagaimana jika brand saya berlokasi di luar Jakarta?",
+        "a": "Kami menyambut mitra dari seluruh Indonesia! Banyak produk kami berasal dari perajin di Yogyakarta, Bali, Bandung, dan kota lainnya. Syaratnya, mitra mampu mengirimkan pasokan ke gudang/workshop kami di Jakarta dengan pengemasan yang aman."
+      },
+      "minimum": {
+        "q": "Apakah saya harus menyediakan produk dalam jumlah ribuan unit langsung?",
+        "a": "Tidak. Untuk katalog personal (B2C), pesanan dapat dimulai dari jumlah kecil untuk uji pasar (trial batch). Untuk proyek pesanan massal B2B (500–5.000 box), kami selalu mengonfirmasi kapasitas produksi dan tenggat waktu (lead time) Anda terlebih dahulu sebelum PO diterbitkan."
+      }
+    }
+  },
+  "contact": {
+    "title": "Ada Pertanyaan Sebelum Mendaftar?",
+    "description": "Tim kemitraan kami siap membantu.",
+    "emailLabel": "Email kemitraan",
+    "whatsappLabel": "WhatsApp kemitraan",
+    "addressLabel": "Alamat workshop & pengiriman sampel",
+    "address": "PT Studio Kado Indonesia\nMenara Rajawali, Ground Floor, Jl. DR. Ide Anak Agung Gde Agung, Mega Kuningan, Jakarta Selatan 12950"
+  }
+}

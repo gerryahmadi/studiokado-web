@@ -1,0 +1,293 @@
+{
+  "meta": {
+    "title": "Tentang Kami | Studiokado Custom Hampers dan Corporate Gift",
+    "description": "Kenali Studiokado, penyedia custom hampers, gift box, dan corporate gift untuk kebutuhan personal maupun perusahaan di seluruh Indonesia."
+  },
+  "breadcrumb": { "home": "Beranda", "current": "Tentang Kami" },
+  "nav": {
+    "label": "Navigasi halaman",
+    "story": "Cerita Kami",
+    "services": "Layanan",
+    "process": "Cara Kerja",
+    "team": "Tim",
+    "corporate": "Corporate",
+    "faq": "FAQ"
+  },
+  "hero": {
+    "eyebrow": "TENTANG STUDIOKADO",
+    "title": "Hadiah yang Dipikirkan dengan Baik",
+    "paragraphs": [
+      "Studiokado membantu Anda menyiapkan gift box, custom hampers, dan corporate gift untuk berbagai momen.",
+      "Mulai dari memilih isi kado hingga mengirimkannya kepada penerima, kami membantu mengurus detail yang membuat sebuah hadiah terasa lebih personal."
+    ],
+    "primary": "Lihat Koleksi Kado",
+    "secondary": "Konsultasi Corporate Gift",
+    "imageAlt": "Tim Studiokado menyiapkan gift box dan custom hampers di studio"
+  },
+  "intro": {
+    "title": "Menyiapkan Hadiah dengan Cara yang Lebih Mudah Bersama Studiokado",
+    "paragraphs": [
+      "Studiokado menyediakan gift box, custom hampers, dan corporate gift untuk kebutuhan personal maupun perusahaan.",
+      "Anda dapat memilih kado yang sudah tersedia, menyusun isi hampers sendiri, atau meminta bantuan tim kami untuk menyiapkan hadiah dengan jumlah, anggaran, dan identitas brand tertentu.",
+      "Untuk kebutuhan corporate, kami membantu proses pemilihan produk, personalisasi, pengemasan, dan pengiriman ke satu atau beberapa alamat penerima."
+    ],
+    "facts": ["Custom hampers", "Gift box siap kirim", "Corporate gift", "Produk personalisasi", "Pengiriman ke seluruh Indonesia"]
+  },
+  "story": {
+    "label": "Cerita Kami",
+    "title": "Semuanya Berawal dari Rumitnya Menyiapkan Bingkisan Perusahaan",
+    "paragraphs": [
+      "Menyiapkan bingkisan perusahaan dulu identik dengan kerepotan mengurus banyak vendor sekaligus: membeli barang di satu toko, memesan kemasan di toko lain, mencetak logo secara terpisah, lalu merakitnya sendiri satu per satu.",
+      "Studiokado hadir untuk menghapus proses panjang tersebut. Semua kebutuhan corporate gifting kini diselesaikan di satu tempat—dari pemilihan produk, pengemasan kustom, sampai siap dikirim.",
+      "Studiokado mulai beroperasi pada 2021 dan sejak itu terus mengembangkan layanan untuk kebutuhan kado personal serta gifting perusahaan."
+    ],
+    "imageAlt": "Corporate gift box Studiokado dengan identitas visual perusahaan"
+  },
+  "philosophy": {
+    "label": "Filosofi",
+    "title": "Bagi Kami, Nilai Sebuah Hadiah Terletak pada Detailnya",
+    "paragraphs": [
+      "Hadiah yang berkesan tidak harus megah. Yang terpenting adalah isinya relevan, kemasannya digarap serius, dan niat baik pengirimnya tersampaikan dengan utuh.",
+      "Karena itu, Studiokado fokus pada detail operasional yang kerap terabaikan: kerapian penataan produk, ketepatan nama penerima, pemilihan ukuran produk, sampai keamanan kemasan hingga tiba di tangan penerima."
+    ],
+    "cards": [
+      {
+        "title": "Memilih dengan Pertimbangan",
+        "description": "Kami membantu mengurasi produk berdasarkan momen, profil penerima, anggaran, dan identitas perusahaan Anda. Bagi kami, hampers tidak perlu penuh sesak jika setiap barang di dalamnya dipikirkan dengan alasan yang jelas."
+      },
+      {
+        "title": "Menghadirkan Sentuhan Personal",
+        "description": "Nama penerima, kartu ucapan, logo perusahaan, hingga pilihan warna khusus dapat mengubah bingkisan standar menjadi hadiah yang terasa dekat dan berkesan bagi yang menerimanya."
+      },
+      {
+        "title": "Mengawal Detail hingga Selesai",
+        "description": "Tanggung jawab kami tidak berhenti setelah desain disetujui. Kami memastikan setiap detail diperiksa—mulai dari jumlah barang, ketepatan nama, kualitas kemasan, hingga jadwal pengiriman."
+      }
+    ]
+  },
+  "services": {
+    "label": "Layanan Kami",
+    "title": "Dari Satu Kado hingga Kebutuhan Perusahaan",
+    "description": "Setiap momen memiliki skalanya masing-masing. Ada kado personal yang perlu dikirim hari ini, ada pula proyek perusahaan yang harus disiapkan dengan teliti untuk ratusan penerima di berbagai kota. Kami hadir untuk mendampingi kedua kebutuhan tersebut dengan alur yang praktis.",
+    "items": {
+      "custom": {
+        "name": "Custom Hampers",
+        "tagline": "Fleksibilitas untuk Berbagai Kebutuhan",
+        "description": "Susun isi gift box secara bebas berdasarkan konteks acara, karakter penerima, hingga alokasi anggaran yang Anda tetapkan.",
+        "cta": "Jelajahi Custom Hampers"
+      },
+      "quick": {
+        "name": "Quick Hampers",
+        "tagline": "Praktis dan Siap Kirim",
+        "description": "Pilihan kurasi gift box siap pakai untuk Anda yang membutuhkan hadiah berkualitas tanpa perlu meluangkan waktu memilih isi satu per satu.",
+        "cta": "Lihat Koleksi Quick Hampers"
+      },
+      "corporate": {
+        "name": "Corporate Gift",
+        "tagline": "Apresiasi untuk Ekosistem Bisnis Anda",
+        "description": "Perkuat relasi bersama klien, karyawan, dan mitra kerja melalui bingkisan kustom dengan identitas visual perusahaan Anda.",
+        "cta": "Pelajari Layanan Corporate Gift"
+      },
+      "onboarding": {
+        "name": "Onboarding Kit",
+        "tagline": "Sambutan Berkesan untuk Tim Baru",
+        "description": "Paket penyambutan profesional untuk karyawan baru yang dapat dipersonalisasi dan dikirim langsung ke alamat rumah masing-masing.",
+        "cta": ""
+      },
+      "personalized": {
+        "name": "Produk Personalisasi",
+        "tagline": "Detail Kecil yang Membuatnya Spesial",
+        "description": "Tambahkan grafir nama, kartu ucapan khusus, cetak logo, hingga pilihan warna identitas pada produk dan kemasan.",
+        "cta": ""
+      }
+    },
+    "more": "Ingin Melihat Koleksi Selengkapnya?",
+    "moreCta": "Lihat Semua Pilihan Gifting"
+  },
+  "process": {
+    "label": "Cara Kerja",
+    "title": "Cara Kami Menyiapkan Setiap Hadiah",
+    "description": "Proses kami dirancang agar Anda bisa mengirimkan bingkisan terbaik tanpa perlu dipusingkan oleh urusan teknis. Dari diskusi awal hingga barang tiba di tangan penerima, setiap alur kami kawal dengan teliti.",
+    "steps": [
+      {
+        "title": "Membahas Kebutuhan",
+        "description": "Kami mulai dengan memahami gambaran besar acara Anda: siapa penerimanya, momen spesialnya, jumlah unit, alokasi anggaran, hingga target waktu pengiriman."
+      },
+      {
+        "title": "Menyusun Pilihan Konsep",
+        "description": "Tim kami mengurasi kombinasi produk dan kemasan yang paling sesuai. Untuk kebutuhan perusahaan, kurasi diselaraskan dengan identitas visual dan pesan khusus yang ingin disampaikan."
+      },
+      {
+        "title": "Finalisasi Detail",
+        "description": "Sebelum masuk produksi, kami memastikan seluruh spesifikasi sudah tepat: variasi isi, desain kemasan, grafir nama atau logo, daftar alamat, hingga jadwal pengiriman."
+      },
+      {
+        "title": "Perakitan dan Packaging",
+        "description": "Setiap produk disiapkan dan dipersonalisasi. Tim kami merakit, menata, dan mengemas seluruh unit secara manual untuk menjaga kualitas visual yang konsisten."
+      },
+      {
+        "title": "Pengiriman",
+        "description": "Paket siap didistribusikan secara fleksibel—baik dikirim sekaligus ke satu alamat kantor maupun langsung ke rumah masing-masing penerima di berbagai kota."
+      }
+    ],
+    "callout": {
+      "title": "Khusus Pesanan Perusahaan (B2B)",
+      "description": "Cukup kirimkan brief singkat berisi perkiraan jumlah unit, tenggat waktu, dan budget Anda. Tim kami akan menyiapkan proposal opsi hampers yang paling sesuai untuk bisnis Anda.",
+      "cta": "Kirim Brief via WhatsApp"
+    }
+  },
+  "team": {
+    "label": "Tim Kami",
+    "title": "Sosok di Balik Setiap Gift Box",
+    "paragraphs": [
+      "Di balik satu bingkisan yang rapi, ada kerja sama dari banyak tangan. Ada tim yang memikirkan kombinasi isi, merancang kemasan visual, mengukir nama penerima, merakit pita, hingga memantau pengiriman sampai di tujuan.",
+      "Mengelola puluhan hingga ratusan bingkisan—dengan detail nama dan alamat yang dapat berbeda pada setiap paket—membutuhkan ketelitian ekstra dan koordinasi yang baik. Inilah tim yang memastikan seluruh alur tersebut berjalan lancar."
+    ],
+    "groups": [
+      {
+        "name": "Tim Kurasi",
+        "tagline": "Menjaga Relevansi dan Makna",
+        "description": "Bertanggung jawab menyaring dan memilih produk yang sesuai dengan momen, tenggat waktu, alokasi anggaran, serta karakter penerima Anda."
+      },
+      {
+        "name": "Tim Desain",
+        "tagline": "Menerjemahkan Identitas Visual",
+        "description": "Merancang kartu ucapan, menyesuaikan palet warna kemasan, hingga mengolah aplikasi logo perusahaan agar tampil estetis dan selaras dengan brand guideline."
+      },
+      {
+        "name": "Tim Produksi dan QC",
+        "tagline": "Menjaga Detail di Setiap Kemasan",
+        "description": "Mengurus cetak personalisasi, merakit gift box, menata setiap item, dan memastikan tidak ada detail yang terlewat sebelum paket disegel."
+      },
+      {
+        "name": "Tim Corporate Account",
+        "tagline": "Mitra Diskusi Bisnis Anda",
+        "description": "Mendampingi klien perusahaan mulai dari pemetaan brief, penyusunan penawaran, pembuatan sampel, hingga manajemen logistik pengiriman skala besar."
+      }
+    ]
+  },
+  "behindScenes": {
+    "label": "Di Balik Layar",
+    "title": "Di Balik Setiap Pesanan",
+    "paragraphs": [
+      "Sebuah gift box yang terlihat rapi di tangan penerima telah melewati serangkaian tahapan pemeriksaan.",
+      "Sebelum pita diikat dan boks disegel, tim kami memverifikasi kembali kesesuaian produk, kecocokan variasi, pencetakan nama penerima, posisi logo, hingga kebersihan visual kemasan. Terutama untuk pesanan skala besar dengan distribusi ke beberapa alamat, setiap detail label pengiriman dicocokkan kembali agar paket sampai kepada penerima yang tepat."
+    ],
+    "stages": [
+      { "title": "Pemilihan Produk", "description": "Tim Studiokado menyortir dan memilih variasi produk untuk pesanan hampers" },
+      { "title": "Personalisasi", "description": "Proses grafir nama dan pencetakan kartu ucapan kustom pada merchandise" },
+      { "title": "Penyusunan Isi", "description": "Tim Studiokado merakit dan menyusun produk di dalam gift box" },
+      { "title": "Quality Control", "description": "Pemeriksaan nama penerima dan detail visual sebelum pengemasan akhir" },
+      { "title": "Pengemasan Akhir", "description": "Proses pengikatan pita dan penyegelan kemasan luar hampers Studiokado" },
+      { "title": "Paket Siap Kirim", "description": "Tumpukan paket corporate gift Studiokado yang siap didistribusikan" }
+    ]
+  },
+  "corporate": {
+    "label": "Pengalaman Corporate",
+    "title": "Untuk Kebutuhan Gifting Perusahaan",
+    "paragraphs": [
+      "Gifting perusahaan hadir dalam berbagai konteks: menyambut anggota tim baru, mengapresiasi kinerja karyawan, merawat hubungan profesional dengan klien, hingga merayakan pencapaian tertentu.",
+      "Studiokado mendampingi alur tersebut secara menyeluruh—mulai dari kurasi isi produk, penyesuaian kemasan visual, pencetakan logo perusahaan, hingga pengelolaan logistik pengiriman sesuai skala proyek Anda."
+    ],
+    "casesTitle": "Portofolio dan Studi Kasus Proyek",
+    "categoryLabel": "Kategori",
+    "scopeLabel": "Cakupan Pekerjaan",
+    "cases": [
+      {
+        "client": "PwC Indonesia",
+        "category": "Employee Welcome Kit",
+        "scope": "Pemetaan konsep visual, kurasi produk fungsional, serta distribusi paket sambutan karyawan baru langsung ke alamat penerima."
+      },
+      {
+        "client": "TikTok Indonesia",
+        "category": "Corporate Hampers",
+        "scope": "Penyusunan gift box dengan aplikasi identitas visual perusahaan untuk program apresiasi mitra bisnis."
+      },
+      {
+        "client": "Bank Indonesia",
+        "category": "Year-End Gift",
+        "scope": "Produksi dan manajemen pengiriman bingkisan akhir tahun dalam volume besar ke berbagai kota di Indonesia."
+      }
+    ],
+    "cta": "Lihat Proyek Lainnya"
+  },
+  "facts": {
+    "label": "Fakta Singkat",
+    "title": "Studiokado secara Singkat",
+    "description": "Bagian ini merangkum informasi operasional penting untuk membantu calon klien memahami alur kerja dan kapabilitas layanan kami secara transparan.",
+    "keyHeader": "Informasi Utama",
+    "valueHeader": "Keterangan Operasional",
+    "rows": {
+      "brand": { "key": "Nama Brand", "value": "Studiokado" },
+      "services": { "key": "Layanan Utama", "value": "Custom hampers, quick hampers, corporate gift, dan produk personalisasi" },
+      "corporate": { "key": "Kebutuhan Corporate", "value": "Apresiasi klien, employee onboarding kit, hadiah karyawan, acara kantor, dan hampers hari raya" },
+      "moq": { "key": "Minimum Order Corporate", "value": "Mulai dari 50 unit, disesuaikan dengan spesifikasi pesanan" },
+      "personal": { "key": "Pesanan Personal", "value": "Tersedia melalui koleksi quick hampers tanpa minimum order" },
+      "shipping": { "key": "Jangkauan Pengiriman", "value": "Pengiriman domestik ke seluruh Indonesia dan pengiriman internasional sesuai kriteria tertentu" },
+      "leadTime": { "key": "Estimasi Pengerjaan Standar", "value": "4–5 hari kerja" },
+      "largeLeadTime": { "key": "Estimasi Proyek Skala Besar", "value": "1–2 bulan untuk volume 500 unit atau lebih" },
+      "location": { "key": "Lokasi Studio", "value": "Kuningan, Jakarta Selatan" },
+      "email": { "key": "Email Corporate", "value": "corporate@studiokado.co.id" },
+      "whatsapp": { "key": "WhatsApp Layanan", "value": "+62 812-8209-8155" }
+    }
+  },
+  "faq": {
+    "label": "FAQ",
+    "title": "Pertanyaan yang Sering Diajukan",
+    "items": [
+      {
+        "q": "Apa saja layanan utama yang disediakan Studiokado?",
+        "a": "Studiokado menyediakan custom hampers, quick hampers siap kirim, corporate gift, serta berbagai produk yang dapat dipersonalisasi untuk kebutuhan personal maupun perusahaan."
+      },
+      {
+        "q": "Apakah saya bisa memilih dan menyusun isi hampers sendiri?",
+        "a": "Bisa. Anda bebas menentukan pilihan isi produk, jenis kemasan, hingga detail personalisasi sesuai dengan katalog dan stok yang tersedia."
+      },
+      {
+        "q": "Apakah Studiokado melayani pesanan corporate gift?",
+        "a": "Ya. Kami melayani corporate gift untuk berbagai kebutuhan bisnis, seperti apresiasi klien, hadiah karyawan, employee onboarding kit, suvenir acara kantor, hingga hampers hari raya."
+      },
+      {
+        "q": "Berapa jumlah minimum pemesanan untuk corporate gift?",
+        "a": "Pesanan corporate umumnya dimulai dari 50 unit. Namun, batas minimum ini dapat bervariasi tergantung pada jenis produk, kustomisasi kemasan, dan tingkat personalisasi yang dipilih."
+      },
+      {
+        "q": "Apakah paket bisa dikirimkan langsung ke banyak alamat penerima?",
+        "a": "Bisa. Kami dapat mendistribusikan pesanan sekaligus ke satu alamat kantor atau langsung ke masing-masing alamat penerima di berbagai kota."
+      },
+      {
+        "q": "Berapa lama estimasi waktu pengerjaan pesanan?",
+        "a": "Pesanan standar umumnya membutuhkan waktu 4–5 hari kerja. Untuk proyek skala besar, misalnya di atas 500 unit, estimasi waktu pengerjaan berkisar antara 1–2 bulan dan akan dikonfirmasi kembali sesuai spesifikasi pesanan."
+      },
+      {
+        "q": "Apakah Studiokado melayani pengiriman ke luar area Jakarta?",
+        "a": "Ya. Kami melayani pengiriman ke seluruh wilayah Indonesia. Untuk kebutuhan pengiriman internasional, layanan dapat difasilitasi berdasarkan kriteria dan ketentuan tertentu."
+      },
+      {
+        "q": "Bagaimana langkah awal untuk meminta penawaran harga?",
+        "a": "Anda cukup mengirimkan brief singkat yang meliputi perkiraan jumlah unit, alokasi anggaran, jenis acara, kebutuhan branding, dan target tanggal pengiriman melalui WhatsApp atau formulir di halaman corporate gift."
+      }
+    ]
+  },
+  "closing": {
+    "title": "Punya Kebutuhan Gifting?",
+    "description": "Setiap proyek gifting memiliki latar belakang dan skala yang berbeda. Ceritakan momen acara Anda, perkiraan jumlah penerima, alokasi anggaran, serta tenggat waktu yang dimiliki. Tim kami siap membantu menyusun opsi bingkisan yang paling tepat.",
+    "cards": {
+      "collection": {
+        "title": "Jelajahi Koleksi Kado",
+        "description": "Lihat katalog produk siap kirim dan pilihan hampers kami.",
+        "cta": "Jelajahi Koleksi Kado"
+      },
+      "corporate": {
+        "title": "Konsultasi Corporate Gift",
+        "description": "Pelajari alur kerja sama B2B dan layanan kustomisasi perusahaan.",
+        "cta": "Konsultasi Corporate Gift"
+      },
+      "whatsapp": {
+        "title": "Diskusi via WhatsApp",
+        "description": "Hubungi tim kami langsung untuk mendapatkan respons dan berkonsultasi mengenai kebutuhan Anda.",
+        "cta": "Hubungi via WhatsApp"
+      }
+    }
+  }
+}

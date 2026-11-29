@@ -1,0 +1,165 @@
+{
+  "meta": {
+    "title": "Hamper Shipping Information & Policy | Studiokado Jakarta",
+    "description": "Shipping rates, delivery times, couriers and coverage for Studiokado hampers, sent from Jakarta to all 34 provinces of Indonesia and internationally."
+  },
+  "hero": {
+    "eyebrow": "Studiokado Official Logistics & Delivery",
+    "title": "Safe, On-Time Delivery Across the Whole Archipelago",
+    "description": "Every gift carries a story and a meaningful message. All Studiokado hampers and gifts are assembled and shipped straight from our workshop in Kuningan, South Jakarta, in industry-standard, transit-tested protective packaging, to all 34 provinces of Indonesia and abroad.",
+    "highlights": [
+      { "label": "Ships from", "value": "Kuningan, South Jakarta" },
+      { "label": "Coverage", "value": "All of Indonesia (34 provinces) & international (on request)" },
+      { "label": "Greater Jakarta", "value": "Same-day / instant delivery available" },
+      { "label": "Guarantee", "value": "Replacement cover for items damaged in transit" }
+    ]
+  },
+  "leadTime": {
+    "label": "Delivery Times",
+    "title": "Estimated Delivery Time by Region",
+    "description": "Delivery time is our studio processing time plus the courier's transit time. Here is a guide to standard transit estimates:",
+    "columns": ["Destination", "Courier Service", "Estimated Transit Time"],
+    "rows": [
+      ["Jakarta & surroundings (Jabodetabek)", "Instant / same-day courier (GoSend / GrabExpress)", "2–6 hours (once the package is ready)"],
+      ["Jabodetabek regular", "JNE, SiCepat, J&T, TIKI", "1–2 business days"],
+      ["Java & Bali", "Regular / next-day service", "2–3 business days"],
+      ["Sumatra, Kalimantan, Sulawesi, NTB/NTT", "Regular courier service", "3–5 business days"],
+      ["Maluku, Papua & remote areas", "Regular service / air cargo", "4–7 business days"],
+      ["International (worldwide)", "DHL Express / international partners", "5–10 business days (depending on the destination country's customs)"]
+    ],
+    "note": "Operational note: orders completed on Saturday afternoon, Sunday or a public holiday are processed on the next business day."
+  },
+  "processing": {
+    "label": "Processing Time",
+    "title": "Preparation Time Before We Hand Your Package to the Courier",
+    "description": "Processing time at our studio depends on how personalized your order is:",
+    "items": [
+      {
+        "title": "Quick Hampers & ready-to-ship products",
+        "description": "Processing time: 1 business day (or same-day dispatch in Greater Jakarta when the order and payment are confirmed before 12:00 WIB)."
+      },
+      {
+        "title": "Custom hampers with personalization (laser engraving / name printing)",
+        "description": "Processing time: an extra 1–2 business days for engraving wood or tumblers, UV printing and drying before items are packed into the box."
+      },
+      {
+        "title": "Large corporate orders (B2B bulk orders from 50 to 5,000+ units)",
+        "description": "Processing time: scheduled according to the agreed quotation and purchase order (PO), usually from 2 weeks to 1–2 months before the event or distribution date."
+      }
+    ]
+  },
+  "couriers": {
+    "label": "Courier Partners",
+    "title": "Trusted Delivery Partners",
+    "description": "We work with licensed logistics providers with a reliable track record:",
+    "partnersLabel": "Partners",
+    "bestForLabel": "Best for",
+    "items": [
+      {
+        "title": "Instant city delivery (point-to-point)",
+        "partners": "GoSend & GrabExpress.",
+        "bestFor": "Last-minute birthday, graduation or anniversary gifts within Greater Jakarta."
+      },
+      {
+        "title": "Domestic parcel delivery (regular & express)",
+        "partners": "JNE, J&T Express, SiCepat and TIKI.",
+        "bestFor": "Personal gifts to any city or regency in Indonesia, with an active tracking number."
+      },
+      {
+        "title": "Corporate project cargo (B2B bulk)",
+        "partners": "JNE Trucking (JTR), SiCepat Cargo, or a dedicated chartered fleet for delivering hundreds of boxes at once to a single office or event venue.",
+        "bestFor": ""
+      }
+    ]
+  },
+  "corporate": {
+    "label": "Corporate Logistics",
+    "title": "Distributed Delivery Solutions for Companies (B2B)",
+    "description": "For corporate gifting clients whose employees work from home or whose business partners are spread across many cities:",
+    "items": [
+      {
+        "title": "Decentralized delivery",
+        "description": "We can send hundreds of gift packages directly to each recipient's home address across different provinces."
+      },
+      {
+        "title": "Address management & tracking reports",
+        "description": "Our operations team manages the master list of delivery addresses, checks that postal codes are complete, and regularly sends your HR or procurement team a tracking summary sheet."
+      }
+    ]
+  },
+  "packaging": {
+    "label": "Packaging Standards",
+    "title": "Transit-Safe Packaging",
+    "description": "Hampers often contain fragile items such as ceramic mugs, glass jars, aromatherapy candles or bottles. That is why we follow a strict packing protocol:",
+    "items": [
+      {
+        "title": "Layered protection",
+        "description": "Every fragile item is wrapped in cushioning (thick bubble wrap or eco-friendly honeycomb paper)."
+      },
+      {
+        "title": "Sturdy hardbox & dividers",
+        "description": "Our gift boxes are made of thick rigid board that withstands the pressure of stacked cargo."
+      },
+      {
+        "title": "Outer carton & fragile seal",
+        "description": "Each gift box goes into a corrugated outer shipping carton, sealed with tape and marked with Fragile stickers."
+      }
+    ],
+    "guarantee": {
+      "title": "Breakage Guarantee",
+      "description": "If a product breaks or is damaged while in the courier's hands:",
+      "points": [
+        "We replace it with a new item free of charge (Studiokado covers all shipping costs).",
+        "How to claim: report it within 3 calendar days of delivery with an uncut, continuous unboxing video to info@studiokado.co.id or our WhatsApp."
+      ],
+      "cta": "Read our Returns & Guarantee Policy"
+    }
+  },
+  "costs": {
+    "label": "Shipping Fees & Tracking",
+    "title": "Shipping Fees and Tracking Numbers",
+    "items": [
+      {
+        "title": "Transparent shipping fees",
+        "description": "Prices in our catalog do not include shipping. The shipping fee is calculated automatically in real time at checkout once you enter the destination district and postal code, based on the courier's official rates (actual or volumetric weight of the package)."
+      },
+      {
+        "title": "Order tracking",
+        "description": "As soon as the package is handed to the courier, the tracking number (airway bill / AWB) is sent automatically to your confirmation email and WhatsApp, so you can follow the package at any time."
+      }
+    ],
+    "cta": "Track Your Order"
+  },
+  "faq": {
+    "label": "FAQ",
+    "title": "Shipping FAQ",
+    "items": [
+      {
+        "q": "Can I choose a specific delivery date in the future?",
+        "a": "Yes. When ordering, you can set the gift's dispatch date so the package is sent close to the celebration you have in mind.",
+        "points": []
+      },
+      {
+        "q": "What if the recipient is not home when the courier arrives?",
+        "a": "The courier will try to call the recipient's phone number shown on the package. Please enter the recipient's active phone number when ordering so delivery can be coordinated smoothly.",
+        "points": []
+      },
+      {
+        "q": "Does Studiokado ship internationally?",
+        "a": "Yes. We can ship orders abroad. For international orders, please contact our team via WhatsApp or email before paying, so we can advise on customs regulations and international shipping rates.",
+        "points": []
+      }
+    ]
+  },
+  "contact": {
+    "label": "Contact Us",
+    "title": "Need Help with Your Delivery Status?",
+    "description": "Our operations and customer care team is ready to check on your shipment:",
+    "whatsappLabel": "WhatsApp Customer Care",
+    "emailLabel": "Customer Service Email",
+    "hoursLabel": "Studio Hours",
+    "hours": "Monday – Friday: 09:00 – 18:00 WIB | Saturday: 09:00 – 14:00 WIB",
+    "addressLabel": "",
+    "address": ""
+  }
+}

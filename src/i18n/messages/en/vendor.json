@@ -1,0 +1,220 @@
+{
+  "meta": {
+    "title": "Become a Studiokado Vendor: Grow with Local Brands",
+    "description": "Register your brand and products as a Studiokado vendor partner. Reach thousands of retail customers and leading corporate clients across Indonesia."
+  },
+  "hero": {
+    "eyebrow": "Local Brand Partnerships & Collaboration",
+    "title": "Bring Your Best Work and Products into Thousands of Memorable Gift Boxes",
+    "description": "At Studiokado, we believe a gift is only as strong as the story and quality of what's inside. We open our doors to artisans, local makers, and independent brand owners to be part of special moments, from personal customers to corporate gifting projects for national and multinational companies.",
+    "primary": "Register Your Brand Now",
+    "secondary": "See Product Criteria",
+    "imageAlt": "Products from Indonesian small businesses and local artisans inside a Studiokado custom gift box"
+  },
+  "benefits": {
+    "label": "Why Partner with Us",
+    "title": "The Benefits of Becoming a Studiokado Brand Partner",
+    "description": "We're not just another reseller. We are curators and brand storytellers who connect your work with the right audience.",
+    "cards": {
+      "corporate": {
+        "title": "Exposure to the Corporate Sector",
+        "description": "Your products can be included in large-scale procurement (bulk orders) for our well-known clients, such as PwC, TikTok, Bank Indonesia, and hundreds of other institutions."
+      },
+      "retail": {
+        "title": "Consistent B2C Sales",
+        "description": "Your products appear in our interactive \"Build Your Own Hamper\" and \"Quick Hampers\" catalogs, bought by thousands of retail customers for birthdays, holidays, and graduations."
+      },
+      "identity": {
+        "title": "Brand Integrity & Identity",
+        "description": "We never remove your brand identity. Your brand story and original packaging stay authentic as our partner's work."
+      },
+      "transparent": {
+        "title": "A Transparent Partnership",
+        "description": "We offer fair procurement, from routine retail catalog orders to confirmed purchase orders (POs) for B2B volumes."
+      }
+    }
+  },
+  "categories": {
+    "label": "What We're Looking For",
+    "title": "Product Categories That Suit Our Hamper Boxes",
+    "description": "Products should be visually appealing, genuinely useful, and sized to fit our boxes.",
+    "groups": {
+      "food": {
+        "title": "Artisan Food & Drinks",
+        "description": "Artisan tea, specialty coffee beans, cookies, pure honey, artisan jams, local craft chocolate, and healthy dry snacks."
+      },
+      "aroma": {
+        "title": "Aromatherapy & Fragrance",
+        "description": "Scented candles (soy/natural wax), reed diffusers, room mists, essential oils, and modern aromatic incense."
+      },
+      "bodycare": {
+        "title": "Body Care",
+        "description": "Handcrafted soap, body scrubs, lip balm, hand cream, and natural spa products."
+      },
+      "lifestyle": {
+        "title": "Lifestyle & Stationery",
+        "description": "Fabric- or leather-bound journals, premium pens, beautiful ceramic cups and mugs, wood or marble coasters, and scented pouches."
+      },
+      "eco": {
+        "title": "Eco-Friendly Products",
+        "description": "Reusable straws, hemp or canvas multipurpose bags, and premium upcycled products."
+      }
+    }
+  },
+  "criteria": {
+    "label": "Selection Criteria & Standards",
+    "title": "Curation Standards & Product Eligibility",
+    "description": "To keep every recipient happy and every box at its best, each candidate product is assessed against these criteria:",
+    "items": {
+      "foodPermit": {
+        "title": "Food distribution permits",
+        "description": "Food and drink products must have an official distribution permit (BPOM or P-IRT) and a shelf life of at least 3–6 months."
+      },
+      "carePermit": {
+        "title": "Safe body care & fragrance",
+        "description": "Skin care and fragrance products must be safe to use, tested free of harmful ingredients, and have a BPOM notification or relevant safety certification."
+      },
+      "packaging": {
+        "title": "Sturdy packaging",
+        "description": "Original product packaging must be sturdy, neatly sealed, able to withstand shipping, and visually appealing."
+      },
+      "consistency": {
+        "title": "Consistent quality & capacity",
+        "description": "Able to keep physical quality consistent, with reliable production capacity for both regular supply and urgent corporate orders (on an agreed lead time)."
+      },
+      "size": {
+        "title": "The right size",
+        "description": "Sized to fit our hardboxes (Small: 17.5 × 17.5 × 10 cm or Regular: 20 × 20 × 10 cm)."
+      }
+    }
+  },
+  "steps": {
+    "label": "Partnership Process",
+    "title": "4 Easy Steps to Become a Studiokado Vendor",
+    "items": {
+      "apply": {
+        "title": "Registration",
+        "description": "Fill in your brand details, product links, and wholesale (B2B) price list using the form below."
+      },
+      "review": {
+        "title": "Curation & Sample Testing",
+        "description": "Our curators review aesthetic fit and legal compliance, then ask for 1–2 physical samples for quality testing and a fit test in our boxes."
+      },
+      "agreement": {
+        "title": "Commercial Agreement",
+        "description": "We draw up a memorandum of understanding: outright purchase or scheduled POs, production SLA, payment terms, and packaging standards."
+      },
+      "live": {
+        "title": "Go-Live & Promotion",
+        "description": "The Studiokado team photographs your products professionally, adds them to our online hamper catalog, and presents them to our corporate clients."
+      }
+    }
+  },
+  "form": {
+    "label": "Application Form",
+    "title": "Vendor Partner Application Form",
+    "description": "Please complete the form below. Our curation team will contact you via WhatsApp or email within 3–5 business days.",
+    "groups": {
+      "contact": "Contact Person",
+      "brand": "Brand Details",
+      "product": "Products & Permits"
+    },
+    "fields": {
+      "name": "Contact person's full name",
+      "role": "Position / role",
+      "phone": "Active WhatsApp number",
+      "email": "Business email",
+      "brand": "Brand / business name",
+      "city": "Home city / workshop location",
+      "category": "Product category",
+      "website": "Website",
+      "instagram": "Instagram account",
+      "marketplace": "Tokopedia / Shopee",
+      "priceRange": "Wholesale (B2B) price range",
+      "licenses": "Legal permits & certifications",
+      "catalog": "Upload catalog / price list",
+      "catalogHint": "PDF, up to 10MB.",
+      "notes": "A short note on what makes your brand unique"
+    },
+    "placeholders": {
+      "name": "Your full name",
+      "phone": "+62 8xxxxxxxxxx",
+      "email": "name@brand.com",
+      "brand": "Your brand name",
+      "city": "Jakarta / Bandung / Bali / etc.",
+      "website": "https://...",
+      "instagram": "@brand.id",
+      "marketplace": "https://tokopedia.com/...",
+      "notes": "Tell us about your materials, process, or the story behind your products",
+      "select": "Choose one"
+    },
+    "options": {
+      "role": {
+        "owner": "Owner",
+        "marketing": "Marketing",
+        "sales": "Sales",
+        "other": "Other"
+      },
+      "category": {
+        "fnb": "Food & beverage (F&B)",
+        "aromatherapy": "Aromatherapy",
+        "bodycare": "Body care",
+        "lifestyle": "Lifestyle & stationery",
+        "ceramics": "Ceramics",
+        "eco": "Eco-friendly",
+        "other": "Other"
+      },
+      "priceRange": {
+        "20k-50k": "Rp20,000 – Rp50,000",
+        "50k-150k": "Rp50,000 – Rp150,000",
+        "150k+": "Above Rp150,000"
+      },
+      "licenses": {
+        "bpom": "BPOM",
+        "pirt": "P-IRT",
+        "halal": "Halal certificate",
+        "trademark": "IP / registered trademark",
+        "none": "Other / none yet"
+      }
+    },
+    "submit": "Submit Application",
+    "submitting": "Submitting…",
+    "catalogTooLarge": "The catalog must be 10MB or smaller.",
+    "checkFields": "Please check the fields marked below.",
+    "success": {
+      "title": "Application Sent",
+      "message": "Thank you! Our curation team will contact you via WhatsApp or email within 3–5 business days.",
+      "cta": "Back to home"
+    }
+  },
+  "faq": {
+    "label": "Vendor FAQ",
+    "title": "Questions About Partnering with Us",
+    "items": {
+      "scheme": {
+        "q": "What partnership scheme does Studiokado use?",
+        "a": "We buy directly (Purchase Order / Cash on Delivery / payment terms) for corporate projects and routine catalog stock. Terms and margins are discussed openly during the agreement stage."
+      },
+      "fee": {
+        "q": "Do vendors pay a listing fee?",
+        "a": "There is no listing fee. We don't charge local brands anything to be curated or featured on our website. The partnership is purely based on buying products to order."
+      },
+      "outsideJakarta": {
+        "q": "What if my brand is based outside Jakarta?",
+        "a": "We welcome partners from all over Indonesia! Many of our products come from artisans in Yogyakarta, Bali, Bandung, and other cities. Partners just need to be able to ship supplies safely packed to our warehouse/workshop in Jakarta."
+      },
+      "minimum": {
+        "q": "Do I need to supply thousands of units right away?",
+        "a": "No. For the personal (B2C) catalog, orders can start small as a trial batch. For bulk B2B projects (500–5,000 boxes), we always confirm your production capacity and lead time before issuing a PO."
+      }
+    }
+  },
+  "contact": {
+    "title": "Questions Before You Apply?",
+    "description": "Our partnership team is happy to help.",
+    "emailLabel": "Partnership email",
+    "whatsappLabel": "Partnership WhatsApp",
+    "addressLabel": "Workshop & sample delivery address",
+    "address": "PT Studio Kado Indonesia\nMenara Rajawali, Ground Floor, Jl. DR. Ide Anak Agung Gde Agung, Mega Kuningan, South Jakarta 12950"
+  }
+}

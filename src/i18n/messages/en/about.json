@@ -1,0 +1,293 @@
+{
+  "meta": {
+    "title": "About Us | Studiokado Custom Hampers and Corporate Gifts",
+    "description": "Get to know Studiokado, a provider of custom hampers, gift boxes, and corporate gifts for personal and business needs across Indonesia."
+  },
+  "breadcrumb": { "home": "Home", "current": "About Us" },
+  "nav": {
+    "label": "On this page",
+    "story": "Our Story",
+    "services": "Services",
+    "process": "How We Work",
+    "team": "Team",
+    "corporate": "Corporate",
+    "faq": "FAQ"
+  },
+  "hero": {
+    "eyebrow": "ABOUT STUDIOKADO",
+    "title": "Gifts, Thoughtfully Prepared",
+    "paragraphs": [
+      "Studiokado helps you prepare gift boxes, custom hampers, and corporate gifts for every kind of occasion.",
+      "From choosing what goes inside to delivering it to the recipient, we take care of the details that make a gift feel more personal."
+    ],
+    "primary": "View Gift Collection",
+    "secondary": "Corporate Gift Consultation",
+    "imageAlt": "The Studiokado team preparing gift boxes and custom hampers in the studio"
+  },
+  "intro": {
+    "title": "An Easier Way to Prepare Gifts, with Studiokado",
+    "paragraphs": [
+      "Studiokado provides gift boxes, custom hampers, and corporate gifts for both personal and business needs.",
+      "You can pick a ready-made gift, build your own hamper, or ask our team to prepare gifts for a specific quantity, budget, and brand identity.",
+      "For corporate needs, we handle product selection, personalization, packaging, and delivery to one or many recipient addresses."
+    ],
+    "facts": ["Custom hampers", "Ready-to-ship gift boxes", "Corporate gifts", "Personalized products", "Delivery across Indonesia"]
+  },
+  "story": {
+    "label": "Our Story",
+    "title": "It All Started with How Complicated Corporate Gifts Used to Be",
+    "paragraphs": [
+      "Preparing corporate gifts used to mean juggling many vendors at once: buying items from one store, ordering packaging from another, printing logos separately, then assembling everything by hand, one box at a time.",
+      "Studiokado was created to remove that long process. Every corporate gifting need is now handled in one place—from product selection and custom packaging to ready-to-ship boxes.",
+      "Studiokado began operating in 2021 and has kept growing its services for personal gifts and corporate gifting ever since."
+    ],
+    "imageAlt": "A Studiokado corporate gift box featuring a company's visual identity"
+  },
+  "philosophy": {
+    "label": "Philosophy",
+    "title": "To Us, the Value of a Gift Lies in Its Details",
+    "paragraphs": [
+      "A memorable gift doesn't have to be grand. What matters is that its contents are relevant, its packaging is taken seriously, and the sender's good intentions come through in full.",
+      "That's why Studiokado focuses on the operational details that are often overlooked: neat product arrangement, correct recipient names, the right product sizes, and packaging that stays secure all the way to the recipient."
+    ],
+    "cards": [
+      {
+        "title": "Choosing with Care",
+        "description": "We help curate products based on the occasion, the recipient's profile, your budget, and your company's identity. A hamper doesn't need to be packed full when every item inside has been chosen for a clear reason."
+      },
+      {
+        "title": "Adding a Personal Touch",
+        "description": "Recipient names, greeting cards, company logos, and custom colours can turn a standard package into a gift that feels close and memorable to the person receiving it."
+      },
+      {
+        "title": "Seeing Every Detail Through",
+        "description": "Our responsibility doesn't end once the design is approved. We make sure every detail is checked—from item counts and name accuracy to packaging quality and delivery schedules."
+      }
+    ]
+  },
+  "services": {
+    "label": "Our Services",
+    "title": "From a Single Gift to Company-Wide Needs",
+    "description": "Every occasion has its own scale. Some personal gifts need to go out today; some company projects must be prepared carefully for hundreds of recipients in different cities. We support both with a practical workflow.",
+    "items": {
+      "custom": {
+        "name": "Custom Hampers",
+        "tagline": "Flexible for Every Need",
+        "description": "Build your gift box freely around the occasion, the recipient's personality, and the budget you set.",
+        "cta": "Explore Custom Hampers"
+      },
+      "quick": {
+        "name": "Quick Hampers",
+        "tagline": "Practical and Ready to Ship",
+        "description": "Curated, ready-made gift boxes for when you need a quality gift without spending time picking each item.",
+        "cta": "See the Quick Hampers Collection"
+      },
+      "corporate": {
+        "name": "Corporate Gifts",
+        "tagline": "Appreciation for Your Business Ecosystem",
+        "description": "Strengthen relationships with clients, employees, and partners through custom gifts carrying your company's visual identity.",
+        "cta": "Learn About Corporate Gifts"
+      },
+      "onboarding": {
+        "name": "Onboarding Kits",
+        "tagline": "A Memorable Welcome for New Hires",
+        "description": "Professional welcome packages for new employees, personalized and delivered straight to each person's home.",
+        "cta": ""
+      },
+      "personalized": {
+        "name": "Personalized Products",
+        "tagline": "Small Details That Make It Special",
+        "description": "Add name engraving, custom greeting cards, logo printing, and brand colours to products and packaging.",
+        "cta": ""
+      }
+    },
+    "more": "Want to See the Full Collection?",
+    "moreCta": "View All Gifting Options"
+  },
+  "process": {
+    "label": "How We Work",
+    "title": "How We Prepare Every Gift",
+    "description": "Our process is designed so you can send the best gifts without worrying about the technical side. From the first conversation until the package reaches the recipient, we oversee every step carefully.",
+    "steps": [
+      {
+        "title": "Understanding Your Needs",
+        "description": "We start by understanding the big picture of your event: who the recipients are, the occasion, the number of units, the budget, and the target delivery date."
+      },
+      {
+        "title": "Putting Together Concepts",
+        "description": "Our team curates the product and packaging combinations that fit best. For companies, the curation is aligned with your visual identity and the message you want to convey."
+      },
+      {
+        "title": "Finalizing the Details",
+        "description": "Before production, we confirm every specification: content variations, packaging design, name or logo engraving, the address list, and the delivery schedule."
+      },
+      {
+        "title": "Assembly and Packaging",
+        "description": "Every product is prepared and personalized. Our team assembles, arranges, and packs every unit by hand to keep the look consistent."
+      },
+      {
+        "title": "Delivery",
+        "description": "Packages are distributed flexibly—sent together to one office address or directly to each recipient's home in different cities."
+      }
+    ],
+    "callout": {
+      "title": "For Company Orders (B2B)",
+      "description": "Just send a short brief with the estimated number of units, your deadline, and your budget. Our team will prepare a proposal with the hamper options that best suit your business.",
+      "cta": "Send a Brief via WhatsApp"
+    }
+  },
+  "team": {
+    "label": "Our Team",
+    "title": "The People Behind Every Gift Box",
+    "paragraphs": [
+      "Behind every neat package are many hands working together. There's a team that plans the contents, designs the packaging, engraves recipient names, ties the ribbons, and tracks each delivery until it arrives.",
+      "Managing dozens to hundreds of packages—each with its own name and address—takes extra care and good coordination. These are the teams that keep the whole process running smoothly."
+    ],
+    "groups": [
+      {
+        "name": "Curation Team",
+        "tagline": "Keeping Gifts Relevant and Meaningful",
+        "description": "Screens and selects products that suit the occasion, deadline, budget, and character of your recipients."
+      },
+      {
+        "name": "Design Team",
+        "tagline": "Translating Visual Identity",
+        "description": "Designs greeting cards, adapts packaging colour palettes, and applies company logos so they look polished and match your brand guidelines."
+      },
+      {
+        "name": "Production & QC Team",
+        "tagline": "Guarding the Details in Every Package",
+        "description": "Handles personalized printing, assembles gift boxes, arranges every item, and makes sure nothing is missed before a package is sealed."
+      },
+      {
+        "name": "Corporate Account Team",
+        "tagline": "Your Business Discussion Partner",
+        "description": "Supports corporate clients from mapping the brief, preparing quotations, and producing samples to managing large-scale delivery logistics."
+      }
+    ]
+  },
+  "behindScenes": {
+    "label": "Behind the Scenes",
+    "title": "Behind Every Order",
+    "paragraphs": [
+      "A gift box that looks neat in the recipient's hands has passed through a series of checks.",
+      "Before the ribbon is tied and the box is sealed, our team re-checks the products, variants, printed recipient names, logo placement, and the cleanliness of the packaging. For large orders shipped to multiple addresses in particular, every shipping label is matched again so each package reaches the right person."
+    ],
+    "stages": [
+      { "title": "Product Selection", "description": "The Studiokado team sorts and selects product variants for hamper orders" },
+      { "title": "Personalization", "description": "Name engraving and custom greeting card printing on merchandise" },
+      { "title": "Arranging the Contents", "description": "The Studiokado team assembles and arranges products inside the gift box" },
+      { "title": "Quality Control", "description": "Checking recipient names and visual details before final packing" },
+      { "title": "Final Packing", "description": "Tying ribbons and sealing the outer packaging of Studiokado hampers" },
+      { "title": "Ready to Ship", "description": "Stacks of Studiokado corporate gift packages ready for distribution" }
+    ]
+  },
+  "corporate": {
+    "label": "Corporate Experience",
+    "title": "For Corporate Gifting Needs",
+    "paragraphs": [
+      "Corporate gifting comes in many contexts: welcoming new team members, recognizing employee performance, nurturing professional relationships with clients, or celebrating a milestone.",
+      "Studiokado supports the whole journey—from curating products and customizing packaging to printing company logos and managing delivery logistics at the scale of your project."
+    ],
+    "casesTitle": "Project Portfolio and Case Studies",
+    "categoryLabel": "Category",
+    "scopeLabel": "Scope of Work",
+    "cases": [
+      {
+        "client": "PwC Indonesia",
+        "category": "Employee Welcome Kit",
+        "scope": "Visual concept mapping, curation of functional products, and distribution of new-hire welcome packages directly to each recipient's address."
+      },
+      {
+        "client": "TikTok Indonesia",
+        "category": "Corporate Hampers",
+        "scope": "Gift boxes featuring the company's visual identity for a business partner appreciation program."
+      },
+      {
+        "client": "Bank Indonesia",
+        "category": "Year-End Gift",
+        "scope": "Production and delivery management of large-volume year-end gifts to cities across Indonesia."
+      }
+    ],
+    "cta": "See More Projects"
+  },
+  "facts": {
+    "label": "Quick Facts",
+    "title": "Studiokado at a Glance",
+    "description": "A summary of key operational information to help prospective clients understand how we work and what we can deliver.",
+    "keyHeader": "Key Information",
+    "valueHeader": "Details",
+    "rows": {
+      "brand": { "key": "Brand Name", "value": "Studiokado" },
+      "services": { "key": "Main Services", "value": "Custom hampers, quick hampers, corporate gifts, and personalized products" },
+      "corporate": { "key": "Corporate Needs", "value": "Client appreciation, employee onboarding kits, employee gifts, office events, and holiday hampers" },
+      "moq": { "key": "Corporate Minimum Order", "value": "From 50 units, depending on order specifications" },
+      "personal": { "key": "Personal Orders", "value": "Available through the Quick Hampers collection with no minimum order" },
+      "shipping": { "key": "Delivery Coverage", "value": "Domestic delivery across Indonesia, and international delivery under certain criteria" },
+      "leadTime": { "key": "Standard Lead Time", "value": "4–5 business days" },
+      "largeLeadTime": { "key": "Large Project Lead Time", "value": "1–2 months for 500 units or more" },
+      "location": { "key": "Studio Location", "value": "Kuningan, South Jakarta" },
+      "email": { "key": "Corporate Email", "value": "corporate@studiokado.co.id" },
+      "whatsapp": { "key": "Service WhatsApp", "value": "+62 812-8209-8155" }
+    }
+  },
+  "faq": {
+    "label": "FAQ",
+    "title": "Frequently Asked Questions",
+    "items": [
+      {
+        "q": "What are Studiokado's main services?",
+        "a": "Studiokado offers custom hampers, ready-to-ship quick hampers, corporate gifts, and a range of personalizable products for both personal and business needs."
+      },
+      {
+        "q": "Can I choose and arrange the hamper contents myself?",
+        "a": "Yes. You're free to choose the products, packaging type, and personalization details based on our catalog and available stock."
+      },
+      {
+        "q": "Does Studiokado handle corporate gift orders?",
+        "a": "Yes. We handle corporate gifts for many business needs, such as client appreciation, employee gifts, employee onboarding kits, office event souvenirs, and holiday hampers."
+      },
+      {
+        "q": "What is the minimum order for corporate gifts?",
+        "a": "Corporate orders generally start from 50 units. The minimum may vary depending on the product type, packaging customization, and level of personalization."
+      },
+      {
+        "q": "Can packages be delivered directly to many recipient addresses?",
+        "a": "Yes. We can deliver an order in one batch to a single office address or directly to each recipient's address in different cities."
+      },
+      {
+        "q": "How long does it take to complete an order?",
+        "a": "Standard orders usually take 4–5 business days. For large projects, for example over 500 units, production takes around 1–2 months and is confirmed based on the order specifications."
+      },
+      {
+        "q": "Does Studiokado deliver outside Jakarta?",
+        "a": "Yes. We deliver throughout Indonesia. International delivery can be arranged under certain criteria and conditions."
+      },
+      {
+        "q": "How do I start requesting a quotation?",
+        "a": "Just send a short brief covering the estimated number of units, budget, type of event, branding needs, and target delivery date via WhatsApp or the form on our corporate gift page."
+      }
+    ]
+  },
+  "closing": {
+    "title": "Have a Gifting Need?",
+    "description": "Every gifting project has its own background and scale. Tell us about your occasion, the estimated number of recipients, your budget, and your deadline. Our team is ready to help put together the right gift options.",
+    "cards": {
+      "collection": {
+        "title": "Explore the Gift Collection",
+        "description": "Browse our ready-to-ship products and hamper options.",
+        "cta": "Explore the Gift Collection"
+      },
+      "corporate": {
+        "title": "Corporate Gift Consultation",
+        "description": "Learn about our B2B workflow and company customization services.",
+        "cta": "Corporate Gift Consultation"
+      },
+      "whatsapp": {
+        "title": "Chat on WhatsApp",
+        "description": "Contact our team directly for a quick response and a consultation about your needs.",
+        "cta": "Contact Us on WhatsApp"
+      }
+    }
+  }
+}

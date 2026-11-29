@@ -18,6 +18,13 @@ const nextConfig: NextConfig = {
     // Local dev serves Laravel from 127.0.0.1, which the image optimizer blocks by default.
     dangerouslyAllowLocalIP: process.env.NODE_ENV !== "production",
   },
+  experimental: {
+    // The vendor application form (/become-a-vendor) uploads a catalog PDF of up to 10MB through a
+    // Server Action. Both limits default lower (1MB for actions, 10MB for bodies buffered by
+    // src/proxy.ts), so leave room for the PDF plus the text fields.
+    serverActions: { bodySizeLimit: "11mb" },
+    proxyClientMaxBodySize: "11mb",
+  },
   async redirects() {
     // Product detail and Quick Hampers moved to Laravel's paths (/p/:slug, /quick-hampers).
     return [

@@ -1,5 +1,7 @@
 // Kamus Bahasa Indonesia. Strukturnya wajib sama dengan ../en (dicek oleh `satisfies Dictionary`).
 import type { Dictionary } from "../en";
+import about from "./about.json";
+import careers from "./careers.json";
 import cart from "./cart.json";
 import checkout from "./checkout.json";
 import common from "./common.json";
@@ -10,8 +12,11 @@ import inquiry from "./inquiry.json";
 import legal from "./legal.json";
 import { privacy, terms } from "./legal-documents";
 import product from "./product.json";
+import returns from "./returns.json";
+import shipping from "./shipping.json";
 import shop from "./shop.json";
 import tracking from "./tracking.json";
+import vendor from "./vendor.json";
 
 const dictionary = {
   common,
@@ -24,6 +29,11 @@ const dictionary = {
   cart,
   checkout,
   hamper,
+  about,
+  vendor,
+  shipping,
+  returns,
+  careers,
   legal: {
     terms: { ...legal.terms, html: terms },
     privacy: { ...legal.privacy, html: privacy },

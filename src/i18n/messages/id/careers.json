@@ -1,0 +1,144 @@
+{
+  "meta": {
+    "title": "Karir di Studiokado: Tumbuh & Berkarya Bersama Tim Kami",
+    "description": "Bergabunglah bersama PT Studio Kado Indonesia di Jakarta. Temukan lowongan kerja di bidang desain kreatif, B2B sales, kurasi produk, dan operasional logistik."
+  },
+  "hero": {
+    "eyebrow": "Berkarya bersama PT Studio Kado Indonesia",
+    "title": "Ciptakan Kebahagiaan dan Makna di Balik Setiap Hadiah",
+    "description": "Di Studiokado, pekerjaan kami lebih dari sekadar merangkai barang ke dalam kotak. Kami membantu orang merayakan pencapaian hidup, mempererat persahabatan, dan membangun relasi bisnis yang berkesan. Jika Anda menyukai estetika, ketelitian detail, dan ingin berkembang di industri kreatif yang dinamis, tempat Anda ada di sini.",
+    "primary": "Lihat Lowongan Terbuka",
+    "secondary": "Kenali Budaya Kerja Kami",
+    "imageAlt": "Ilustrasi dua orang memegang kotak kado bersama"
+  },
+  "culture": {
+    "label": "Budaya & Benefit",
+    "title": "Apa yang Membuat Bekerja di Studiokado Berbeda?",
+    "description": "Kami percaya bahwa tim yang bahagia dan dihargai adalah kunci di balik ribuan kado sempurna yang kami kirimkan setiap bulannya.",
+    "cards": [
+      {
+        "title": "Karya Nyata Bermakna",
+        "description": "Setiap karya desain, perakitan, dan ide Anda langsung diterima dan dirasakan kehangatannya oleh ribuan penerima kado di seluruh negeri."
+      },
+      {
+        "title": "Ruang Kreatif & Inovasi",
+        "description": "Kami memiliki budaya kerja yang terbuka dan minim birokrasi kaku. Setiap ide segar untuk kemasan, produk baru, dan sistem dihargai."
+      },
+      {
+        "title": "Pengalaman B2B Skala Besar",
+        "description": "Kesempatan berinteraksi dan mengelola proyek korporat prestisius bersama klien ternama (seperti PwC, TikTok, Bank Indonesia, dan lainnya)."
+      },
+      {
+        "title": "Pertumbuhan & Kesejahteraan",
+        "description": "Paket kompensasi kompetitif, program BPJS, insentif kinerja, akses produk artisan, dan lingkungan kerja studio yang nyaman & suportif."
+      }
+    ]
+  },
+  "values": {
+    "label": "Nilai-Nilai Tim Kami",
+    "title": "Karakter yang Kami Cari dalam Setiap Anggota Tim",
+    "items": [
+      {
+        "title": "Obsesi pada Kerapian & Detail",
+        "description": "Bagi kami, perbedaan antara kado biasa dan kado luar biasa terletak pada 1 milimeter kerapian pita, kebersihan tepi kertas, dan kehangatan tulisan ucapan."
+      },
+      {
+        "title": "Empati & Orientasi Pelanggan",
+        "description": "Kami selalu menempatkan diri pada posisi pengirim dan penerima hadiah, memastikan setiap ekspektasi mereka terpenuhi dengan sempurna."
+      },
+      {
+        "title": "Rasa Memiliki & Inisiatif",
+        "description": "Kami menghargai individu yang proaktif mencari solusi saat menemukan kendala, bertanggung jawab penuh atas tugasnya, dan selalu ingin belajar hal baru."
+      },
+      {
+        "title": "Semangat Kolaborasi Lokal",
+        "description": "Rasa bangga untuk mendukung dan memajukan karya perajin lokal serta UMKM Indonesia di setiap kurasi bingkisan kami."
+      }
+    ]
+  },
+  "positions": {
+    "label": "Lowongan Terbuka",
+    "title": "Posisi yang Sedang Dibutuhkan",
+    "description": "Temukan peran yang sesuai dengan keahlian dan minat Anda. Penempatan kerja berbasis di kantor/studio kami di Mega Kuningan, Jakarta Selatan (kecuali dinyatakan lain).",
+    "location": "Mega Kuningan, Jakarta Selatan",
+    "responsibilities": "Tanggung Jawab",
+    "requirements": "Kualifikasi",
+    "apply": "Lamar Posisi Ini",
+    "subject": "[LAMARAN] - {position} - [Nama Lengkap Anda]",
+    "items": [
+      {
+        "title": "Divisi Kreatif & Desain",
+        "responsibilities": "Merancang layout kotak kemasan, sleeve box, katalog korporat B2B, kartu ucapan kustom, serta visual digital untuk media sosial dan website.",
+        "requirements": "Menguasai Adobe Creative Suite (Illustrator, Photoshop, InDesign), memiliki pemahaman kuat tentang print-production (foil, offset, pisau pond), dan memiliki portofolio estetis."
+      },
+      {
+        "title": "Divisi Penjualan & Kemitraan (Commercial)",
+        "responsibilities": "Menangani permintaan inbound korporat, menyusun proposal penawaran (quotation), melakukan presentasi kado perusahaan ke tim HR/Procurement, dan menjaga hubungan baik dengan klien institusi.",
+        "requirements": "Komunikatif, berorientasi target, berpengalaman minimal 1–2 tahun di bidang B2B sales, perhotelan (hospitality), atau industri merchandise/event."
+      },
+      {
+        "title": "Divisi Operasional & Perakitan Studio",
+        "responsibilities": "Merangkai dan mengemas hampers sesuai standar SOP, mengoperasikan mesin laser engraving (akan ditraining), memeriksa mutu produk mitra, serta memastikan kemasan aman untuk ekspedisi.",
+        "requirements": "Cekatan, memiliki ketelitian tangan yang tinggi, terbiasa dengan kerapian crafting, dan mampu bekerja teratur di bawah tenggat waktu musim perayaan (peak season)."
+      },
+      {
+        "title": "Divisi Layanan Pelanggan",
+        "responsibilities": "Membantu pelanggan personal via WhatsApp dan email, memproses order ke sistem internal, mengkoordinasikan jadwal kurir kilat, serta menangani pelacakan resi.",
+        "requirements": "Ramah, sabar, memiliki kemampuan mengetik cepat dan tepat, serta tanggap menyelesaikan kendala logistik pelanggan."
+      }
+    ]
+  },
+  "openApplication": {
+    "label": "Lamaran Terbuka",
+    "title": "Tidak Menemukan Posisi yang Tepat?",
+    "description": "Jika keahlian Anda belum tercantum pada lowongan di atas, kami tetap ingin mengenal Anda! Kami selalu menyambut talenta di bidang Product Curation, Digital Marketing, Photography, maupun Internship (Magang).",
+    "subjectLabel": "Kirimkan CV dan portofolio Anda ke email kami dengan subjek:",
+    "subject": "[OPEN APPLICATION] - [Bidang Keahlian Anda] - [Nama Lengkap]",
+    "cta": "Kirim Lamaran Terbuka"
+  },
+  "process": {
+    "label": "Alur Rekrutmen",
+    "title": "Tahapan Seleksi Kami",
+    "steps": [
+      {
+        "title": "Seleksi Berkas",
+        "description": "Tim kami meninjau CV, portofolio, dan surat perkenalan Anda (maks. 5 hari kerja)."
+      },
+      {
+        "title": "Initial Screening",
+        "description": "Obrolan santai 15–20 menit via panggilan video untuk mengenal kepribadian dan ekspektasi kerja Anda."
+      },
+      {
+        "title": "Skill / Practical Test",
+        "description": "Uji keterampilan sederhana yang relevan dengan peran harian Anda (misal: layout grafis, simulasi penawaran B2B, atau studi kasus logistik)."
+      },
+      {
+        "title": "User & Culture Interview",
+        "description": "Wawancara langsung bersama Team Lead dan Founder di studio kami."
+      },
+      {
+        "title": "Offering & Sambutan Hangat",
+        "description": "Penawaran kompensasi resmi dan penyambutan sebagai bagian dari keluarga besar Studiokado!"
+      }
+    ]
+  },
+  "apply": {
+    "label": "Cara Melamar",
+    "title": "Siap Bergabung Bersama Kami?",
+    "emailLabel": "Email tujuan",
+    "ccLabel": "CC",
+    "subjectLabel": "Format subjek email",
+    "subjectExample": "[LAMARAN] - [Nama Posisi] - [Nama Lengkap Anda]",
+    "subjectHint": "Contoh: [LAMARAN] - Packaging Designer - Sarah Melati",
+    "checklistTitle": "Lampirkan dokumen berikut:",
+    "checklist": [
+      "Curriculum Vitae (CV) / Resume terbaru.",
+      "Tautan portofolio (wajib untuk posisi Desain & Kreatif).",
+      "Surat pengantar singkat yang menceritakan mengapa Anda tertarik dengan Studiokado."
+    ],
+    "cta": "Kirim Lamaran via Email",
+    "genericPosition": "[Nama Posisi]",
+    "company": "PT Studio Kado Indonesia",
+    "address": "Menara Rajawali, Ground Floor, Jl. DR. Ide Anak Agung Gde Agung, Mega Kuningan, Jakarta Selatan 12950"
+  }
+}

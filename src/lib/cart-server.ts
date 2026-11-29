@@ -47,7 +47,7 @@ export async function clientIp(): Promise<Record<string, string>> {
 // token (Authorization: Bearer). `json` sends a JSON body instead of a form body.
 export async function laravelRequest<T>(
   path: string,
-  init: { method: string; body?: URLSearchParams; json?: unknown } = { method: "GET" },
+  init: { method: string; body?: URLSearchParams | FormData; json?: unknown } = { method: "GET" },
 ): Promise<LaravelResult<T>> {
   const store = await cookies();
   const session = store.get(SESSION_COOKIE)?.value;
@@ -56,7 +56,10 @@ export async function laravelRequest<T>(
     res = await fetch(laravelUrl(path), {
       method: init.method,
       headers: laravelHeaders({
-        "Content-Type": init.json === undefined ? "application/x-www-form-urlencoded" : "application/json",
+        // FormData (file uploads) sets its own multipart Content-Type with the boundary.
+        ...(init.body instanceof FormData
+          ? {}
+          : { "Content-Type": init.json === undefined ? "application/x-www-form-urlencoded" : "application/json" }),
         "X-Cart-Token": store.get(CART_COOKIE)?.value ?? "",
         ...(session ? { Authorization: `Bearer ${session}` } : {}),
         ...(await clientIp()),

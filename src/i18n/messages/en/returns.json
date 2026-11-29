@@ -1,0 +1,172 @@
+{
+  "meta": {
+    "title": "Returns & Product Guarantee Policy | Studiokado Jakarta",
+    "description": "Learn about PT Studio Kado Indonesia's replacement guarantee for damaged items, unboxing video claim requirements, and product returns."
+  },
+  "hero": {
+    "eyebrow": "Official Policy · PT Studio Kado Indonesia",
+    "title": "Satisfaction Guarantee & Product Replacement Policy",
+    "description": "At Studiokado, your satisfaction and peace of mind come first. We put together every gift box with close attention to detail and careful protective packing. If anything goes wrong or an item is damaged in transit, our 100% Free Replacement Guarantee makes sure your special moment still lands the way it should.",
+    "highlights": [
+      { "label": "Extra-safe packaging", "value": "Cushioned with foam, bubble wrap and a fragile outer carton." },
+      { "label": "Fast replacement guarantee", "value": "A new item if it is proven damaged or broken in transit." },
+      { "label": "Free replacement shipping", "value": "Studiokado covers 100% of the shipping cost for replacements." }
+    ]
+  },
+  "policy": {
+    "label": "Core Policy",
+    "title": "Returns & Replacements",
+    "description": "Because most Studiokado products are personalized, made-to-order gifts and include artisan food products (perishable goods), the following policy applies:",
+    "items": [
+      {
+        "title": "Replacement policy",
+        "description": "We replace with a new item any product that is proven to have a manufacturing defect, was broken or damaged during shipping, or was sent incorrectly by us."
+      },
+      {
+        "title": "Refund policy",
+        "description": "As a rule, we do not offer cash refunds for a change of mind. However, if a damaged item is out of stock and you do not accept an equivalent alternative, we will give you a full refund or a Store Credit Voucher you can use at any time."
+      }
+    ]
+  },
+  "eligibility": {
+    "label": "Claim Eligibility",
+    "title": "What Qualifies for a Replacement",
+    "eligible": {
+      "title": "Eligible",
+      "subtitle": "Can be claimed",
+      "items": [
+        "Items that are damaged, cracked or broken when the package is first opened, due to courier transit.",
+        "Products that do not match the order details (wrong color or variant).",
+        "Items missing from the box because of a packing error by our team.",
+        "Manufacturing defects (for example, a leaking diffuser or a tumbler that does not seal from the start)."
+      ]
+    },
+    "ineligible": {
+      "title": "Not eligible",
+      "subtitle": "Will be declined",
+      "items": [
+        "A change of mind after the order has been processed or shipped.",
+        "Personalized products (name engraving, logo printing) that match the approved brief.",
+        "Damage caused by the buyer's misuse after the product seal has been opened.",
+        "Late or failed delivery caused by an address entered incorrectly by the customer."
+      ]
+    }
+  },
+  "requirements": {
+    "label": "Claim Requirements",
+    "title": "What Every Claim Must Include",
+    "description": "To keep verification fair, fast and transparent, every replacement request must meet the following criteria:",
+    "items": [
+      {
+        "title": "Reporting deadline",
+        "description": "Claims must be submitted within 3 calendar days (72 hours) of the tracking status being confirmed as \"Delivered\" by the courier.",
+        "points": [],
+        "note": ""
+      },
+      {
+        "title": "Uncut unboxing video (mandatory)",
+        "description": "Include a continuous video of opening the package, starting from:",
+        "points": [
+          "The outer package, still fully sealed, with the shipping label (airway bill) clearly visible.",
+          "Unpacking until the damage to the affected product is clearly visible."
+        ],
+        "note": "Note: videos that are cut, edited or re-recorded after the packaging has been opened cannot be accepted as evidence for a shipping claim."
+      },
+      {
+        "title": "Supporting photos",
+        "description": "Close-up photos of the damaged or defective part of the product, from several angles in good lighting.",
+        "points": [],
+        "note": ""
+      }
+    ]
+  },
+  "steps": {
+    "label": "How to Claim",
+    "title": "How to Submit a Replacement Claim",
+    "items": [
+      { "title": "Prepare your evidence", "description": "A complete unboxing video and a clear photo of the shipping label." },
+      { "title": "Send your report", "description": "Email or WhatsApp our customer care with your order number." },
+      {
+        "title": "Team verification",
+        "description": "Verification (1 × 24 business hours): our Quality Assurance (QA) team reviews the video and checks it against the studio's packing sheet."
+      },
+      {
+        "title": "New item shipped",
+        "description": "Once the claim is approved, we prepare a new product right away and send it to the recipient by express courier. PT Studio Kado Indonesia covers 100% of the shipping cost."
+      }
+    ],
+    "channels": {
+      "title": "Contact Customer Care",
+      "description": "Send your claim through one of our official channels:",
+      "emailLabel": "Email",
+      "emailHint": "Subject: [REPLACEMENT CLAIM - Order #OrderNumber]",
+      "whatsappLabel": "WhatsApp",
+      "whatsappHint": "Chat with our customer care team"
+    },
+    "details": {
+      "title": "Include These Details",
+      "items": [
+        "Order number (order ID)",
+        "Customer name & recipient name",
+        "Name of the damaged or affected product",
+        "Unboxing video and supporting photos attached"
+      ]
+    }
+  },
+  "special": {
+    "label": "Special Terms",
+    "title": "Special Terms for Custom & Corporate Orders",
+    "groups": [
+      {
+        "title": "Engraved & logo-printed products (personalized goods)",
+        "items": [
+          "Products engraved with a name or date, or printed with a custom logo, cannot be canceled or returned if the result matches the digital mockup proof you approved before production.",
+          "If a name is misspelled through our team's error (different from the details you submitted in the form), we will replace the item with a brand-new one."
+        ]
+      },
+      {
+        "title": "Large corporate projects (B2B orders)",
+        "items": [
+          "For corporate orders (over 50 units), packaging quality standards and product specifications follow the mutually agreed quotation, purchase order (PO) and physical golden sample.",
+          "Replacement of defective items for B2B projects is coordinated directly with your corporate account manager, using an allocated buffer stock."
+        ]
+      }
+    ]
+  },
+  "faq": {
+    "label": "FAQ",
+    "title": "Returns & Guarantee FAQ",
+    "items": [
+      {
+        "q": "Do I have to send the damaged item back to Jakarta?",
+        "a": "Usually not. If your unboxing video clearly shows the damage (for example, broken ceramic or glass), you don't need to send the broken item back, for your own safety and convenience. In some cases (such as electronics or a faulty tumbler), our team may ask you to return the item, and we will cover the shipping cost.",
+        "points": []
+      },
+      {
+        "q": "What if the damaged item is out of stock?",
+        "a": "If the same product is unavailable, our team will offer two options:",
+        "points": [
+          "Exchange it for an alternative product of equal or higher value, with your approval; or",
+          "A refund of the item's price, or a Store Credit Voucher."
+        ]
+      },
+      {
+        "q": "How long does it take for the replacement to reach me?",
+        "a": "Replacements are processed within 1–2 business days after the claim is approved and sent by regular or express courier (estimated arrival 1–3 days within Java and Greater Jakarta, or 3–5 days for other islands).",
+        "points": []
+      }
+    ]
+  },
+  "contact": {
+    "label": "Help",
+    "title": "Our Customer Care Team Is Here to Help",
+    "description": "Don't hesitate to contact our team if anything is wrong with your gift order:",
+    "whatsappLabel": "WhatsApp Customer Care",
+    "emailLabel": "Official Email",
+    "hoursLabel": "Service Hours",
+    "hours": "Monday – Friday: 09:00 – 18:00 WIB | Saturday: 09:00 – 14:00 WIB",
+    "addressLabel": "Office Address",
+    "address": "Menara Rajawali, Ground Floor, Jl. DR. Ide Anak Agung Gde Agung, Mega Kuningan, South Jakarta 12950"
+  },
+  "shippingCta": "See Shipping Information"
+}

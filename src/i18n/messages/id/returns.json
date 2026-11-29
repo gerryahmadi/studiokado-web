@@ -1,0 +1,172 @@
+{
+  "meta": {
+    "title": "Kebijakan Pengembalian & Garansi Produk | Studiokado Jakarta",
+    "description": "Pelajari kebijakan garansi penggantian barang rusak (replacement), syarat klaim video unboxing, dan pengembalian produk di PT Studio Kado Indonesia."
+  },
+  "hero": {
+    "eyebrow": "Kebijakan Resmi · PT Studio Kado Indonesia",
+    "title": "Garansi Kepuasan & Kebijakan Penggantian Produk",
+    "description": "Di Studiokado, kepuasan dan ketenangan pikiran Anda adalah prioritas utama kami. Kami merangkai setiap kotak kado dengan perhatian penuh terhadap detail dan proteksi pengemasan yang ketat. Apabila terjadi kendala atau kerusakan barang selama perjalanan ekspedisi, kami menyediakan Garansi Penggantian 100% Bebas Biaya (Replacement Guarantee) untuk memastikan momen spesial Anda tetap berkesan.",
+    "highlights": [
+      { "label": "Kemasan Ekstra Aman", "value": "Dilapisi bantalan busa, bubble wrap, dan kardus luar fragile." },
+      { "label": "Garansi Penggantian Cepat", "value": "Penggantian barang baru jika terbukti rusak atau pecah saat transit." },
+      { "label": "Bebas Ongkir Pengganti", "value": "Seluruh biaya kirim barang pengganti ditanggung 100% oleh Studiokado." }
+    ]
+  },
+  "policy": {
+    "label": "Kebijakan Dasar",
+    "title": "Ketentuan Pengembalian (Returns & Replacements)",
+    "description": "Karena sifat produk Studiokado yang sebagian besar merupakan kado yang dipersonalisasi (made-to-order) serta memuat produk artisan pangan (perishable goods), kami menerapkan kebijakan berikut:",
+    "items": [
+      {
+        "title": "Penggantian Barang (Replacement Policy)",
+        "description": "Kami memberlakukan sistem penggantian barang baru (replacement) untuk setiap produk yang terbukti cacat produksi, pecah/rusak selama pengiriman ekspedisi, atau salah kirim dari pihak kami."
+      },
+      {
+        "title": "Pengembalian Dana (Refund Policy)",
+        "description": "Kami secara umum tidak memberlakukan pengembalian dana dalam bentuk uang tunai (cash refund) atas dasar perubahan keputusan (change of mind). Namun, apabila barang pengganti yang rusak kehabisan stok dan tidak ada alternatif setara yang Anda setujui, kami akan memberikan refund penuh atau Store Credit Voucher yang dapat digunakan kembali kapan saja."
+      }
+    ]
+  },
+  "eligibility": {
+    "label": "Kelayakan Klaim",
+    "title": "Kondisi yang Memenuhi Syarat Penggantian",
+    "eligible": {
+      "title": "Kondisi yang Memenuhi Syarat",
+      "subtitle": "Dapat Diklaim",
+      "items": [
+        "Barang rusak, retak, atau pecah saat paket pertama kali dibuka akibat transit kurir.",
+        "Produk yang dikirim tidak sesuai dengan rincian pesanan (salah warna/varian item).",
+        "Barang hilang atau kurang dari dalam box akibat kesalahan pengemasan tim kami.",
+        "Cacat fungsional pabrik (misal: diffuser bocor atau tumbler tidak rapat sejak awal)."
+      ]
+    },
+    "ineligible": {
+      "title": "Kondisi yang Tidak Memenuhi Syarat",
+      "subtitle": "Ditolak",
+      "items": [
+        "Perubahan pikiran (change of mind) setelah pesanan diproses atau dikirim.",
+        "Produk personalisasi (grafir nama, cetak logo) yang sudah sesuai dengan bukti brief.",
+        "Kerusakan akibat kelalaian pemakaian pembeli setelah segel produk dibuka.",
+        "Paket terlambat atau gagal diterima akibat kesalahan penulisan alamat oleh pemesan."
+      ]
+    }
+  },
+  "requirements": {
+    "label": "Syarat Klaim",
+    "title": "Syarat Wajib Pengajuan Klaim",
+    "description": "Untuk memastikan proses verifikasi berjalan adil, cepat, dan transparan, setiap permohonan penggantian wajib memenuhi kriteria berikut:",
+    "items": [
+      {
+        "title": "Batas Waktu Pelaporan",
+        "description": "Klaim wajib diajukan maksimal 3 (tiga) hari kalender atau 72 jam sejak status nomor resi pengiriman terkonfirmasi \"Delivered\" (Diterima) oleh pihak ekspedisi.",
+        "points": [],
+        "note": ""
+      },
+      {
+        "title": "Video Unboxing Tanpa Jeda (Mandatory No-Cut Video)",
+        "description": "Menyertakan rekaman video utuh saat membuka paket, dimulai dari:",
+        "points": [
+          "Kondisi paket luar yang masih tersegel rapat dan memperlihatkan label resi pengiriman (Airway Bill) dengan jelas.",
+          "Proses pembongkaran paket hingga produk yang bermasalah terlihat jelas kerusakannya."
+        ],
+        "note": "Catatan: Video yang terpotong-potong, diedit, atau direkam ulang setelah kemasan terbuka tidak dapat kami terima sebagai bukti klaim ekspedisi."
+      },
+      {
+        "title": "Foto Pendukung",
+        "description": "Foto detail bagian produk yang rusak/cacat dari beberapa sudut pencahayaan yang jelas.",
+        "points": [],
+        "note": ""
+      }
+    ]
+  },
+  "steps": {
+    "label": "Cara Klaim",
+    "title": "Cara Mengajukan Klaim Penggantian Barang",
+    "items": [
+      { "title": "Siapkan Bukti", "description": "Video unboxing utuh & foto resi jelas." },
+      { "title": "Kirim Laporan", "description": "Email/WhatsApp CS dengan nomor order." },
+      {
+        "title": "Verifikasi Tim",
+        "description": "Proses verifikasi (1 × 24 jam kerja): tim Quality Assurance (QA) kami akan memeriksa rekaman video dan mencocokkan dengan catatan packing sheet studio."
+      },
+      {
+        "title": "Kirim Barang Baru",
+        "description": "Setelah klaim disetujui, kami akan segera menyiapkan produk baru dan mengirimkannya kembali ke alamat penerima menggunakan kurir kilat. Semua biaya pengiriman ditanggung 100% oleh PT Studio Kado Indonesia."
+      }
+    ],
+    "channels": {
+      "title": "Hubungi Layanan Pelanggan",
+      "description": "Kirimkan permohonan klaim Anda melalui salah satu kanal resmi:",
+      "emailLabel": "Email",
+      "emailHint": "Subjek: [KLAIM PENGGANTIAN - Order #NomorPesanan]",
+      "whatsappLabel": "WhatsApp",
+      "whatsappHint": "Hubungi tim CS kami"
+    },
+    "details": {
+      "title": "Cantumkan Data Lengkap",
+      "items": [
+        "Nomor Pesanan (Order ID)",
+        "Nama Pemesan & Nama Penerima",
+        "Nama produk yang rusak/bermasalah",
+        "Lampiran video unboxing dan foto pendukung"
+      ]
+    }
+  },
+  "special": {
+    "label": "Ketentuan Khusus",
+    "title": "Ketentuan Khusus Produk Kustom & Korporat",
+    "groups": [
+      {
+        "title": "Produk dengan Grafir Nama & Cetak Logo (Personalized Goods)",
+        "items": [
+          "Produk yang telah diukir nama, tanggal, atau dicetak logo khusus tidak dapat dibatalkan atau dikembalikan apabila hasil produksi telah sesuai dengan bukti desain (digital mockup proof) yang telah Anda setujui sebelum pengerjaan.",
+          "Jika terdapat kesalahan penulisan (typo) nama yang disebabkan oleh kelalaian tim kami (berbeda dari rincian formulir yang Anda kirimkan), kami akan mengganti item tersebut 100% baru."
+        ]
+      },
+      {
+        "title": "Pesanan Proyek Korporat Skala Besar (B2B Orders)",
+        "items": [
+          "Untuk pesanan korporat (di atas 50 unit), seluruh standar kualitas kemasan dan spesifikasi barang diatur mengacu pada dokumen penawaran (Quotation), Purchase Order (PO), dan sampel fisik (golden sample) yang telah disepakati bersama.",
+          "Penggantian barang cacat untuk proyek B2B akan dikoordinasikan langsung bersama Account Manager korporat Anda dengan alokasi unit cadangan (buffer stock)."
+        ]
+      }
+    ]
+  },
+  "faq": {
+    "label": "FAQ",
+    "title": "FAQ Singkat Seputar Pengembalian & Garansi",
+    "items": [
+      {
+        "q": "Apakah saya harus mengirimkan kembali barang yang rusak ke Jakarta?",
+        "a": "Pada umumnya, jika video unboxing Anda sudah membuktikan kerusakan secara jelas (misalnya keramik/kaca pecah), Anda tidak perlu repot mengirimkan kembali barang yang pecah tersebut demi alasan keamanan dan kenyamanan Anda. Namun, untuk kasus tertentu (seperti perangkat elektronik atau tumbler bermasalah), tim kami mungkin meminta barang dikirimkan kembali dengan biaya kirim yang kami tanggung.",
+        "points": []
+      },
+      {
+        "q": "Bagaimana jika stok barang yang rusak sudah habis?",
+        "a": "Jika produk yang sama sedang tidak tersedia, tim kami akan menawarkan dua solusi:",
+        "points": [
+          "Menukar dengan produk alternatif yang setara atau bernilai lebih tinggi atas persetujuan Anda; atau",
+          "Pengembalian dana (refund) senilai harga barang tersebut atau pemberian Store Credit Voucher."
+        ]
+      },
+      {
+        "q": "Berapa lama waktu pengiriman barang pengganti sampai di tempat saya?",
+        "a": "Barang pengganti akan diproses dalam waktu 1–2 hari kerja setelah klaim disetujui, dan dikirim menggunakan layanan ekspedisi reguler atau kilat (estimasi tiba 1–3 hari untuk area Jawa/Jabodetabek, atau 3–5 hari untuk luar pulau).",
+        "points": []
+      }
+    ]
+  },
+  "contact": {
+    "label": "Bantuan",
+    "title": "Tim Layanan Pelanggan Kami Siap Membantu",
+    "description": "Jangan ragu untuk menghubungi tim kami jika Anda menemukan kendala pada pesanan kado Anda:",
+    "whatsappLabel": "WhatsApp Customer Care",
+    "emailLabel": "Email Resmi",
+    "hoursLabel": "Jam Kerja Layanan",
+    "hours": "Senin – Jumat: 09.00 – 18.00 WIB | Sabtu: 09.00 – 14.00 WIB",
+    "addressLabel": "Alamat Kantor",
+    "address": "Menara Rajawali, Ground Floor, Jl. DR. Ide Anak Agung Gde Agung, Mega Kuningan, Jakarta Selatan 12950"
+  },
+  "shippingCta": "Lihat Informasi Pengiriman"
+}

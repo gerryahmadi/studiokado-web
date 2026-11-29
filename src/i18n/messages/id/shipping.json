@@ -1,0 +1,165 @@
+{
+  "meta": {
+    "title": "Informasi & Kebijakan Pengiriman Hampers | Studiokado Jakarta",
+    "description": "Informasi tarif, estimasi waktu, kurir, dan jangkauan pengiriman hampers Studiokado dari Jakarta ke 34 provinsi di seluruh Indonesia hingga pengiriman internasional."
+  },
+  "hero": {
+    "eyebrow": "Logistik & Ekspedisi Resmi Studiokado",
+    "title": "Pengiriman Aman, Tepat Waktu, dan Menjangkau Seluruh Nusantara",
+    "description": "Setiap bingkisan membawa cerita dan pesan berharga. Seluruh hampers dan kado Studiokado dirakit dan dikirim langsung dari workshop kami di kawasan Kuningan, Jakarta Selatan, menggunakan kemasan pelindung standar industri (transit-tested) menuju 34 provinsi di Indonesia hingga mancanegara.",
+    "highlights": [
+      { "label": "Asal Pengiriman", "value": "Kuningan, Jakarta Selatan" },
+      { "label": "Jangkauan", "value": "Seluruh Indonesia (34 Provinsi) & Internasional (by request)" },
+      { "label": "Jabodetabek", "value": "Tersedia opsi Same-Day / Instant Delivery" },
+      { "label": "Jaminan", "value": "Proteksi Penggantian Barang Rusak Transit" }
+    ]
+  },
+  "leadTime": {
+    "label": "Estimasi Waktu",
+    "title": "Estimasi Waktu Pengiriman Berdasarkan Wilayah",
+    "description": "Waktu penerimaan paket terdiri dari waktu pemrosesan di studio ditambah durasi transit kurir. Berikut adalah panduan estimasi transit standar:",
+    "columns": ["Wilayah Tujuan", "Pilihan Layanan Kurir", "Estimasi Waktu Transit"],
+    "rows": [
+      ["DKI Jakarta & Sekitarnya (Jabodetabek)", "Instant / Same-Day Courier (GoSend / GrabExpress)", "2–6 Jam (setelah paket selesai disiapkan)"],
+      ["Jabodetabek Reguler", "JNE, SiCepat, J&T, TIKI", "1–2 Hari Kerja"],
+      ["Pulau Jawa & Bali", "Reguler / Next Day Service", "2–3 Hari Kerja"],
+      ["Sumatera, Kalimantan, Sulawesi, NTB/NTT", "Layanan Reguler Ekspedisi", "3–5 Hari Kerja"],
+      ["Maluku, Papua & Wilayah Pelosok", "Layanan Reguler / Kargo Udara", "4–7 Hari Kerja"],
+      ["Pengiriman Internasional (Worldwide)", "DHL Express / Mitra Internasional", "5–10 Hari Kerja (Tergantung bea cukai negara tujuan)"]
+    ],
+    "note": "Catatan Operasional: Pesanan yang diselesaikan pada hari Sabtu sore, Minggu, atau hari libur nasional akan diproses pada hari kerja berikutnya."
+  },
+  "processing": {
+    "label": "Waktu Pemrosesan",
+    "title": "Waktu Persiapan Sebelum Paket Diserahkan ke Kurir",
+    "description": "Waktu pemrosesan di studio kami bervariasi tergantung tingkat personalisasi pesanan Anda:",
+    "items": [
+      {
+        "title": "Quick Hampers & Produk Siap Kirim (Ready-to-Ship)",
+        "description": "Waktu Proses: 1 hari kerja (atau dikirim pada hari yang sama jika pesanan dan pembayaran terkonfirmasi sebelum pukul 12.00 WIB untuk area Jabodetabek)."
+      },
+      {
+        "title": "Custom Hampers dengan Personalisasi (Laser Engraving / Cetak Nama)",
+        "description": "Waktu Proses: Tambahan 1–2 hari kerja untuk proses pengukiran kayu/tumbler, cetak UV, dan pengeringan sebelum dirangkai ke dalam box."
+      },
+      {
+        "title": "Pesanan Korporat Skala Besar (B2B Bulk Orders dari 50 s.d. 5.000+ unit)",
+        "description": "Waktu Proses: Dijadwalkan secara terstruktur sesuai dokumen penawaran (Quotation) dan Purchase Order (PO) yang disepakati, umumnya berkisar 2 minggu hingga 1–2 bulan sebelum tanggal acara/distribusi."
+      }
+    ]
+  },
+  "couriers": {
+    "label": "Mitra Ekspedisi",
+    "title": "Kurir Pengiriman Terpercaya",
+    "description": "Kami bermitra dengan penyedia jasa logistik resmi yang memiliki rekam jejak andal:",
+    "partnersLabel": "Mitra",
+    "bestForLabel": "Cocok untuk",
+    "items": [
+      {
+        "title": "Pengiriman Instan Kota (Point-to-Point)",
+        "partners": "GoSend & GrabExpress.",
+        "bestFor": "Kado mendadak ulang tahun, wisuda, atau anniversary untuk area Jabodetabek."
+      },
+      {
+        "title": "Pengiriman Paket Domestik (Reguler & Kilat)",
+        "partners": "JNE, J&T Express, SiCepat, dan TIKI.",
+        "bestFor": "Pengiriman kado personal ke seluruh kota dan kabupaten di Indonesia dengan nomor resi pelacakan aktif."
+      },
+      {
+        "title": "Pengiriman Kargo Proyek Korporat (B2B Bulk)",
+        "partners": "JNE Trucking (JTR), SiCepat Cargo, atau armada logistik sewa mandiri untuk pengiriman ratusan box sekaligus ke satu lokasi kantor/gedung acara.",
+        "bestFor": ""
+      }
+    ]
+  },
+  "corporate": {
+    "label": "Logistik Korporat",
+    "title": "Solusi Pengiriman Terdistribusi untuk Perusahaan (B2B)",
+    "description": "Bagi klien perusahaan (Corporate Gifting) yang memiliki karyawan bekerja dari rumah (WFH) atau mitra bisnis yang tersebar di berbagai kota:",
+    "items": [
+      {
+        "title": "Pengiriman Terdesentralisasi",
+        "description": "Kami dapat mendistribusikan ratusan paket kado langsung ke alamat tempat tinggal masing-masing penerima di berbagai provinsi."
+      },
+      {
+        "title": "Manajemen Alamat & Pelaporan Resi",
+        "description": "Tim operasional Studiokado mengelola master data alamat pengiriman, memverifikasi kelengkapan kode pos, serta memberikan lembar rekapitulasi resi (tracking summary sheet) secara berkala kepada tim HR/Procurement Anda."
+      }
+    ]
+  },
+  "packaging": {
+    "label": "Standar Pengemasan",
+    "title": "Kemasan Standar Ekspedisi (Transit-Safe Packaging)",
+    "description": "Kami menyadari bahwa hampers sering kali berisi barang pecah belah seperti cangkir keramik, toples kaca, lilin aromaterapi, atau botol minuman. Oleh karena itu, kami menerapkan protokol pengemasan ketat:",
+    "items": [
+      {
+        "title": "Proteksi Berlapis",
+        "description": "Setiap item rentan dilapisi bantalan udara (bubble wrap tebal atau kertas honeycomb ramah lingkungan)."
+      },
+      {
+        "title": "Hardbox Kokoh & Partisi",
+        "description": "Kotak kado kami menggunakan material rigid board tebal yang tahan tekanan tumpukan kargo."
+      },
+      {
+        "title": "Kardus Luar & Segel Fragile",
+        "description": "Setiap box kado dimasukkan lagi ke dalam kardus pelindung luar (outer shipping carton) bergelombang dengan lakban segel dan stiker penanda Fragile."
+      }
+    ],
+    "guarantee": {
+      "title": "Garansi Penggantian Barang Rusak (Breakage Guarantee)",
+      "description": "Jika ada produk yang pecah atau rusak selama proses pengiriman oleh kurir:",
+      "points": [
+        "Kami memberikan penggantian barang baru secara gratis (biaya kirim ditanggung penuh oleh Studiokado).",
+        "Syarat Klaim: Cukup laporkan dalam waktu maksimal 3 hari kalender sejak barang diterima dengan menyertakan video unboxing tanpa jeda/potongan (no-cut) ke email info@studiokado.co.id atau WhatsApp kami."
+      ],
+      "cta": "Baca Kebijakan Pengembalian & Garansi"
+    }
+  },
+  "costs": {
+    "label": "Ongkir & Resi",
+    "title": "Biaya Kirim dan Nomor Resi Pelacakan",
+    "items": [
+      {
+        "title": "Perhitungan Ongkir Transparan",
+        "description": "Harga produk di katalog kami belum termasuk ongkos kirim. Ongkos kirim akan dihitung secara real-time dan otomatis pada tahap checkout setelah Anda memasukkan kecamatan/kelurahan dan kode pos tujuan. Perhitungan didasarkan pada tarif resmi kurir (berat fisik atau berat volumetrik kemasan)."
+      },
+      {
+        "title": "Pelacakan Status Pesanan (Tracking)",
+        "description": "Segera setelah paket diserahkan ke pihak kurir, nomor resi pengiriman (Airway Bill / AWB) akan dikirimkan otomatis melalui email konfirmasi dan WhatsApp Anda sehingga perjalanan paket dapat dipantau setiap saat."
+      }
+    ],
+    "cta": "Lacak Pesanan"
+  },
+  "faq": {
+    "label": "FAQ",
+    "title": "FAQ Singkat Seputar Pengiriman",
+    "items": [
+      {
+        "q": "Apakah saya bisa memilih tanggal pengiriman tertentu di masa depan?",
+        "a": "Bisa. Pada fitur pemesanan kami, Anda dapat menentukan tanggal keberangkatan (dispatch date) kado agar paket dikirim mendekati hari perayaan yang Anda tentukan.",
+        "points": []
+      },
+      {
+        "q": "Bagaimana jika penerima tidak berada di rumah saat kurir datang?",
+        "a": "Kurir ekspedisi akan mencoba menghubungi nomor telepon penerima yang tertera pada paket. Pastikan Anda memasukkan nomor telepon aktif penerima saat melakukan pemesanan agar proses koordinasi berjalan lancar.",
+        "points": []
+      },
+      {
+        "q": "Apakah Studiokado melayani pengiriman internasional?",
+        "a": "Ya. Kami dapat memproses pengiriman ke luar negeri (internasional). Untuk pemesanan internasional, silakan hubungi tim kami via WhatsApp atau email sebelum melakukan pembayaran untuk estimasi regulasi kepabeanan (customs) dan tarif pengiriman internasional.",
+        "points": []
+      }
+    ]
+  },
+  "contact": {
+    "label": "Hubungi Kami",
+    "title": "Butuh Bantuan Terkait Status Pengiriman Anda?",
+    "description": "Tim operasional dan layanan pelanggan kami siap membantu memeriksa status kiriman Anda:",
+    "whatsappLabel": "WhatsApp Customer Care",
+    "emailLabel": "Email Pelayanan",
+    "hoursLabel": "Jam Operasional Studio",
+    "hours": "Senin – Jumat: 09.00 – 18.00 WIB | Sabtu: 09.00 – 14.00 WIB",
+    "addressLabel": "",
+    "address": ""
+  }
+}
