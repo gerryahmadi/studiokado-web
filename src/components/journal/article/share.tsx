@@ -1,18 +1,18 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
-import { Check, Link2, Mail, MessageCircle, Share2, X } from "lucide-react";
+import { useEffect, useId, useRef, useState } from "react";
+import { Check, Link2, Mail, MessageCircle, Share2 } from "lucide-react";
 import { track } from "@/lib/analytics";
 import { journalArticle } from "@/lib/journal-article";
 
 const t = journalArticle.share;
 
-type ShareLocation = "left_rail" | "header_meta" | "article_footer" | "fallback_sheet";
-type Method = "whatsapp" | "linkedin" | "x_twitter" | "facebook" | "email" | "copy_link" | "web_share_api";
+type ShareLocation = "left_rail" | "header_meta" | "article_footer";
+type Method = "whatsapp" | "linkedin" | "x_twitter" | "facebook" | "email" | "copy_link";
 type ShareProps = { title: string; itemId: number };
 
 // Built at click time from window.location so the server markup has no URL in it.
-function shareUrl(method: Exclude<Method, "copy_link" | "web_share_api">, title: string, url: string) {
+function shareUrl(method: Exclude<Method, "copy_link">, title: string, url: string) {
   const u = encodeURIComponent(url);
   const tt = encodeURIComponent(title);
   switch (method) {
@@ -37,7 +37,7 @@ function useShare({ title, itemId }: ShareProps, location: ShareLocation) {
   const log = (method: Method, at: ShareLocation = location) =>
     track("article_share", { method, share_location: at, item_id: itemId, page_url: window.location.href });
 
-  const open = (method: Exclude<Method, "copy_link" | "web_share_api">, at?: ShareLocation) => {
+  const open = (method: Exclude<Method, "copy_link">, at?: ShareLocation) => {
     log(method, at);
     const href = shareUrl(method, title, window.location.href);
     if (method === "email") window.location.href = href;
@@ -150,50 +150,61 @@ export function ShareFooter(props: ShareProps) {
   );
 }
 
-// Meta bar: native share sheet where available (mostly mobile), otherwise our own dialog.
+// Meta bar: "Share" opens a small popover right under the button with the share icons.
+// Closes on Escape (focus back to the button), on a click outside, or after picking a method.
 export function ShareHeader(props: ShareProps) {
   const share = useShare(props, "header_meta");
-  const dialog = useRef<HTMLDialogElement>(null);
+  const [open, setOpen] = useState(false);
+  const root = useRef<HTMLDivElement>(null);
+  const button = useRef<HTMLButtonElement>(null);
+  const panelId = useId();
 
-  const onClick = async () => {
-    if (typeof navigator.share === "function") {
-      try {
-        await navigator.share({ title: props.title, url: window.location.href });
-        share.log("web_share_api");
-      } catch {
-        // Dismissed by the user.
-      }
-      return;
-    }
-    dialog.current?.showModal();
-  };
+  useEffect(() => {
+    if (!open) return;
+    const onPointerDown = (e: PointerEvent) => {
+      if (!root.current?.contains(e.target as Node)) setOpen(false);
+    };
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key !== "Escape") return;
+      setOpen(false);
+      button.current?.focus();
+    };
+    document.addEventListener("pointerdown", onPointerDown);
+    document.addEventListener("keydown", onKeyDown);
+    return () => {
+      document.removeEventListener("pointerdown", onPointerDown);
+      document.removeEventListener("keydown", onKeyDown);
+    };
+  }, [open]);
 
   return (
-    <>
+    <div ref={root} className="relative">
       <button
+        ref={button}
         type="button"
-        onClick={onClick}
-        className="inline-flex h-8 items-center gap-1.5 rounded-full border border-bistre/20 px-3.5 text-xs font-medium transition-colors hover:border-aloeswood hover:text-aloeswood"
+        aria-expanded={open}
+        aria-controls={panelId}
+        onClick={() => setOpen((o) => !o)}
+        className={`inline-flex h-8 items-center gap-1.5 rounded-full border px-3.5 text-xs font-medium transition-colors hover:border-aloeswood hover:text-aloeswood ${
+          open ? "border-aloeswood text-aloeswood" : "border-bistre/20"
+        }`}
       >
         <Share2 className="size-3.5" strokeWidth={1.75} />
         {t.button}
       </button>
-      {/* <dialog> gives Escape-to-close and returns focus to the button. */}
-      <dialog
-        ref={dialog}
-        aria-label={t.title}
-        onClick={(e) => e.target === dialog.current && dialog.current?.close()}
-        className="m-auto w-[min(92vw,380px)] rounded-xl border border-bistre/15 bg-white p-5 text-bistre backdrop:bg-bistre/40"
-      >
-        <div className="mb-4 flex items-center justify-between">
-          <span className="text-xs font-semibold">{t.title}</span>
-          <button type="button" aria-label={t.close} onClick={() => dialog.current?.close()} className="grid size-8 place-items-center rounded-full hover:bg-cream">
-            <X className="size-4" />
-          </button>
+      {open && (
+        <div
+          id={panelId}
+          role="dialog"
+          aria-label={t.title}
+          // Any click on an icon (share or copy) has done its job: fold the popover away.
+          onClick={(e) => (e.target as HTMLElement).closest("button") && setOpen(false)}
+          className="absolute top-full right-0 z-30 mt-2 w-max rounded-xl border border-bistre/15 bg-white p-3 shadow-[0_8px_30px_-8px_rgba(60,43,33,0.25)] animate-in fade-in-0 slide-in-from-top-1 duration-150"
+        >
+          <IconRow share={share} />
         </div>
-        <IconRow share={share} at="fallback_sheet" />
-      </dialog>
+      )}
       <Toast show={share.copied} />
-    </>
+    </div>
   );
 }
