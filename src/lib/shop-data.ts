@@ -2,6 +2,7 @@
 // Page copy, filters and products come from the Laravel API (GET /api/quick-hampers).
 // The banner image is still static. TODO: replace with data from the Laravel API.
 
+import type { Locale } from "@/i18n/config";
 import { laravelHeaders, laravelUrl } from "./api";
 import type { ProductSummary } from "./product-data";
 
@@ -42,9 +43,10 @@ export function toShopQuery(params: Record<string, string | string[] | undefined
   return query;
 }
 
-export async function getQuickHampers(query: ShopQuery = {}): Promise<QuickHampersResponse> {
-  const qs = new URLSearchParams(query).toString();
-  const res = await fetch(laravelUrl(`/api/quick-hampers${qs ? `?${qs}` : ""}`), {
+// `locale` picks the en/id page copy (content, meta) Laravel stores for /quick-hampers.
+export async function getQuickHampers(query: ShopQuery = {}, locale: Locale = "en"): Promise<QuickHampersResponse> {
+  const qs = new URLSearchParams({ ...query, locale }).toString();
+  const res = await fetch(laravelUrl(`/api/quick-hampers?${qs}`), {
     headers: laravelHeaders(),
     next: { revalidate: 60 },
   });

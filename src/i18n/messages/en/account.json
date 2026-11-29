@@ -1,0 +1,128 @@
+{
+  "meta": {
+    "login": "Login",
+    "register": "Register",
+    "profile": "My Account",
+    "company": "Company Information",
+    "quotation": "Quotation Request",
+    "orders": "Orders",
+    "password": "Change Password"
+  },
+  "auth": {
+    "loginTitle": "Login",
+    "registerTitle": "Register",
+    "email": "Email",
+    "password": "Password",
+    "firstName": "First name",
+    "lastName": "Last name",
+    "phone": "Phone number",
+    "loginFailed": "Incorrect email or password. Please try again.",
+    "signingIn": "Signing In…",
+    "signIn": "Sign In",
+    "createAccount": "CREATE ACCOUNT",
+    "forgotPassword": "FORGOT PASSWORD",
+    "creating": "Creating Account…",
+    "register": "Register",
+    "haveAccount": "Already have an account?",
+    "signInLink": "Sign in"
+  },
+  "shell": {
+    "title": "My Account",
+    "nav": "Account",
+    "logout": "Logout",
+    "menu": {
+      "profile": "Profile",
+      "company": "Company Information",
+      "quotation": "Quotation Request",
+      "orders": "Orders",
+      "password": "Change Password"
+    }
+  },
+  "card": {
+    "saving": "Saving…",
+    "save": "Save",
+    "cancel": "Cancel",
+    "edit": "Edit",
+    "saved": "Saved."
+  },
+  "profile": {
+    "contactTitle": "Contact Information",
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "email": "Email Address",
+    "phone": "Phone No.",
+    "addressTitle": "Address",
+    "recipient": "Recipient",
+    "address": "Address"
+  },
+  "company": {
+    "basicTitle": "Basic Information",
+    "name": "Company Name",
+    "industry": "Industry",
+    "website": "Company Website",
+    "email": "Company Email",
+    "phone": "Company Phone",
+    "addressTitle": "Company Address",
+    "address": "Address",
+    "taxTitle": "Tax Information (Optional)",
+    "npwp": "NPWP No.",
+    "taxName": "Tax Registered Name"
+  },
+  "password": {
+    "old": "Old Password",
+    "new": "New Password",
+    "confirm": "New Password Confirmation",
+    "mismatch": "The new password and its confirmation do not match.",
+    "updated": "Your password has been updated.",
+    "updating": "Updating…",
+    "submit": "Update Password"
+  },
+  "orders": {
+    "status": "Status",
+    "statusNav": "Order status",
+    "tabs": {
+      "all": "All",
+      "onGoing": "On Going",
+      "completed": "Completed",
+      "failed": "Failed"
+    },
+    "statuses": {
+      "unpaid": "Waiting for Payment",
+      "paid": "Paid",
+      "confirmed": "Confirmed",
+      "on_delivery": "On Delivery",
+      "completed": "Completed",
+      "declined": "Declined",
+      "payment_expired": "Payment Expired",
+      "cancelled": "Cancelled"
+    },
+    "emptyStatus": "No orders in this status.",
+    "empty": "You haven't placed any orders yet.",
+    "startShopping": "Start Shopping",
+    "order": "Order",
+    "paidOn": "Paid on {date}",
+    "orderedOn": "Ordered on {date}",
+    "payNow": "Pay Now",
+    "track": "Track Order",
+    "rePurchase": "Re-Purchase",
+    "moreItems": "+{count} more items",
+    "total": "Total",
+    "shipTo": "Ship to :",
+    "addresses": "{count} addresses",
+    "courier": "Courier :",
+    "pagination": "Pagination"
+  },
+  "quotations": {
+    "empty": "You haven't requested a quotation yet.",
+    "browse": "Browse Merchandise",
+    "no": "No.",
+    "submittedOn": "Submitted On",
+    "estimatedTotal": "Estimated Total",
+    "items": "Items",
+    "action": "Action",
+    "showItems": "Show items of request {number}",
+    "neededBy": " · Needed by {date}",
+    "pcs": "{count} Pcs",
+    "notes": "Notes: {note}"
+  }
+}

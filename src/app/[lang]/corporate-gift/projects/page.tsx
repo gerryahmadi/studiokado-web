@@ -5,7 +5,7 @@ import { ProjectCard } from "@/components/corporate/project-card";
 import { ScrollRow } from "@/components/corporate/scroll-row";
 import { SiteShell } from "@/components/layout/site-shell";
 import { WordReveal } from "@/components/shared/reveal";
-import { getDictionary } from "@/i18n/server";
+import { getDictionary, getLocale } from "@/i18n/server";
 import { corporateHero, corporateProjectHref, getCorporateProjects, portfolio } from "@/lib/corporate-data";
 
 export async function generateMetadata(): Promise<Metadata> {
@@ -14,7 +14,7 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 export default async function CorporateProjectsPage() {
-  const [{ hero_image, categories }, { corporate, common }] = await Promise.all([getCorporateProjects(), getDictionary()]);
+  const [{ hero_image, categories }, { corporate, common }] = await Promise.all([getCorporateProjects(await getLocale()), getDictionary()]);
   const t = corporate.portfolio;
 
   return (

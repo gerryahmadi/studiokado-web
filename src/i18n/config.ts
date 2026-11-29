@@ -19,6 +19,9 @@ export const LOCALE_COOKIE_MAX_AGE = 60 * 60 * 24 * 365; // 1 year
 
 export const isLocale = (value: unknown): value is Locale => locales.includes(value as Locale);
 
+// For untrusted input (a form field, a query param): anything unknown becomes the default locale.
+export const toLocale = (value: unknown): Locale => (isLocale(value) ? value : defaultLocale);
+
 // Shown in the language dropdown.
 export const localeNames: Record<Locale, { short: string; name: string }> = {
   en: { short: "EN", name: "English" },

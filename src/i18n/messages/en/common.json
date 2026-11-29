@@ -84,5 +84,13 @@
     "label": "FAQ",
     "title": "Frequently asked questions",
     "description": "Here are the top questions our clients ask before getting started."
+  },
+  "currencyDrawer": {
+    "title": "Select your location",
+    "current": "Your current selected location is {country} and your order will be billed in IDR.",
+    "close": "Close"
+  },
+  "breadcrumb": {
+    "label": "Breadcrumb"
   }
 }

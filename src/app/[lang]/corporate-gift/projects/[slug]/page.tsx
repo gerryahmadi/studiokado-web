@@ -7,11 +7,11 @@ import { ProjectCard } from "@/components/corporate/project-card";
 import { ScrollRow } from "@/components/corporate/scroll-row";
 import { SiteShell } from "@/components/layout/site-shell";
 import { format } from "@/i18n/format";
-import { getDictionary } from "@/i18n/server";
+import { getDictionary, getLocale } from "@/i18n/server";
 import { getCorporateProject, projectDetailBackHref } from "@/lib/corporate-data";
 
 export async function generateMetadata({ params }: PageProps<"/[lang]/corporate-gift/projects/[slug]">): Promise<Metadata> {
-  const [project, { corporate, common }] = await Promise.all([getCorporateProject((await params).slug), getDictionary()]);
+  const [project, { corporate, common }] = await Promise.all([getCorporateProject((await params).slug, await getLocale()), getDictionary()]);
   if (!project) return {};
   return {
     title: `${format(corporate.meta.projectTitle, { project: project.meta.title })} | ${common.meta.titleSuffix}`,
@@ -20,7 +20,7 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/corporate-
 }
 
 export default async function CorporateProjectDetailPage({ params }: PageProps<"/[lang]/corporate-gift/projects/[slug]">) {
-  const [p, { corporate, common }] = await Promise.all([getCorporateProject((await params).slug), getDictionary()]);
+  const [p, { corporate, common }] = await Promise.all([getCorporateProject((await params).slug, await getLocale()), getDictionary()]);
   if (!p) notFound();
   const t = corporate.projectDetail;
 

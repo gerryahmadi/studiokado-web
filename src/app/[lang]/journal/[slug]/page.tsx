@@ -39,7 +39,7 @@ async function loadPost(slug: string) {
 // The portfolio strip is extra: an outage of the corporate API must not take the article down.
 async function loadProjects(): Promise<CorporateProject[]> {
   try {
-    return (await getCorporateLanding()).featured_projects.slice(0, 6);
+    return (await getCorporateLanding("en")).featured_projects.slice(0, 6);
   } catch {
     return [];
   }

@@ -1,0 +1,128 @@
+{
+  "meta": {
+    "login": "Masuk",
+    "register": "Daftar",
+    "profile": "Akun Saya",
+    "company": "Informasi Perusahaan",
+    "quotation": "Permintaan Penawaran",
+    "orders": "Pesanan",
+    "password": "Ubah Kata Sandi"
+  },
+  "auth": {
+    "loginTitle": "Masuk",
+    "registerTitle": "Daftar",
+    "email": "Email",
+    "password": "Kata sandi",
+    "firstName": "Nama depan",
+    "lastName": "Nama belakang",
+    "phone": "Nomor telepon",
+    "loginFailed": "Email atau kata sandi salah. Silakan coba lagi.",
+    "signingIn": "Memproses…",
+    "signIn": "Masuk",
+    "createAccount": "BUAT AKUN",
+    "forgotPassword": "LUPA KATA SANDI",
+    "creating": "Membuat Akun…",
+    "register": "Daftar",
+    "haveAccount": "Sudah punya akun?",
+    "signInLink": "Masuk"
+  },
+  "shell": {
+    "title": "Akun Saya",
+    "nav": "Akun",
+    "logout": "Keluar",
+    "menu": {
+      "profile": "Profil",
+      "company": "Informasi Perusahaan",
+      "quotation": "Permintaan Penawaran",
+      "orders": "Pesanan",
+      "password": "Ubah Kata Sandi"
+    }
+  },
+  "card": {
+    "saving": "Menyimpan…",
+    "save": "Simpan",
+    "cancel": "Batal",
+    "edit": "Ubah",
+    "saved": "Tersimpan."
+  },
+  "profile": {
+    "contactTitle": "Informasi Kontak",
+    "firstName": "Nama Depan",
+    "lastName": "Nama Belakang",
+    "email": "Alamat Email",
+    "phone": "No. Telepon",
+    "addressTitle": "Alamat",
+    "recipient": "Penerima",
+    "address": "Alamat"
+  },
+  "company": {
+    "basicTitle": "Informasi Dasar",
+    "name": "Nama Perusahaan",
+    "industry": "Industri",
+    "website": "Situs Web Perusahaan",
+    "email": "Email Perusahaan",
+    "phone": "Telepon Perusahaan",
+    "addressTitle": "Alamat Perusahaan",
+    "address": "Alamat",
+    "taxTitle": "Informasi Pajak (Opsional)",
+    "npwp": "No. NPWP",
+    "taxName": "Nama Wajib Pajak Terdaftar"
+  },
+  "password": {
+    "old": "Kata Sandi Lama",
+    "new": "Kata Sandi Baru",
+    "confirm": "Konfirmasi Kata Sandi Baru",
+    "mismatch": "Kata sandi baru dan konfirmasinya tidak sama.",
+    "updated": "Kata sandi Anda berhasil diperbarui.",
+    "updating": "Memperbarui…",
+    "submit": "Perbarui Kata Sandi"
+  },
+  "orders": {
+    "status": "Status",
+    "statusNav": "Status pesanan",
+    "tabs": {
+      "all": "Semua",
+      "onGoing": "Berlangsung",
+      "completed": "Selesai",
+      "failed": "Gagal"
+    },
+    "statuses": {
+      "unpaid": "Menunggu Pembayaran",
+      "paid": "Dibayar",
+      "confirmed": "Dikonfirmasi",
+      "on_delivery": "Dalam Pengiriman",
+      "completed": "Selesai",
+      "declined": "Ditolak",
+      "payment_expired": "Pembayaran Kedaluwarsa",
+      "cancelled": "Dibatalkan"
+    },
+    "emptyStatus": "Tidak ada pesanan dengan status ini.",
+    "empty": "Anda belum pernah melakukan pemesanan.",
+    "startShopping": "Mulai Belanja",
+    "order": "Pesanan",
+    "paidOn": "Dibayar pada {date}",
+    "orderedOn": "Dipesan pada {date}",
+    "payNow": "Bayar Sekarang",
+    "track": "Lacak Pesanan",
+    "rePurchase": "Beli Lagi",
+    "moreItems": "+{count} item lainnya",
+    "total": "Total Belanja",
+    "shipTo": "Dikirim ke :",
+    "addresses": "{count} alamat",
+    "courier": "Kurir :",
+    "pagination": "Halaman"
+  },
+  "quotations": {
+    "empty": "Anda belum pernah mengajukan permintaan penawaran.",
+    "browse": "Lihat Merchandise",
+    "no": "No.",
+    "submittedOn": "Tanggal Pengajuan",
+    "estimatedTotal": "Estimasi Total",
+    "items": "Jumlah Produk",
+    "action": "Aksi",
+    "showItems": "Lihat produk pada permintaan {number}",
+    "neededBy": " · Dibutuhkan pada {date}",
+    "pcs": "{count} Pcs",
+    "notes": "Catatan: {note}"
+  }
+}

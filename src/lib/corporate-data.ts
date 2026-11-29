@@ -4,6 +4,7 @@
 // The page copy has no CMS field in Laravel; it lives in the `corporate` dictionary
 // (src/i18n/messages/*/corporate.json). This file keeps the non-text config.
 
+import type { Locale } from "@/i18n/config";
 import { laravelHeaders, laravelUrl } from "./api";
 
 const img = (name: string) => `/images/corporate/${name}`;
@@ -70,8 +71,9 @@ export type CorporateProjectDetail = {
   related: CorporateProject[];
 };
 
-async function corporateFetch<T>(path: string): Promise<T | null> {
-  const res = await fetch(laravelUrl(path), {
+// `locale` picks the en/id copy Laravel stores for the corporate pages (see Laravel's SetApiLocale).
+async function corporateFetch<T>(path: string, locale: Locale): Promise<T | null> {
+  const res = await fetch(laravelUrl(`${path}?locale=${locale}`), {
     headers: laravelHeaders(),
     next: { revalidate: 300 },
   });
@@ -80,11 +82,12 @@ async function corporateFetch<T>(path: string): Promise<T | null> {
   return (await res.json()) as T;
 }
 
-export const getCorporateLanding = async () => (await corporateFetch<CorporateLandingResponse>("/api/corporate"))!;
+export const getCorporateLanding = async (locale: Locale) =>
+  (await corporateFetch<CorporateLandingResponse>("/api/corporate", locale))!;
 
-export const getCorporateProjects = async () =>
-  (await corporateFetch<CorporateProjectsResponse>("/api/corporate/projects"))!;
+export const getCorporateProjects = async (locale: Locale) =>
+  (await corporateFetch<CorporateProjectsResponse>("/api/corporate/projects", locale))!;
 
 // null when the project doesn't exist.
-export const getCorporateProject = (slug: string) =>
-  corporateFetch<CorporateProjectDetail>(`/api/corporate/projects/${encodeURIComponent(slug)}`);
+export const getCorporateProject = (slug: string, locale: Locale) =>
+  corporateFetch<CorporateProjectDetail>(`/api/corporate/projects/${encodeURIComponent(slug)}`, locale);

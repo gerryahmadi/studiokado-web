@@ -5,6 +5,7 @@ import { useActionState, useState } from "react";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
+import { useI18n } from "@/i18n/client";
 import type { FormState } from "@/lib/account-actions";
 import type { InfoField } from "@/lib/account-data";
 
@@ -24,6 +25,8 @@ export function InfoCard({
   columns?: 1 | 2;
 }) {
   const [state, formAction, pending] = useActionState(action, { status: "idle" } as FormState);
+  const { t: messages, locale } = useI18n();
+  const t = messages.account.card;
   // Editing ends by itself once a save newer than the click on "Edit" comes back.
   const [editStartedAt, setEditStartedAt] = useState<number | null>(null);
   const savedAt = state.status === "saved" ? state.at : 0;
@@ -37,6 +40,7 @@ export function InfoCard({
   return (
     <section className="flex items-start gap-2.5 rounded-xl border border-ivory p-6">
       <form action={formAction} className="flex flex-1 flex-col gap-4">
+        <input type="hidden" name="locale" value={locale} />
         <h2 className="font-heading text-xl">{title}</h2>
         {avatar && (
           <Image src={avatar} alt="" width={72} height={72} className="size-[72px] rounded-full object-cover" />
@@ -79,7 +83,7 @@ export function InfoCard({
         )}
         {!editing && state.status === "saved" && (
           <p role="status" className="text-sm">
-            {state.message}
+            {t.saved}
           </p>
         )}
         {editing && (
@@ -89,14 +93,14 @@ export function InfoCard({
               disabled={pending}
               className="rounded-full bg-[#3c2b21] px-6 py-2.5 text-sm text-white transition-opacity hover:opacity-90 disabled:opacity-60"
             >
-              {pending ? "Saving…" : "Save"}
+              {pending ? t.saving : t.save}
             </button>
             <button
               type="button"
               onClick={() => setEditing(false)}
               className="rounded-full border border-bistre px-6 py-2.5 text-sm"
             >
-              Cancel
+              {t.cancel}
             </button>
           </div>
         )}
@@ -107,7 +111,7 @@ export function InfoCard({
           onClick={() => setEditing(true)}
           className="rounded-full border border-bistre px-6 py-3 text-base transition-colors hover:bg-bistre/10"
         >
-          Edit
+          {t.edit}
         </button>
       )}
     </section>

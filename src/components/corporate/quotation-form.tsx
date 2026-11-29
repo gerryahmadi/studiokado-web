@@ -5,11 +5,13 @@ import Link from "next/link";
 import { useActionState, useEffect } from "react";
 import { QuantityStepper } from "@/components/shared/quantity-stepper";
 import { DatePicker } from "@/components/ui/date-picker";
+import { useI18n } from "@/i18n/client";
+import { format } from "@/i18n/format";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
 import type { FormState } from "@/lib/account-actions";
-import { MERCH_MIN_QUANTITY, merchHref, quotationPage as q, tieredUnitPrice } from "@/lib/merch-data";
+import { MERCH_MIN_QUANTITY, MERCH_PATH, merchHref, tieredUnitPrice } from "@/lib/merch-data";
 import { submitQuotation } from "@/lib/quote-actions";
 import { clearQuote, removeFromQuote, setQuoteQuantity, useQuoteItems } from "@/lib/quote-store";
 
@@ -33,6 +35,8 @@ function Field({ id, label, error, children }: { id: string; label: string; erro
 
 export function QuotationForm({ defaults }: { defaults: { name: string; company_name: string; email: string; phone: string } }) {
   const items = useQuoteItems();
+  const { t: messages, locale } = useI18n();
+  const q = messages.merch.quotation;
   const [state, formAction, pending] = useActionState(submitQuotation, { status: "idle" } as FormState);
 
   const rows = items.map((item) => {
@@ -57,7 +61,7 @@ export function QuotationForm({ defaults }: { defaults: { name: string; company_
         <h1 className="font-heading text-2xl md:text-3xl">{q.sentTitle}</h1>
         <p>{q.sentBody}</p>
         <p>{q.thanks}</p>
-        <Link href={q.backHref} className="rounded-full bg-black px-[30px] py-[15px] text-white hover:opacity-90">
+        <Link href={MERCH_PATH} className="rounded-full bg-black px-[30px] py-[15px] text-white hover:opacity-90">
           {q.backLabel}
         </Link>
       </div>
@@ -66,7 +70,7 @@ export function QuotationForm({ defaults }: { defaults: { name: string; company_
 
   return (
     <div className="mx-auto flex max-w-[90%] flex-col gap-10 pb-20 pt-[calc(var(--top-bar-h)+123px)]">
-      <Link href={q.backHref} className="flex w-fit items-center gap-2 text-base">
+      <Link href={MERCH_PATH} className="flex w-fit items-center gap-2 text-base">
         <ArrowLeft className="size-[27px] text-aloeswood" strokeWidth={1.5} />
         {q.backLabel}
       </Link>
@@ -74,15 +78,16 @@ export function QuotationForm({ defaults }: { defaults: { name: string; company_
       <div className="flex flex-col gap-12 lg:flex-row lg:gap-[100px]">
         <form action={formAction} className="flex flex-col gap-10 lg:w-2/5">
           <input type="hidden" name="items" value={JSON.stringify(items)} />
+          <input type="hidden" name="locale" value={locale} />
           <h1 className="font-heading text-2xl md:text-3xl">{q.contactTitle}</h1>
           <p>{q.intro}</p>
 
           <fieldset className="flex flex-col gap-4">
-            <legend className="mb-2 font-heading text-xl">Information</legend>
-            <Field id="q-name" label="Full name" error={error("name")}>
+            <legend className="mb-2 font-heading text-xl">{q.information}</legend>
+            <Field id="q-name" label={q.fullName} error={error("name")}>
               <Input id="q-name" name="name" required minLength={3} maxLength={100} autoComplete="name" defaultValue={value("name")} className="h-11 bg-white" />
             </Field>
-            <Field id="q-company" label="Company" error={error("company_name")}>
+            <Field id="q-company" label={q.company} error={error("company_name")}>
               <Input
                 id="q-company"
                 name="company_name"
@@ -95,23 +100,23 @@ export function QuotationForm({ defaults }: { defaults: { name: string; company_
               />
             </Field>
             <div className="grid gap-4 sm:grid-cols-2">
-              <Field id="q-email" label="Email" error={error("email")}>
+              <Field id="q-email" label={q.email} error={error("email")}>
                 <Input id="q-email" name="email" type="email" required autoComplete="email" defaultValue={value("email")} className="h-11 bg-white" />
               </Field>
-              <Field id="q-phone" label="Phone number" error={error("phone")}>
+              <Field id="q-phone" label={q.phone} error={error("phone")}>
                 <Input id="q-phone" name="phone" type="tel" required autoComplete="tel" defaultValue={value("phone")} className="h-11 bg-white" />
               </Field>
             </div>
           </fieldset>
 
           <fieldset className="flex flex-col gap-2.5">
-            <legend className="mb-2 font-heading text-xl">Preferred Delivery Date</legend>
+            <legend className="mb-2 font-heading text-xl">{q.dateTitle}</legend>
             <DatePicker
               name="request_date"
               required
               min={tomorrow()}
               defaultValue={value("request_date")}
-              aria-label="Preferred delivery date"
+              aria-label={q.dateLabel}
               className="h-11 bg-white"
             />
             <p className="text-sm italic">{q.dateHint}</p>
@@ -119,15 +124,15 @@ export function QuotationForm({ defaults }: { defaults: { name: string; company_
           </fieldset>
 
           <fieldset className="flex flex-col gap-2.5">
-            <legend className="mb-2 font-heading text-xl">Project Details (Optional)</legend>
-            <Textarea name="note" rows={5} maxLength={10000} defaultValue={value("note")} aria-label="Project details" className="bg-white" />
+            <legend className="mb-2 font-heading text-xl">{q.detailsTitle}</legend>
+            <Textarea name="note" rows={5} maxLength={10000} defaultValue={value("note")} aria-label={q.detailsLabel} className="bg-white" />
           </fieldset>
 
           <div className="flex flex-col gap-3">
             <p>{q.reviewNote}</p>
             {state.status === "error" && (
               <p role="alert" className="text-sm text-[#b10000]">
-                {state.errors ? "Please check the highlighted fields." : state.message}
+                {state.errors ? q.checkFields : state.message}
               </p>
             )}
             <button
@@ -135,7 +140,7 @@ export function QuotationForm({ defaults }: { defaults: { name: string; company_
               disabled={pending || items.length === 0}
               className="w-full rounded-full bg-black px-[30px] py-[15px] text-white transition-opacity hover:opacity-90 disabled:opacity-60"
             >
-              {pending ? "Sending…" : q.submit}
+              {pending ? q.sending : q.submit}
             </button>
           </div>
         </form>
@@ -147,8 +152,8 @@ export function QuotationForm({ defaults }: { defaults: { name: string; company_
           {rows.length === 0 ? (
             <div className="flex flex-col items-start gap-4 rounded-lg bg-neutral-100 p-6">
               <p>{q.emptySummary}</p>
-              <Link href={q.backHref} className="rounded-full bg-black px-6 py-2.5 text-sm text-white hover:opacity-90">
-                Browse Merchandise
+              <Link href={MERCH_PATH} className="rounded-full bg-black px-6 py-2.5 text-sm text-white hover:opacity-90">
+                {q.browse}
               </Link>
             </div>
           ) : (
@@ -156,13 +161,13 @@ export function QuotationForm({ defaults }: { defaults: { name: string; company_
               <table className="w-full min-w-[640px] border-collapse text-left text-sm">
                 <thead className="bg-[#e3e3e3]">
                   <tr>
-                    <th scope="col" className="w-[6%] px-5 py-3 font-normal">No.</th>
-                    <th scope="col" className="px-3 py-3 font-normal">Item of Description</th>
-                    <th scope="col" className="w-[18%] px-3 py-3 font-normal">Qty</th>
-                    <th scope="col" className="w-[16%] px-3 py-3 font-normal">Unit Price</th>
-                    <th scope="col" className="w-[18%] px-3 py-3 font-normal">Total</th>
+                    <th scope="col" className="w-[6%] px-5 py-3 font-normal">{q.table.no}</th>
+                    <th scope="col" className="px-3 py-3 font-normal">{q.table.item}</th>
+                    <th scope="col" className="w-[18%] px-3 py-3 font-normal">{q.table.qty}</th>
+                    <th scope="col" className="w-[16%] px-3 py-3 font-normal">{q.table.unitPrice}</th>
+                    <th scope="col" className="w-[18%] px-3 py-3 font-normal">{q.table.total}</th>
                     <th scope="col" className="w-[5%] px-3 py-3 font-normal">
-                      <span className="sr-only">Remove</span>
+                      <span className="sr-only">{q.table.remove}</span>
                     </th>
                   </tr>
                 </thead>
@@ -175,7 +180,7 @@ export function QuotationForm({ defaults }: { defaults: { name: string; company_
                           {item.name}
                         </Link>
                         {item.color && ` – ${item.color.name}`}
-                        {item.size && ` (Size ${item.size.name})`}
+                        {item.size && ` ${format(q.table.size, { name: item.size.name })}`}
                       </td>
                       <td className="px-3 py-4">
                         <QuantityStepper
@@ -188,7 +193,7 @@ export function QuotationForm({ defaults }: { defaults: { name: string; company_
                       <td className="px-3 py-4">{fmt(unit)}</td>
                       <td className="px-3 py-4">{fmt(rowTotal)}</td>
                       <td className="px-3 py-4">
-                        <button type="button" onClick={() => removeFromQuote(i)} aria-label={`Remove ${item.name}`}>
+                        <button type="button" onClick={() => removeFromQuote(i)} aria-label={format(q.table.removeItem, { name: item.name })}>
                           <X className="size-4" strokeWidth={1.5} />
                         </button>
                       </td>
@@ -197,7 +202,7 @@ export function QuotationForm({ defaults }: { defaults: { name: string; company_
                 </tbody>
                 <tfoot className="bg-[#e3e3e3] font-bold">
                   <tr>
-                    <td colSpan={4} className="px-5 py-4">Estimated Total</td>
+                    <td colSpan={4} className="px-5 py-4">{q.table.estimatedTotal}</td>
                     <td colSpan={2} className="px-3 py-4">{fmt(total)}</td>
                   </tr>
                 </tfoot>

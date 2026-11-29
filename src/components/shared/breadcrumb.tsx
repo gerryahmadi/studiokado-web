@@ -1,9 +1,11 @@
 import { ChevronRight } from "lucide-react";
 import Link from "next/link";
+import { getDictionary } from "@/i18n/server";
 
-export function Breadcrumb({ items }: { items: { label: string; href?: string }[] }) {
+export async function Breadcrumb({ items }: { items: { label: string; href?: string }[] }) {
+  const { common } = await getDictionary();
   return (
-    <nav aria-label="Breadcrumb">
+    <nav aria-label={common.breadcrumb.label}>
       <ol className="flex flex-wrap items-center gap-2 text-base">
         {items.map((it, i) => {
           const last = i === items.length - 1;

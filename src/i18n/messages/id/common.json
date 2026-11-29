@@ -84,5 +84,13 @@
     "label": "FAQ",
     "title": "Pertanyaan yang sering diajukan",
     "description": "Berikut pertanyaan yang paling sering diajukan klien kami sebelum memulai."
+  },
+  "currencyDrawer": {
+    "title": "Pilih lokasi Anda",
+    "current": "Lokasi yang Anda pilih saat ini adalah {country} dan pesanan Anda akan ditagih dalam IDR.",
+    "close": "Tutup"
+  },
+  "breadcrumb": {
+    "label": "Navigasi"
   }
 }

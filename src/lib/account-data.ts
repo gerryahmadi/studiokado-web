@@ -1,13 +1,15 @@
-// Static parts of the /my-account pages. The data itself comes from the Laravel API (lib/account.ts).
+// Static parts of the /my-account pages. The data itself comes from the Laravel API (lib/account.ts);
+// labels come from the `account` dictionary namespace (keys below).
 
+import { localeTags, type Locale } from "@/i18n/config";
 import type { OrderGroup } from "./account";
 
 export const accountMenu = [
-  { key: "profile", label: "Profile", href: "/my-account" },
-  { key: "company", label: "Company Information", href: "/my-account/company-information" },
-  { key: "quotation", label: "Quotation Request", href: "/my-account/quotation-request" },
-  { key: "orders", label: "Orders", href: "/my-account/orders" },
-  { key: "password", label: "Change Password", href: "/my-account/change-password" },
+  { key: "profile", href: "/my-account" },
+  { key: "company", href: "/my-account/company-information" },
+  { key: "quotation", href: "/my-account/quotation-request" },
+  { key: "orders", href: "/my-account/orders" },
+  { key: "password", href: "/my-account/change-password" },
 ] as const;
 
 export type AccountMenuKey = (typeof accountMenu)[number]["key"];
@@ -17,14 +19,14 @@ export type InfoField = { name: string; label: string; value: string | null; typ
 
 export const accountAvatar = "/images/account/avatar.png";
 
-export const orderTabs: { label: string; group?: OrderGroup }[] = [
-  { label: "All" },
-  { label: "On Going", group: "on-going" },
-  { label: "Completed", group: "completed" },
-  { label: "Failed", group: "failed" },
+export const orderTabs: { key: "all" | "onGoing" | "completed" | "failed"; group?: OrderGroup }[] = [
+  { key: "all" },
+  { key: "onGoing", group: "on-going" },
+  { key: "completed", group: "completed" },
+  { key: "failed", group: "failed" },
 ];
 
-export const formatAccountDate = (iso: string) =>
-  new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "Asia/Jakarta" }).format(
+export const formatAccountDate = (iso: string, locale: Locale) =>
+  new Intl.DateTimeFormat(locale === "en" ? "en-GB" : localeTags[locale], { day: "numeric", month: "short", year: "numeric", timeZone: "Asia/Jakarta" }).format(
     new Date(iso),
   );

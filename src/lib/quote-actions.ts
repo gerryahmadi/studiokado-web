@@ -1,5 +1,6 @@
 "use server";
 
+import { toLocale } from "@/i18n/config";
 import type { FormState } from "./account-actions";
 import { laravelRequest } from "./cart-server";
 import type { QuoteItem } from "./quote-store";
@@ -24,10 +25,16 @@ export async function submitQuotation(_prev: FormState, formData: FormData): Pro
   };
   const values = { ...contact, phone: String(formData.get("phone") ?? "") };
 
-  if (items.length === 0) return { status: "error", message: "Add at least one product to your quotation.", values };
+  const locale = toLocale(formData.get("locale"));
+  if (items.length === 0) {
+    const message =
+      locale === "id" ? "Tambahkan minimal satu produk ke penawaran Anda." : "Add at least one product to your quotation.";
+    return { status: "error", message, values };
+  }
 
   const result = await laravelRequest<unknown>("/api/merchandise/quotation/submit", {
     method: "POST",
+    locale,
     json: {
       contact,
       // Products without colors/sizes send 0, like the Laravel merchandise app.

@@ -42,31 +42,7 @@ export type MerchProductDetail = MerchCardData & {
 
 export type MerchQuery = { category?: string; keyword?: string; page?: string };
 
-export const merchandiseCatalog = {
-  title: "All Products",
-  hint: "Select products to include in your quotation request.",
-  pairingsTitle: "Recommended Pairings",
-};
-
-export const quotationPage = {
-  backLabel: "Back to Merchandise",
-  backHref: MERCH_PATH,
-  contactTitle: "Contact Details",
-  intro: "Complete the form below, and our gifting consultant will contact you within 1×24 hours to continue.",
-  dateHint: "Please specify the date you need your order delivered.",
-  reviewNote: "Your inquiry will be reviewed by our gifting consultant.",
-  submit: "Request Quotation",
-  summaryTitle: "Request Summary",
-  summaryIntro: "A formal quotation will be prepared by our gifting consultant after reviewing your request.",
-  emptySummary: "Your quotation is empty. Add products from the merchandise catalog first.",
-  notesTitle: "Notes:",
-  notes:
-    "This is an estimated summary based on your selected products. Final pricing and availability will be confirmed in the official quotation.",
-  noteList: ["Prices exclude VAT & shipping", "Valid for 14 days", "Production starts after artwork approval"],
-  thanks: "Thank you for your trust in Studiokado. We look forward to supporting your corporate gifting needs.",
-  sentTitle: "Thank you for your request",
-  sentBody: "Our gifting consultant will review it and contact you within 1×24 hours with a formal quotation.",
-};
+// Page copy lives in the `merch` dictionary namespace (src/i18n/messages/{en,id}/merch.json).
 
 export async function getMerchCatalog(query: MerchQuery = {}): Promise<MerchCatalogResponse> {
   const qs = new URLSearchParams(Object.entries(query).filter(([, v]) => v) as [string, string][]).toString();

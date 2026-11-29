@@ -4,6 +4,8 @@ import { Accordion } from "@base-ui/react/accordion";
 import { Dialog } from "@base-ui/react/dialog";
 import { Check, ChevronDown, Globe, X } from "lucide-react";
 import { useState } from "react";
+import { useI18n } from "@/i18n/client";
+import { format } from "@/i18n/format";
 import { currencyName } from "@/lib/currency";
 import { useCurrency } from "@/lib/currency-store";
 
@@ -13,6 +15,7 @@ import { useCurrency } from "@/lib/currency-store";
 export function CurrencySelector({ label = "Currency" }: { label?: string }) {
   const { data, country, code, setCountry } = useCurrency();
   const [open, setOpen] = useState(false);
+  const t = useI18n().t.common.currencyDrawer;
 
   return (
     <Dialog.Root open={open} onOpenChange={setOpen}>
@@ -26,7 +29,7 @@ export function CurrencySelector({ label = "Currency" }: { label?: string }) {
         <Dialog.Popup className="fixed inset-y-0 right-0 z-[90] flex w-full max-w-[440px] flex-col overflow-y-auto bg-white px-6 py-8 text-bistre shadow-xl outline-none transition-transform duration-300 ease-out data-[ending-style]:translate-x-full data-[starting-style]:translate-x-full">
           <div className="flex items-center justify-between">
             <Dialog.Title className="font-heading text-lg">{label}</Dialog.Title>
-            <Dialog.Close aria-label="Close" className="-mr-1 grid size-9 place-items-center text-neutral-500">
+            <Dialog.Close aria-label={t.close} className="-mr-1 grid size-9 place-items-center text-neutral-500">
               <X className="size-7" strokeWidth={1} />
             </Dialog.Close>
           </div>
@@ -36,11 +39,11 @@ export function CurrencySelector({ label = "Currency" }: { label?: string }) {
               {currencyName(code)} ({code})
             </p>
             <Dialog.Description className="mt-1 text-lg leading-relaxed text-neutral-500">
-              Your current selected location is {country.name} and your order will be billed in IDR.
+              {format(t.current, { country: country.name })}
             </Dialog.Description>
           </div>
 
-          <h3 className="mt-12 font-heading text-lg">Select your location</h3>
+          <h3 className="mt-12 font-heading text-lg">{t.title}</h3>
 
           <Accordion.Root
             className="mt-4 flex flex-col"

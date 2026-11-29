@@ -5,13 +5,16 @@ import Link from "next/link";
 import { useState } from "react";
 import { QuantityStepper } from "@/components/shared/quantity-stepper";
 import { Price } from "@/components/price";
+import { useI18n } from "@/i18n/client";
+import { format, plural } from "@/i18n/format";
 import { MERCH_MIN_QUANTITY, tieredUnitPrice, type MerchProductDetail } from "@/lib/merch-data";
 import { addToQuote, useQuoteItems } from "@/lib/quote-store";
 
 export function MerchFavorite() {
   const [on, setOn] = useState(false);
+  const t = useI18n().t.merch.detail;
   return (
-    <button type="button" onClick={() => setOn((v) => !v)} aria-pressed={on} aria-label="Add to favorites" className="grid size-8 cursor-pointer place-items-center">
+    <button type="button" onClick={() => setOn((v) => !v)} aria-pressed={on} aria-label={t.favorite} className="grid size-8 cursor-pointer place-items-center">
       <Heart className={`size-6 ${on ? "fill-[#b10000] text-[#b10000]" : ""}`} strokeWidth={1.5} />
     </button>
   );
@@ -20,6 +23,7 @@ export function MerchFavorite() {
 // Color, size, quantity and "+ Add to Quote" (the quote list lives in the browser, see lib/quote-store.ts).
 export function MerchPurchase({ product }: { product: MerchProductDetail }) {
   const quoteItems = useQuoteItems();
+  const t = useI18n().t.merch.detail;
   const [color, setColor] = useState(product.colors[0] ?? null);
   const [size, setSize] = useState(product.sizes[0] ?? null);
   const [qty, setQty] = useState(MERCH_MIN_QUANTITY);
@@ -37,21 +41,20 @@ export function MerchPurchase({ product }: { product: MerchProductDetail }) {
           aria-expanded={openCustom}
           className="flex w-full items-center justify-between gap-12 py-3 font-heading text-lg"
         >
-          Customization Options
+          {t.customTitle}
           <ChevronDown className={`size-6 transition-transform ${openCustom ? "rotate-180" : ""}`} strokeWidth={1.25} />
         </button>
         {openCustom && (
           <p className="pb-4 text-sm">
-            Custom screen printing and embroidery services are available. Share your logo and artwork with our
-            consultant after submitting your quotation request.
+            {t.customBody}
           </p>
         )}
       </div>
 
       {product.colors.length > 0 && (
         <div className="flex flex-col gap-2">
-          <p className="text-sm">Color: {color?.name}</p>
-          <div className="flex flex-wrap gap-1 py-1" role="radiogroup" aria-label="Color">
+          <p className="text-sm">{format(t.colorValue, { name: color?.name ?? "" })}</p>
+          <div className="flex flex-wrap gap-1 py-1" role="radiogroup" aria-label={t.color}>
             {product.colors.map((c) => (
               <button
                 key={c.id}
@@ -72,8 +75,8 @@ export function MerchPurchase({ product }: { product: MerchProductDetail }) {
 
       {product.sizes.length > 0 && (
         <div className="flex flex-col gap-2">
-          <p className="text-sm">Size: {size?.name}</p>
-          <div className="flex flex-wrap gap-3" role="radiogroup" aria-label="Size">
+          <p className="text-sm">{format(t.sizeValue, { name: size?.name ?? "" })}</p>
+          <div className="flex flex-wrap gap-3" role="radiogroup" aria-label={t.size}>
             {product.sizes.map((s) => (
               <button
                 key={s.id}
@@ -98,7 +101,7 @@ export function MerchPurchase({ product }: { product: MerchProductDetail }) {
           <Price value={unit} /> / pcs · <span className="font-medium"><Price value={unit * qty} /></span>
         </p>
       </div>
-      <p className="-mt-3 text-xs text-neutral-600">Minimum order {MERCH_MIN_QUANTITY} pcs.</p>
+      <p className="-mt-3 text-xs text-neutral-600">{format(t.minimum, { count: MERCH_MIN_QUANTITY })}</p>
 
       <button
         type="button"
@@ -118,11 +121,11 @@ export function MerchPurchase({ product }: { product: MerchProductDetail }) {
         }}
         className="w-full rounded-full bg-[#050505] px-[30px] py-[15px] text-white transition-opacity hover:opacity-90"
       >
-        {added ? "Added to Quote" : "+ Add to Quote"}
+        {added ? t.added : t.add}
       </button>
       {quoteItems.length > 0 && (
         <Link href="/corporate-merchandise/quotation" className="text-sm underline underline-offset-4">
-          View quotation request ({quoteItems.length} {quoteItems.length === 1 ? "product" : "products"})
+          {plural(t.viewQuote, quoteItems.length)}
         </Link>
       )}
     </div>

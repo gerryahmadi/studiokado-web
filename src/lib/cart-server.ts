@@ -1,4 +1,5 @@
 import { cookies, headers } from "next/headers";
+import type { Locale } from "@/i18n/config";
 import { laravelHeaders, laravelUrl } from "./api";
 import { CART_COOKIE } from "./cart";
 import { SESSION_COOKIE } from "./session";
@@ -43,17 +44,27 @@ export async function clientIp(): Promise<Record<string, string>> {
   return ip ? { "X-Client-Ip": ip } : {};
 }
 
+// Fallback messages when Laravel can't be reached or sends none.
+const requestErrors = {
+  unreachable: { en: "Could not reach the store. Please try again.", id: "Tidak dapat terhubung ke toko. Silakan coba lagi." },
+  failed: { en: "Something went wrong. Please try again.", id: "Terjadi kesalahan. Silakan coba lagi." },
+};
+
 // Calls the Laravel API with the cart token (X-Cart-Token) and, when signed in, the customer's
 // token (Authorization: Bearer). `json` sends a JSON body instead of a form body.
+// `locale` is sent as ?locale= so Laravel answers (validation errors, messages) in that language
+// (Laravel's SetApiLocale). Server Actions can't read the [lang] root param, so their forms post it.
 export async function laravelRequest<T>(
   path: string,
-  init: { method: string; body?: URLSearchParams | FormData; json?: unknown } = { method: "GET" },
+  init: { method: string; body?: URLSearchParams | FormData; json?: unknown; locale?: Locale } = { method: "GET" },
 ): Promise<LaravelResult<T>> {
   const store = await cookies();
   const session = store.get(SESSION_COOKIE)?.value;
+  const locale = init.locale ?? "en";
+  const url = init.locale ? `${path}${path.includes("?") ? "&" : "?"}locale=${init.locale}` : path;
   let res: Response;
   try {
-    res = await fetch(laravelUrl(path), {
+    res = await fetch(laravelUrl(url), {
       method: init.method,
       headers: laravelHeaders({
         // FormData (file uploads) sets its own multipart Content-Type with the boundary.
@@ -68,7 +79,7 @@ export async function laravelRequest<T>(
       cache: "no-store",
     });
   } catch {
-    return { ok: false, status: 0, message: "Could not reach the store. Please try again." };
+    return { ok: false, status: 0, message: requestErrors.unreachable[locale] };
   }
 
   const data = await res.json().catch(() => null);
@@ -76,7 +87,7 @@ export async function laravelRequest<T>(
     return {
       ok: false,
       status: res.status,
-      message: data?.message ?? "Something went wrong. Please try again.",
+      message: data?.message ?? requestErrors.failed[locale],
       errors: data?.errors,
     };
   }

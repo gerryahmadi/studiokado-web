@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useActionState } from "react";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
+import { useI18n } from "@/i18n/client";
 import { login, register, type FormState } from "@/lib/account-actions";
 
 function Field({
@@ -61,18 +62,21 @@ const submitClass =
 
 export function LoginForm({ failed = false, next }: { failed?: boolean; next?: string }) {
   const [state, action, pending] = useActionState(login, { status: "idle" } as FormState);
+  const { t: messages, locale } = useI18n();
+  const t = messages.account.auth;
 
   return (
     <div className="flex w-full flex-col items-center gap-6">
-      <h1 className="font-heading text-4xl md:text-5xl">Login</h1>
+      <h1 className="font-heading text-4xl md:text-5xl">{t.loginTitle}</h1>
       <form action={action} className="flex w-full flex-col gap-4 md:w-2/5">
+        <input type="hidden" name="locale" value={locale} />
         {next && <input type="hidden" name="next" value={next} />}
-        <Field id="email" label="Email" type="email" autoComplete="email" error={fieldError(state, "email")}
+        <Field id="email" label={t.email} type="email" autoComplete="email" error={fieldError(state, "email")}
             defaultValue={typed(state, "email")} />
-        <Field id="password" label="Password" type="password" autoComplete="current-password" />
+        <Field id="password" label={t.password} type="password" autoComplete="current-password" />
         {failed && state.status === "idle" && (
           <p role="alert" className="text-center text-sm text-[#b10000]">
-            Incorrect email or password. Please try again.
+            {t.loginFailed}
           </p>
         )}
         {state.status === "error" && !state.errors && (
@@ -81,15 +85,15 @@ export function LoginForm({ failed = false, next }: { failed?: boolean; next?: s
           </p>
         )}
         <button type="submit" disabled={pending} className={submitClass}>
-          {pending ? "Signing In…" : "Sign In"}
+          {pending ? t.signingIn : t.signIn}
         </button>
         <div className="flex items-center justify-center gap-2.5 text-sm font-light">
           <Link href={next ? `/register?next=${encodeURIComponent(next)}` : "/register"} className="hover:underline">
-            CREATE ACCOUNT
+            {t.createAccount}
           </Link>
           <span aria-hidden>|</span>
           <Link href="/login" className="hover:underline">
-            FORGOT PASSWORD
+            {t.forgotPassword}
           </Link>
         </div>
       </form>
@@ -99,17 +103,20 @@ export function LoginForm({ failed = false, next }: { failed?: boolean; next?: s
 
 export function RegisterForm({ next }: { next?: string }) {
   const [state, action, pending] = useActionState(register, { status: "idle" } as FormState);
+  const { t: messages, locale } = useI18n();
+  const t = messages.account.auth;
 
   return (
     <div className="flex w-full flex-col items-center gap-6">
-      <h1 className="font-heading text-4xl md:text-5xl">Register</h1>
+      <h1 className="font-heading text-4xl md:text-5xl">{t.registerTitle}</h1>
       <form action={action} className="flex w-full flex-col gap-4 md:w-2/5">
+        <input type="hidden" name="locale" value={locale} />
         {next && <input type="hidden" name="next" value={next} />}
         <div className="grid gap-4 sm:grid-cols-2">
           <Field
             id="firstName"
             name="first_name"
-            label="First name"
+            label={t.firstName}
             autoComplete="given-name"
             error={fieldError(state, "first_name")}
             defaultValue={typed(state, "first_name")}
@@ -117,20 +124,20 @@ export function RegisterForm({ next }: { next?: string }) {
           <Field
             id="lastName"
             name="last_name"
-            label="Last name"
+            label={t.lastName}
             autoComplete="family-name"
             required={false}
             error={fieldError(state, "last_name")}
             defaultValue={typed(state, "last_name")}
           />
         </div>
-        <Field id="email" label="Email" type="email" autoComplete="email" error={fieldError(state, "email")}
+        <Field id="email" label={t.email} type="email" autoComplete="email" error={fieldError(state, "email")}
             defaultValue={typed(state, "email")} />
-        <Field id="phone" label="Phone number" type="tel" autoComplete="tel" error={fieldError(state, "phone")}
+        <Field id="phone" label={t.phone} type="tel" autoComplete="tel" error={fieldError(state, "phone")}
             defaultValue={typed(state, "phone")} />
         <Field
           id="password"
-          label="Password"
+          label={t.password}
           type="password"
           autoComplete="new-password"
           minLength={8}
@@ -142,12 +149,12 @@ export function RegisterForm({ next }: { next?: string }) {
           </p>
         )}
         <button type="submit" disabled={pending} className={submitClass}>
-          {pending ? "Creating Account…" : "Register"}
+          {pending ? t.creating : t.register}
         </button>
         <p className="text-center text-sm font-light">
-          Already have an account?{" "}
+          {t.haveAccount}{" "}
           <Link href={next ? `/login?next=${encodeURIComponent(next)}` : "/login"} className="underline underline-offset-4">
-            Sign in
+            {t.signInLink}
           </Link>
         </p>
       </form>

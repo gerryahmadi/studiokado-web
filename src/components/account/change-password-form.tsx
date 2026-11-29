@@ -3,17 +3,20 @@
 import { useActionState, useState } from "react";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
+import { useI18n } from "@/i18n/client";
 import { changePassword, type FormState } from "@/lib/account-actions";
 
 // Accounts created with Google sign-in have no password yet, so the old one is not asked for.
 export function ChangePasswordForm({ hasPassword }: { hasPassword: boolean }) {
   const [state, action, pending] = useActionState(changePassword, { status: "idle" } as FormState);
   const [mismatch, setMismatch] = useState(false);
+  const { t: messages, locale } = useI18n();
+  const t = messages.account.password;
 
   const fields = [
-    ...(hasPassword ? [{ name: "old_password", label: "Old Password", auto: "current-password" }] : []),
-    { name: "new_password", label: "New Password", auto: "new-password" },
-    { name: "new_password_confirmation", label: "New Password Confirmation", auto: "new-password" },
+    ...(hasPassword ? [{ name: "old_password", label: t.old, auto: "current-password" }] : []),
+    { name: "new_password", label: t.new, auto: "new-password" },
+    { name: "new_password_confirmation", label: t.confirm, auto: "new-password" },
   ];
 
   return (
@@ -27,6 +30,7 @@ export function ChangePasswordForm({ hasPassword }: { hasPassword: boolean }) {
       }}
       className="flex flex-col gap-4 md:w-[65%]"
     >
+      <input type="hidden" name="locale" value={locale} />
       {fields.map((f) => {
         const error = state.status === "error" ? state.errors?.[f.name]?.[0] : undefined;
         return (
@@ -50,7 +54,7 @@ export function ChangePasswordForm({ hasPassword }: { hasPassword: boolean }) {
       })}
       {mismatch && (
         <p role="alert" className="text-sm text-[#b10000]">
-          The new password and its confirmation do not match.
+          {t.mismatch}
         </p>
       )}
       {state.status === "error" && !state.errors && (
@@ -60,7 +64,7 @@ export function ChangePasswordForm({ hasPassword }: { hasPassword: boolean }) {
       )}
       {state.status === "saved" && !mismatch && (
         <p role="status" className="text-sm">
-          {state.message}
+          {t.updated}
         </p>
       )}
       <div className="flex justify-end">
@@ -69,7 +73,7 @@ export function ChangePasswordForm({ hasPassword }: { hasPassword: boolean }) {
           disabled={pending}
           className="rounded-full bg-[#3c2b21] px-6 py-3 text-white transition-opacity hover:opacity-90 disabled:opacity-60"
         >
-          {pending ? "Updating…" : "Update Password"}
+          {pending ? t.updating : t.submit}
         </button>
       </div>
     </form>

@@ -1,0 +1,84 @@
+{
+  "meta": {
+    "catalogTitle": "Merchandise Perusahaan",
+    "detailTitle": "{name} | Merchandise Perusahaan",
+    "quotationTitle": "Ajukan Penawaran Harga"
+  },
+  "breadcrumb": {
+    "home": "Beranda",
+    "merchandise": "Merchandise"
+  },
+  "catalog": {
+    "title": "Semua Produk",
+    "items": "{count} Produk",
+    "hint": "Pilih produk yang ingin dimasukkan ke permintaan penawaran harga Anda.",
+    "category": "Kategori",
+    "searchLabel": "Cari produk",
+    "searchPlaceholder": "Cari",
+    "empty": "Produk tidak ditemukan",
+    "showAll": "Tampilkan semua produk",
+    "pagination": "Halaman",
+    "from": "Mulai {price} / pcs"
+  },
+  "detail": {
+    "from": "Mulai {price} / pcs · ",
+    "productionTime": "Waktu produksi: {time}",
+    "quantity": "Jumlah",
+    "unitPrice": "Harga Satuan",
+    "pairingsTitle": "Rekomendasi Pelengkap",
+    "favorite": "Tambahkan ke favorit",
+    "customTitle": "Opsi Kustomisasi",
+    "customBody": "Tersedia layanan sablon dan bordir kustom. Kirimkan logo dan desain Anda kepada konsultan kami setelah mengajukan permintaan penawaran harga.",
+    "color": "Warna",
+    "colorValue": "Warna: {name}",
+    "size": "Ukuran",
+    "sizeValue": "Ukuran: {name}",
+    "minimum": "Minimum pemesanan {count} pcs.",
+    "add": "+ Tambah ke Penawaran",
+    "added": "Ditambahkan ke Penawaran",
+    "viewQuote": {
+      "one": "Lihat permintaan penawaran ({count} produk)",
+      "other": "Lihat permintaan penawaran ({count} produk)"
+    }
+  },
+  "quotation": {
+    "backLabel": "Kembali ke Merchandise",
+    "contactTitle": "Detail Kontak",
+    "intro": "Lengkapi formulir di bawah ini, dan konsultan gifting kami akan menghubungi Anda dalam 1×24 jam untuk proses selanjutnya.",
+    "information": "Informasi",
+    "fullName": "Nama lengkap",
+    "company": "Perusahaan",
+    "email": "Email",
+    "phone": "Nomor telepon",
+    "dateTitle": "Tanggal Pengiriman yang Diinginkan",
+    "dateLabel": "Tanggal pengiriman yang diinginkan",
+    "dateHint": "Tentukan tanggal pesanan Anda perlu dikirim.",
+    "detailsTitle": "Detail Proyek (Opsional)",
+    "detailsLabel": "Detail proyek",
+    "reviewNote": "Permintaan Anda akan ditinjau oleh konsultan gifting kami.",
+    "checkFields": "Periksa kembali kolom yang ditandai.",
+    "sending": "Mengirim…",
+    "submit": "Ajukan Penawaran Harga",
+    "summaryTitle": "Ringkasan Permintaan",
+    "summaryIntro": "Penawaran harga resmi akan disiapkan oleh konsultan gifting kami setelah meninjau permintaan Anda.",
+    "emptySummary": "Daftar penawaran Anda masih kosong. Tambahkan produk dari katalog merchandise terlebih dahulu.",
+    "browse": "Lihat Merchandise",
+    "table": {
+      "no": "No.",
+      "item": "Deskripsi Barang",
+      "qty": "Jumlah",
+      "unitPrice": "Harga Satuan",
+      "total": "Total",
+      "remove": "Hapus",
+      "removeItem": "Hapus {name}",
+      "size": "(Ukuran {name})",
+      "estimatedTotal": "Estimasi Total"
+    },
+    "notesTitle": "Catatan:",
+    "notes": "Ini adalah ringkasan estimasi berdasarkan produk yang Anda pilih. Harga akhir dan ketersediaan akan dikonfirmasi dalam penawaran harga resmi.",
+    "noteList": ["Harga belum termasuk PPN & ongkos kirim", "Berlaku selama 14 hari", "Produksi dimulai setelah desain disetujui"],
+    "thanks": "Terima kasih atas kepercayaan Anda kepada Studiokado. Kami siap mendukung kebutuhan corporate gifting Anda.",
+    "sentTitle": "Terima kasih atas permintaan Anda",
+    "sentBody": "Konsultan gifting kami akan meninjaunya dan menghubungi Anda dalam 1×24 jam dengan penawaran harga resmi."
+  }
+}

@@ -2,11 +2,14 @@ import type { Metadata } from "next";
 import { AccountShell } from "@/components/account/account-shell";
 import { OrdersList } from "@/components/account/orders-list";
 import { SiteShell } from "@/components/layout/site-shell";
+import { getDictionary } from "@/i18n/server";
 import { getAccountOrders, requireAccount } from "@/lib/account";
 import { orderTabs } from "@/lib/account-data";
 import { getOrderShipmentSummary } from "@/lib/tracking";
 
-export const metadata: Metadata = { title: "Orders | Studiokado" };
+export async function generateMetadata(): Promise<Metadata> {
+  return { title: `${(await getDictionary()).account.meta.orders} | Studiokado` };
+}
 
 export default async function AccountOrdersPage({ searchParams }: PageProps<"/[lang]/my-account/orders">) {
   const { status, page } = await searchParams;
