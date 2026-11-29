@@ -40,17 +40,17 @@
     "title": "Know Before You Go",
     "cta": "See FAQs",
     "items": {
-      "returns": {
-        "q": "What’s your return policy?",
-        "a": "Lorem ipsum"
+      "recipients": {
+        "q": "Can you ship directly to the recipients?",
+        "a": "Yes, we can handle the delivery for you. You will just need to provide us the addresses of each recipient. We can also ship to your office if you prefer this."
       },
-      "shipping": {
-        "q": "How long does shipping take?",
-        "a": "Lorem ipsum"
+      "nationwide": {
+        "q": "Do you ship to cities outside of Jakarta?",
+        "a": "Of course, we ship nationwide throughout Indonesia even to the most remote areas :)"
       },
       "international": {
-        "q": "Do you ship internationally?",
-        "a": "Lorem ipsum"
+        "q": "Can you do international deliveries?",
+        "a": "Sure! For further information please contact us via whatsapp directly."
       }
     }
   },

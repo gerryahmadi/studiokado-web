@@ -102,5 +102,5 @@ export const productPage = {
   },
 };
 
-// Keys into shop.faq.items in the dictionary (answers are placeholders, as in Framer).
-export const shopFaqKeys = ["returns", "shipping", "international"] as const;
+// Keys into shop.faq.items in the dictionary (questions taken from the /corporate-gift FAQ).
+export const shopFaqKeys = ["recipients", "nationwide", "international"] as const;

@@ -40,17 +40,17 @@
     "title": "Yang Perlu Anda Ketahui",
     "cta": "Lihat FAQ",
     "items": {
-      "returns": {
-        "q": "Bagaimana kebijakan pengembalian Anda?",
-        "a": "Lorem ipsum"
+      "recipients": {
+        "q": "Apakah pengiriman dapat dilakukan langsung ke alamat para penerima?",
+        "a": "Ya, kami bisa mengurus pengirimannya untukmu. Kamu hanya perlu memberikan kami alamat-alamat para penerima. Kami juga bisa mengirimkan langsung ke kantormu."
       },
-      "shipping": {
-        "q": "Berapa lama waktu pengiriman?",
-        "a": "Lorem ipsum"
+      "nationwide": {
+        "q": "Apakah bisa pengiriman keluar kota diluar Jakarta?",
+        "a": "Tentu, kami bisa kirim ke seluruh Indonesia bahkan ke daerah yang terpencil sekalipun."
       },
       "international": {
-        "q": "Apakah Anda melayani pengiriman internasional?",
-        "a": "Lorem ipsum"
+        "q": "Apakah bisa pengiriman keluar negeri?",
+        "a": "Tentu! Untuk info lebih lanjut bisa menghubungi tim kami melalu WhatsApp."
       }
     }
   },
