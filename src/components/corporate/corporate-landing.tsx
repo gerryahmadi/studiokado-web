@@ -35,11 +35,13 @@ const outlineCta =
 function Marquee({ logos, reverse = false }: { logos: string[]; reverse?: boolean }) {
   // Items are rendered twice so translating by -50% loops seamlessly.
   const loop = [...logos, ...logos];
+  // Scale the duration with the logo count so the scroll speed stays the same however many logos the CMS has.
+  const duration = Math.max(logos.length, 1) * 2.3;
   return (
     <div className="mx-auto w-full max-w-[90%] overflow-hidden">
       <ul
         className="flex w-max items-center gap-16"
-        style={{ animation: `marquee 30s linear infinite ${reverse ? "reverse" : ""}` }}
+        style={{ animation: `marquee ${duration}s linear infinite ${reverse ? "reverse" : ""}` }}
       >
         {loop.map((src, i) => (
           <li key={i} className="relative h-[90px] w-[122px] shrink-0 opacity-80">
