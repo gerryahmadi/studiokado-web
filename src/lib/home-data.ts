@@ -9,7 +9,7 @@ export const hero = {
   video: "/videos/home-hero.mp4",
   buttons: [
     { key: "shop", href: "/quick-hampers", variant: "solid" },
-    { key: "create", href: "/create-hampers/package", variant: "outline" },
+    { key: "create", href: "/create-hampers/occasion", variant: "outline" },
   ],
 } as const;
 

@@ -128,7 +128,7 @@ export function KeyTakeaways({ items }: { items: string[] }) {
         })}
       </ol>
       <div className="border-t border-bistre/15 pt-3 text-xs">
-        <Link href="/create-hampers/package" className="font-medium text-bistre/80 underline underline-offset-4 hover:text-bistre">
+        <Link href="/create-hampers/occasion" className="font-medium text-bistre/80 underline underline-offset-4 hover:text-bistre">
           {t.takeawaysCta}
         </Link>
       </div>
@@ -169,7 +169,7 @@ export function ProductCard({ product }: { product: ProductSummary }) {
             <Link href={href} className={`${primaryButton} min-w-[165px] flex-1`}>
               {t.productCard.view}
             </Link>
-            <Link href="/create-hampers/package" className={secondaryButton}>
+            <Link href="/create-hampers/occasion" className={secondaryButton}>
               {t.productCard.build}
             </Link>
           </div>
@@ -202,7 +202,7 @@ export function ConversionSidebar({ postId, title }: { postId: number; title: st
         <p className="mt-1.5 text-xs leading-relaxed text-bistre/80">{s.personalText}</p>
         <Facts rows={s.personalFacts} />
         <div className="space-y-2.5">
-          <Link href="/create-hampers/package" className={primaryButton}>
+          <Link href="/create-hampers/occasion" className={primaryButton}>
             {s.createHampers}
           </Link>
           <Link href="/quick-hampers" className={secondaryButton}>
@@ -283,7 +283,7 @@ export function AuthorBox() {
           <p className="max-w-xl leading-relaxed">{a.text}</p>
         </div>
       </div>
-      <Link href="/create-hampers/package" className={`${secondaryButton} shrink-0`}>
+      <Link href="/create-hampers/occasion" className={`${secondaryButton} shrink-0`}>
         {a.cta}
       </Link>
     </div>

@@ -174,7 +174,7 @@ export function MobileDock() {
           {t.quickHampers}
         </Link>
         <Link
-          href="/create-hampers/package"
+          href="/create-hampers/occasion"
           className="flex h-10 flex-[1.25] items-center justify-center rounded-full bg-aloeswood px-4 text-white transition-colors hover:bg-bistre"
         >
           {t.createHampers}

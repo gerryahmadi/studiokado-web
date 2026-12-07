@@ -20,6 +20,7 @@ export function HamperBottomBar({
   pending = false,
   showTotalInCta = false,
   requireItems = false,
+  mobileOnly = false,
 }: {
   ctaLabel: string;
   ctaHref?: string;
@@ -27,6 +28,8 @@ export function HamperBottomBar({
   pending?: boolean;
   showTotalInCta?: boolean;
   requireItems?: boolean;
+  /** Hide on large screens, where the page shows the same action beside the content. */
+  mobileOnly?: boolean;
 }) {
   const { box, items, card, total, usedSlots, capacity, setItemQty, removeCard } = useHamper();
   const { format } = useCurrency();
@@ -64,7 +67,10 @@ export function HamperBottomBar({
   const ctaText = `${pending ? t.adding : ctaLabel}${showTotalInCta ? ` ${format(total)}` : ""}`;
 
   return (
-    <div ref={barRef} className="fixed inset-x-0 bottom-0 z-40 border-t border-black/5 bg-white px-6 md:px-[60px]">
+    <div
+      ref={barRef}
+      className={`fixed inset-x-0 bottom-0 z-40 border-t border-black/5 bg-white px-6 md:px-[60px] ${mobileOnly ? "lg:hidden" : ""}`}
+    >
       {open && (
         <div className="mx-auto max-w-[1400px] border-b border-black/5 py-4 text-sm">
           <ul className="flex flex-col gap-2">

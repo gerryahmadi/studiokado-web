@@ -8,7 +8,7 @@ const columns = [
     key: "company",
     links: [
       { key: "aboutUs", href: "/about-us" },
-      { key: "createHampers", href: "/create-hampers/package" },
+      { key: "createHampers", href: "/create-hampers/occasion" },
       { key: "corporateHampers", href: "/corporate-gift" },
       { key: "faqs", href: "/faqs" },
     ],

@@ -3,7 +3,7 @@
 import { MapPin, Users } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
-import { useActionState, useState } from "react";
+import { useActionState, useState, useSyncExternalStore } from "react";
 import { VoucherBox } from "@/components/shared/voucher-box";
 import { DatePicker } from "@/components/ui/date-picker";
 import { Input } from "@/components/ui/input";
@@ -13,6 +13,7 @@ import { format, plural } from "@/i18n/format";
 import type { Cart } from "@/lib/cart-actions";
 import { paymentMethods } from "@/lib/cart-data";
 import { placeOrder, type PlaceOrderState } from "@/lib/checkout-actions";
+import { clearCheckoutPrefill, readCheckoutPrefill, type HamperDelivery } from "@/lib/hamper-store";
 import { formatRupiah } from "@/lib/home-data";
 import { IdrChargeNote } from "@/components/price";
 import { PRODUCT_PLACEHOLDER_IMAGE } from "@/lib/product-data";
@@ -73,8 +74,29 @@ function ShipModeOption({
   );
 }
 
-export function CheckoutForm({ cart, initialMode = "single" }: { cart: Cart; initialMode?: ShipMode }) {
+const noop = () => () => {};
+
+// Delivery details from the Create Hampers wizard fill in the form when the cart holds a custom hamper.
+// They live in localStorage, so the form is mounted again with them once the page has hydrated.
+export function CheckoutForm(props: { cart: Cart; initialMode?: ShipMode }) {
+  const hydrated = useSyncExternalStore(noop, () => true, () => false);
+  const prefill = hydrated && props.cart.items.some((i) => i.type === "packaging") ? readCheckoutPrefill() : null;
+  return <CheckoutFormFields key={prefill ? "prefilled" : "plain"} {...props} prefill={prefill} />;
+}
+
+function CheckoutFormFields({
+  cart,
+  initialMode = "single",
+  prefill: prefillProp,
+}: {
+  cart: Cart;
+  initialMode?: ShipMode;
+  prefill: HamperDelivery | null;
+}) {
   const t = useI18n().t.checkout;
+  // Read once: the stored copy is cleared on submit, the fields keep what they were filled with.
+  const [prefill] = useState(prefillProp);
+  const toMe = prefill?.to === "me";
   const [state, formAction, pending] = useActionState<PlaceOrderState, FormData>(placeOrder, { status: "idle" });
   const errors = state.status === "error" ? (state.errors ?? {}) : {};
   const err = (name: string) => errors[name]?.[0];
@@ -89,11 +111,19 @@ export function CheckoutForm({ cart, initialMode = "single" }: { cart: Cart; ini
   // Client-side allocation check on submit (each unit at one address, no empty address).
   const [splitError, setSplitError] = useState<string | null>(null);
 
-  const [billingName, setBillingName] = useState("");
-  const [billingPhone, setBillingPhone] = useState("");
-  const [sameAsBilling, setSameAsBilling] = useState(false);
+  const [billingName, setBillingName] = useState(toMe ? prefill.name : "");
+  const [billingPhone, setBillingPhone] = useState(toMe ? prefill.phone : "");
+  const [sameAsBilling, setSameAsBilling] = useState(toMe);
   const [method, setMethod] = useState<(typeof paymentMethods)[number]["id"]>(paymentMethods[0].id);
-  const single = useShippingDestination();
+  const single = useShippingDestination(
+    undefined,
+    undefined,
+    prefill && prefill.lat !== null && prefill.lng !== null
+      ? { description: prefill.address, lat: prefill.lat, lng: prefill.lng, province: prefill.province, city: prefill.city, zip: prefill.zip }
+      : null,
+  );
+  // A date picked in the wizard that has since passed is left out (checkout's earliest date applies).
+  const prefillDate = prefill?.date && prefill.date >= cart.min_delivery_date ? prefill.date : undefined;
 
   const shipping = multiple ? shipment.shippingTotal : (single.rate?.price ?? 0);
   const shippingReady = multiple ? shipment.recipients.every((r) => shipment.rates[r]) : !!single.rate;
@@ -124,6 +154,8 @@ export function CheckoutForm({ cart, initialMode = "single" }: { cart: Cart; ini
             setSplitError(shipment.problem);
           } else {
             setSplitError(null);
+            // On to payment: the wizard's copy of the delivery details has done its job.
+            clearCheckoutPrefill();
           }
         }}
         className="flex flex-col gap-5 lg:w-[68%]"
@@ -134,6 +166,7 @@ export function CheckoutForm({ cart, initialMode = "single" }: { cart: Cart; ini
               id="delivery-date"
               name="delivery_date"
               min={cart.min_delivery_date}
+              defaultValue={prefillDate}
               required
               className={`${inputClass} max-w-xs`}
             />
@@ -237,7 +270,14 @@ export function CheckoutForm({ cart, initialMode = "single" }: { cart: Cart; ini
               ) : (
                 <>
                   <Field label={t.shipping.name} id="ship-name" error={err("shipping_name")}>
-                    <Input id="ship-name" name="shipping_name" required maxLength={100} className={inputClass} />
+                    <Input
+                      id="ship-name"
+                      name="shipping_name"
+                      required
+                      maxLength={100}
+                      defaultValue={prefill?.to === "recipient" ? prefill.name : undefined}
+                      className={inputClass}
+                    />
                   </Field>
                   <Field label={t.shipping.phone} id="ship-phone" error={err("shipping_phone")}>
                     <Input
@@ -246,6 +286,7 @@ export function CheckoutForm({ cart, initialMode = "single" }: { cart: Cart; ini
                       type="tel"
                       required
                       maxLength={20}
+                      defaultValue={prefill?.to === "recipient" ? prefill.phone : undefined}
                       className={inputClass}
                     />
                   </Field>
@@ -258,7 +299,7 @@ export function CheckoutForm({ cart, initialMode = "single" }: { cart: Cart; ini
                 errors={{ address: err("shipping_address") ?? err("lat"), postal_code: err("postal_code") }}
               />
               <Field label={t.shipping.notes} id="ship-notes" error={err("notes")}>
-                <Textarea id="ship-notes" name="notes" rows={3} maxLength={500} className="bg-white" />
+                <Textarea id="ship-notes" name="notes" rows={3} maxLength={500} defaultValue={prefill?.notes || undefined} className="bg-white" />
               </Field>
             </>
           )}

@@ -3,7 +3,9 @@
     "package": "Create Hampers – Choose a Box",
     "items": "Create Hampers – Choose Items",
     "card": "Create Hampers – Choose a Card",
-    "review": "Create Hampers – Review"
+    "review": "Create Hampers – Summary",
+    "occasion": "Create Hampers – Occasion",
+    "delivery": "Create Hampers – Delivery"
   },
   "intro": {
     "package": {
@@ -24,15 +26,29 @@
     "review": {
       "eyebrow": "Final Touches",
       "title": "",
-      "description": "Review your selections before completing your box."
+      "description": "Check your box, card and delivery before paying."
+    },
+    "occasion": {
+      "eyebrow": "Let's Start With",
+      "title": "Who It's For",
+      "description": "Tell us the occasion and who will receive it — we'll show the pieces and card messages that suit it."
+    },
+    "delivery": {
+      "eyebrow": "Almost There:",
+      "title": "Delivery",
+      "description": "Where and when should the box arrive? You can still change this at checkout."
     }
   },
   "steps": {
     "progress": "Progress",
-    "package": "Packaging",
+    "package": "Box",
     "items": "Items",
     "card": "Card",
-    "review": "Review"
+    "review": "Summary",
+    "stepOf": "Step {current} of {total}",
+    "occasion": "Occasion",
+    "build": "Build Your Box",
+    "delivery": "Delivery"
   },
   "items": {
     "chooseBoxFirst": "Choose a box first —",
@@ -46,12 +62,59 @@
     "add": "Add to Box",
     "doesntFit": "Doesn't Fit",
     "inBox": "{count} in Box",
-    "next": "Next"
+    "next": "Next",
+    "allCategories": "All"
   },
   "card": {
     "free": "Free",
     "select": "Select Card",
-    "complete": "Complete Box"
+    "complete": "Complete Box",
+    "addCard": "Add a greeting card",
+    "noCard": "No card, thanks",
+    "next": "Next: Delivery",
+    "ideas": "Message ideas",
+    "templates": {
+      "birthday": [
+        "Happy birthday! Wishing you a year full of good things — you deserve every one of them.",
+        "Another year wiser, another year more wonderful. Have the best day!",
+        "Cheers to you today and always. Happy birthday!"
+      ],
+      "wedding": [
+        "Congratulations on your wedding! Wishing you a lifetime of love and laughter together.",
+        "Two hearts, one beautiful journey. Congratulations to the happy couple!",
+        "May your love grow stronger with every year. Happy wedding!"
+      ],
+      "baby": [
+        "Welcome to the world, little one! Congratulations on your new bundle of joy.",
+        "Congratulations on the newest member of your family — so much love ahead!",
+        "Wishing your little one health and happiness, and you plenty of sleep!"
+      ],
+      "graduation": [
+        "Congratulations, graduate! So proud of everything you've achieved.",
+        "You did it! Here's to the next chapter and all it brings.",
+        "Hard work pays off — congratulations on your graduation!"
+      ],
+      "eid": [
+        "Selamat Hari Raya Idul Fitri. Mohon maaf lahir dan batin.",
+        "Wishing you and your family a blessed Eid full of warmth and togetherness.",
+        "Eid Mubarak! May this day bring peace and joy to your home."
+      ],
+      "christmas": [
+        "Merry Christmas and a happy New Year! Wishing you warmth and joy this season.",
+        "May your holidays be merry and your new year bright.",
+        "Season's greetings — thank you for being part of our year."
+      ],
+      "thanks": [
+        "Thank you so much — your kindness means more than you know.",
+        "A little something to say thank you for everything you do.",
+        "Grateful for you, today and always. Thank you!"
+      ],
+      "justBecause": [
+        "Just because you're you — thinking of you today.",
+        "No reason needed. Hope this little box makes you smile!",
+        "Sending a little happiness your way."
+      ]
+    }
   },
   "review": {
     "notStarted": "You haven't started a hamper yet.",
@@ -66,7 +129,24 @@
     "summary": "Order Details",
     "subtotal": "Sub Total",
     "empty": "Your box is empty.",
-    "addItems": "Add items"
+    "addItems": "Add items",
+    "occasion": "Occasion",
+    "recipients": "For",
+    "card": "Card",
+    "noCard": "No card",
+    "delivery": "Delivery",
+    "toMe": "To me",
+    "toRecipient": "To {name}",
+    "date": "Delivery date",
+    "address": "Address",
+    "dateMissing": "No delivery date yet",
+    "datePassed": "This date is no longer available — choose a new one.",
+    "pay": "Continue to Payment",
+    "whatsapp": "Order via WhatsApp",
+    "whatsappHint": "Prefer to be helped by our team? Send this box to us on WhatsApp.",
+    "whatsappIntro": "Hi Studiokado, I'd like to order this hamper:",
+    "shippingNote": "Shipping is calculated at checkout.",
+    "complete": "Continue to Payment"
   },
   "bar": {
     "adding": "Adding…",
@@ -78,5 +158,69 @@
     "full": "{percent}% full",
     "remove": "Remove {name}",
     "detail": "Detail Box"
+  },
+  "resume": {
+    "title": "Continue your last box?",
+    "text": "We kept the box you started earlier on this device.",
+    "continue": "Continue",
+    "restart": "Start over"
+  },
+  "occasion": {
+    "occasionLabel": "What's the occasion?",
+    "recipientsLabel": "Who is it for?",
+    "recipientsHint": "Optional — pick any that apply",
+    "next": "Next: Choose a Box",
+    "required": "Choose an occasion to continue.",
+    "options": {
+      "birthday": "Birthday",
+      "wedding": "Wedding",
+      "baby": "New Baby",
+      "graduation": "Graduation",
+      "eid": "Eid / Lebaran",
+      "christmas": "Christmas & New Year",
+      "thanks": "Thank You",
+      "justBecause": "Just Because"
+    },
+    "recipients": {
+      "friend": "Friend",
+      "family": "Family",
+      "partner": "Partner",
+      "colleague": "Colleague",
+      "client": "Personal Client"
+    }
+  },
+  "package": {
+    "sizeLabel": "Box size",
+    "colorLabel": "Colour",
+    "slots": "Fits up to {count} slots",
+    "next": "Next: Fill the Box",
+    "unavailable": "Not available in this colour"
+  },
+  "delivery": {
+    "toLabel": "Send to",
+    "toMe": "Me",
+    "toMeHint": "The box comes to you; you'll give it in person",
+    "toRecipient": "The recipient",
+    "toRecipientHint": "We deliver straight to them",
+    "dateLabel": "Delivery date",
+    "today": "Today",
+    "tomorrow": "Tomorrow",
+    "pickDate": "Pick a date",
+    "todayClosed": "Same-day delivery closes at 15:00 WIB.",
+    "nameMe": "Your name",
+    "nameRecipient": "Recipient's name",
+    "phoneMe": "Your phone number",
+    "phoneRecipient": "Recipient's phone number",
+    "addressLabel": "Delivery address",
+    "addressPlaceholder": "Start typing the street, building or area…",
+    "addressHint": "Pick the address from the list so we can find the area and courier rates.",
+    "zip": "Postal code",
+    "searching": "Searching…",
+    "notFound": "We couldn't find that place — try another address.",
+    "picked": "Area: {area}",
+    "notes": "Notes for the courier (optional)",
+    "next": "Next: Summary",
+    "required": "Please fill in the highlighted fields.",
+    "checkoutNote": "These details fill in the checkout form, where you can still change them."
   }
 }

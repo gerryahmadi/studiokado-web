@@ -9,7 +9,7 @@ import { LanguageSwitcher } from "./language-switcher";
 // Mirrors the "Navbar white" component in Framer.
 const links = [
   { key: "quickHampers", href: "/quick-hampers" },
-  { key: "createHampers", href: "/create-hampers/package" },
+  { key: "createHampers", href: "/create-hampers/occasion" },
   { key: "corporateHampers", href: "/corporate-gift" },
   { key: "journal", href: "/journal" },
   { key: "faqs", href: "/faqs" },

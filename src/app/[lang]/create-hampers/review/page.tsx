@@ -11,7 +11,7 @@ export async function generateMetadata(): Promise<Metadata> {
 export default function ReviewPage() {
   return (
     <SiteShell footer={false}>
-      <div className="min-h-screen bg-white px-6 pb-[180px] pt-[calc(var(--top-bar-h)+123px)] md:px-[60px]">
+      <div className="min-h-screen bg-white px-6 pb-[180px] pt-[calc(var(--top-bar-h)+123px)] md:px-[60px] lg:pb-24">
         <ReviewStep />
       </div>
     </SiteShell>

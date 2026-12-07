@@ -40,7 +40,7 @@ const nextConfig: NextConfig = {
       { source: "/corporate-hampers/all-projects", destination: "/corporate-gift/projects", permanent: true },
       { source: "/corporate-hampers/all-projects/:category/:slug", destination: "/corporate-gift/projects/:slug", permanent: true },
       // Create Hampers has no index page; the flow starts at the box step.
-      { source: "/create-hampers", destination: "/create-hampers/package", permanent: false },
+      { source: "/create-hampers", destination: "/create-hampers/occasion", permanent: false },
     ];
   },
 };

@@ -6,7 +6,7 @@ import { useState } from "react";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
-import { HAMPER_PLACEHOLDER_IMAGE, isSoldOut, type HamperCard } from "@/lib/hamper-data";
+import { HAMPER_PLACEHOLDER_IMAGE, hamperStepHref, isSoldOut, type HamperCard } from "@/lib/hamper-data";
 import { useI18n } from "@/i18n/client";
 import { format } from "@/i18n/format";
 import { useHamper } from "@/lib/hamper-store";
@@ -18,9 +18,10 @@ const MAX_MESSAGE = 250;
 
 // "Popup card product" in Framer: preview + From / To / Message for the chosen card.
 function CardDialog({ card, onClose }: { card: HamperCard; onClose: () => void }) {
-  const { selectCard, note } = useHamper();
+  const { selectCard, note, occasion } = useHamper();
   const { t: messages } = useI18n();
   const t = messages.shop.giftNote;
+  const templates = (messages.hamper.card.templates as Record<string, string[]>)[occasion] ?? [];
   const [from, setFrom] = useState(note.from);
   const [to, setTo] = useState(note.to);
   const [message, setMessage] = useState(note.message);
@@ -81,6 +82,27 @@ function CardDialog({ card, onClose }: { card: HamperCard; onClose: () => void }
             {message.length}/{MAX_MESSAGE}
           </span>
         </div>
+        {templates.length > 0 && (
+          <div className="flex flex-col gap-2">
+            <p className="text-sm font-medium">{messages.hamper.card.ideas}</p>
+            <ul className="flex flex-col gap-2">
+              {templates.map((text) => (
+                <li key={text}>
+                  <button
+                    type="button"
+                    onClick={() => setMessage(text.slice(0, MAX_MESSAGE))}
+                    aria-pressed={message === text}
+                    className={`w-full rounded-lg border px-3 py-2 text-left text-sm transition-colors ${
+                      message === text ? "border-bistre bg-bistre/5" : "border-black/10 hover:border-bistre/40"
+                    }`}
+                  >
+                    {text}
+                  </button>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
         <button
           type="submit"
           className="h-12 rounded-full bg-[#690000] text-white transition-opacity hover:opacity-90"
@@ -93,14 +115,40 @@ function CardDialog({ card, onClose }: { card: HamperCard; onClose: () => void }
 }
 
 export function CardStep({ cards }: { cards: HamperCard[] }) {
-  const { card } = useHamper();
+  const { card, removeCard } = useHamper();
   const { t } = useI18n();
   const [open, setOpen] = useState<HamperCard | null>(null);
+  // "No card" chosen on this page; a card already in the box means the customer wants one.
+  const [noCard, setNoCard] = useState(false);
+  const withCard = !noCard;
 
   return (
     <>
       <div className="flex flex-col items-center gap-[54px]">
         <HamperHeader current="card" />
+        <div role="radiogroup" aria-label={t.hamper.card.addCard} className="flex w-full max-w-[560px] gap-3">
+          {[
+            { on: true, label: t.hamper.card.addCard },
+            { on: false, label: t.hamper.card.noCard },
+          ].map((option) => (
+            <button
+              key={String(option.on)}
+              type="button"
+              role="radio"
+              aria-checked={withCard === option.on}
+              onClick={() => {
+                setNoCard(!option.on);
+                if (!option.on) removeCard();
+              }}
+              className={`flex-1 rounded-xl border px-4 py-4 text-sm font-medium transition-colors ${
+                withCard === option.on ? "border-[#b10000] bg-[#fdf1ef] shadow-[inset_0_0_0_1px_#b10000]" : "border-bistre/15 hover:border-bistre/40"
+              }`}
+            >
+              {option.label}
+            </button>
+          ))}
+        </div>
+        {withCard && (
         <ul className="grid w-full max-w-[1400px] grid-cols-2 gap-8 md:grid-cols-3 lg:grid-cols-4">
           {cards.map((c) => {
             const selected = card?.id === c.id;
@@ -136,9 +184,10 @@ export function CardStep({ cards }: { cards: HamperCard[] }) {
             );
           })}
         </ul>
+        )}
       </div>
       {open && <CardDialog key={open.id} card={open} onClose={() => setOpen(null)} />}
-      <HamperBottomBar ctaLabel={t.hamper.card.complete} ctaHref="/create-hampers/review" showTotalInCta />
+      <HamperBottomBar ctaLabel={`${t.hamper.card.next} →`} ctaHref={hamperStepHref("delivery")} requireItems />
     </>
   );
 }

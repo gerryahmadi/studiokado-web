@@ -10,6 +10,7 @@ import { QuantityStepper } from "@/components/shared/quantity-stepper";
 import {
   HAMPER_ITEMS_PATH,
   HAMPER_PLACEHOLDER_IMAGE,
+  hamperStepHref,
   isSoldOut,
   type HamperItemsResponse,
 } from "@/lib/hamper-data";
@@ -25,8 +26,22 @@ export function ItemsStep({ products, filters, pagination, query }: HamperItemsR
   const { box, items, setItemQty, fits } = useHamper();
   const { t: messages } = useI18n();
   const t = messages.hamper.items;
-  const [showFilters, setShowFilters] = useState(filters.some((f) => query[f.name as keyof ShopQuery]));
+  // The panel holds every filter but category (the chips above). It starts open only for a filter the
+  // shopper set there: the occasion the wizard passes along doesn't count.
+  const panelFilters = filters.filter((f) => f.name !== "category");
+  const [showFilters, setShowFilters] = useState(
+    panelFilters.some((f) => f.name !== "occasion" && f.name !== "season" && query[f.name as keyof ShopQuery]),
+  );
   const qtyOf = (id: number) => items.find((i) => i.item.id === id)?.qty ?? 0;
+
+  // Category chips above the gallery: the catalog's own categories, keeping the other filters.
+  const categories = filters.find((f) => f.name === "category")?.items ?? [];
+  const categoryHref = (value: string | null) => {
+    const params = new URLSearchParams(Object.entries(query).filter(([key]) => key !== "page" && key !== "category") as [string, string][]);
+    if (value) params.set("category", value);
+    const qs = params.toString();
+    return qs ? `${HAMPER_ITEMS_PATH}?${qs}` : HAMPER_ITEMS_PATH;
+  };
 
   return (
     <>
@@ -44,6 +59,29 @@ export function ItemsStep({ products, filters, pagination, query }: HamperItemsR
         )}
 
         <div className="flex w-full max-w-[1400px] flex-col gap-6">
+          {categories.length > 0 && (
+            <nav aria-label={messages.shop.filter} className="-mx-6 overflow-x-auto px-6 md:mx-0 md:px-0">
+              <ul className="flex w-max gap-2 md:w-auto md:flex-wrap">
+                {[{ label: t.allCategories, value: null as string | null }, ...categories].map((c) => {
+                  const active = (query.category ?? null) === c.value;
+                  return (
+                    <li key={c.value ?? "all"}>
+                      <Link
+                        href={categoryHref(c.value)}
+                        scroll={false}
+                        aria-current={active ? "page" : undefined}
+                        className={`flex h-10 items-center whitespace-nowrap rounded-full border px-4 text-sm transition-colors ${
+                          active ? "border-bistre bg-bistre text-cream" : "border-bistre/25 hover:border-bistre/60"
+                        }`}
+                      >
+                        {c.label}
+                      </Link>
+                    </li>
+                  );
+                })}
+              </ul>
+            </nav>
+          )}
           <div className="flex items-center justify-between">
             <p className="font-medium">{plural(t.found, pagination.total)}</p>
             <button
@@ -57,7 +95,7 @@ export function ItemsStep({ products, filters, pagination, query }: HamperItemsR
             </button>
           </div>
           {showFilters && (
-            <CatalogFilterPanel basePath={HAMPER_ITEMS_PATH} filters={filters} query={query} clearLabel={messages.shop.clearFilters} />
+            <CatalogFilterPanel basePath={HAMPER_ITEMS_PATH} filters={panelFilters} query={query} clearLabel={messages.shop.clearFilters} />
           )}
         </div>
 
@@ -111,7 +149,7 @@ export function ItemsStep({ products, filters, pagination, query }: HamperItemsR
 
         <CatalogPagination basePath={HAMPER_ITEMS_PATH} query={query} pagination={pagination} />
       </div>
-      <HamperBottomBar ctaLabel={t.next} ctaHref="/create-hampers/card" requireItems />
+      <HamperBottomBar ctaLabel={`${t.next} →`} ctaHref={hamperStepHref("card")} requireItems />
     </>
   );
 }
