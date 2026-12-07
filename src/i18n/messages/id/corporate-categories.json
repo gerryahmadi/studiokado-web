@@ -1,0 +1,796 @@
+{
+  "employee-welcome-kit": {
+    "label": "Welcome Kit Karyawan",
+    "meta": {
+      "title": "Welcome Kit Karyawan",
+      "description": ""
+    },
+    "hero": {
+      "title": "Welcome Kit Karyawan",
+      "tagline": "",
+      "intro": "",
+      "cta": "",
+      "imageAlt": ""
+    },
+    "tailored": {
+      "title": "",
+      "paragraphs": []
+    },
+    "ideas": {
+      "title": "",
+      "items": []
+    },
+    "projects": {
+      "title": "",
+      "items": []
+    },
+    "needs": {
+      "title": "",
+      "lead": "",
+      "items": []
+    },
+    "steps": {
+      "title": "",
+      "items": [],
+      "cta": ""
+    },
+    "faq": {
+      "title": "",
+      "items": []
+    },
+    "closing": {
+      "title": "",
+      "text": "",
+      "cta": ""
+    },
+    "detailCta": {
+      "title": "Merencanakan Welcome Kit Karyawan?",
+      "text": "Sampaikan tanggal, jumlah, dan budget Anda — kami siapkan konsepnya untuk Anda."
+    }
+  },
+  "company-anniversary": {
+    "label": "Ulang Tahun Perusahaan",
+    "meta": {
+      "title": "Souvenir Ulang Tahun Perusahaan untuk Setiap Milestone",
+      "description": "Souvenir ulang tahun perusahaan sesuai brief: gift box dan hampers anniversary untuk karyawan, klien, partner. Branding custom, kirim seluruh Indonesia."
+    },
+    "hero": {
+      "title": "Souvenir Ulang Tahun Perusahaan yang Layak Dikenang",
+      "tagline": "Merayakan pertumbuhan bersama orang-orang yang membangunnya.",
+      "intro": "Setiap tahun yang bertambah bukan sekadar angka di profil perusahaan. Di baliknya ada tim yang bertahan, klien yang mempercayakan pekerjaan berulang, dan partner yang ikut tumbuh bersama. Souvenir ulang tahun perusahaan kami rancang sebagai cara menyampaikan terima kasih itu secara nyata: gift box yang dipilih sesuai brief, dibalut identitas brand Anda, dan dikirim tepat waktu ke tangan penerimanya.",
+      "cta": "Diskusikan Proyek Gift Anniversary Anda",
+      "imageAlt": "Gift box ulang tahun perusahaan berisi tumbler, speaker, dan lilin aroma dengan kemasan berbranding di atas meja"
+    },
+    "tailored": {
+      "title": "Souvenir Ulang Tahun Perusahaan, Disesuaikan dengan Brief Anda",
+      "paragraphs": [
+        "Bagi karyawan, anniversary adalah pengingat bahwa masa kerja mereka punya arah dan dihargai. Bagi klien, momen ini menegaskan bahwa hubungan kerja yang terjalin bukan sekadar transaksi satu proyek. Bagi partner, perayaan menjadi tanda bahwa kolaborasi mereka ikut menyumbang pada perjalanan perusahaan. Satu perayaan, tiga kelompok penerima, dan tiga cara berbeda untuk merasa dihargai — itulah sebabnya souvenir anniversary tidak bisa disamakan dengan merchandise acara biasa.",
+        "Cara kami menyesuaikannya sederhana: kami mulai dari brief Anda, bukan dari katalog. Tim kami memilihkan item yang relevan dengan industri, budaya perusahaan, dan profil penerimanya, lalu mengusulkan beberapa opsi yang muat di anggaran yang Anda tetapkan. Branding perusahaan dapat diterapkan pada item maupun tema gift box, termasuk penyesuaian warna brand agar keseluruhan kemasan terasa satu paket. Untuk kebutuhan yang lebih personal, kami juga menyiapkan ruang bagi kartu ucapan dan penyesuaian per penerima."
+      ]
+    },
+    "ideas": {
+      "title": "Ide Gift Ulang Tahun Perusahaan",
+      "items": [
+        {
+          "title": "Box Perayaan Milestone",
+          "text": "Gift box bertema angka tahun atau logo anniversary, berisi kombinasi item fungsional dan cendera mata perayaan. Cocok dibagikan seragam ke seluruh tim saat puncak acara."
+        },
+        {
+          "title": "Set Eksekutif Premium",
+          "text": "Paket bernuansa formal untuk klien dan partner strategis: item kantor atau gaya hidup premium dalam kemasan rigid yang rapi. Menjaga kesan profesional tanpa terasa berlebihan."
+        },
+        {
+          "title": "Set Drinkware Perayaan",
+          "text": "Tumbler, botol, atau perangkat minum berbranding sebagai inti paket. Pilihan paling sering dipakai sehari-hari, sehingga nama perusahaan Anda ikut hadir di meja kerja penerima."
+        },
+        {
+          "title": "Set Kenang-kenangan Personal",
+          "text": "Paket yang menonjolkan sentuhan pribadi: nama penerima, kartu ucapan bertanda tangan, atau item yang disesuaikan per kelompok penerima. Pas untuk apresiasi masa kerja dan relasi jangka panjang."
+        }
+      ]
+    },
+    "projects": {
+      "title": "Contoh Proyek Gift Ulang Tahun Perusahaan",
+      "items": [
+        {
+          "slug": "privy",
+          "name": "Privy",
+          "text": "Perusahaan teknologi identitas digital ini merayakan milestone dengan paket perangkat harian: Xiaomi Tumbler dengan penunjuk suhu, Sony Bluetooth Speaker, Samsung Wireless Charger, dan Premium Reed Diffuser — dipilih agar relevan dengan keseharian tim yang akrab dengan gadget.",
+          "imageAlt": "Gift box anniversary Privy berisi Xiaomi Tumbler, Sony Bluetooth Speaker, Samsung Wireless Charger, dan reed diffuser"
+        },
+        {
+          "slug": "bahar",
+          "name": "PT Bahar",
+          "text": "Firma hukum ini memilih pendekatan klasik: Branded Hardbox dengan separator, Tumbler berlogo, Greeting Card, dan Custom Paperbag. Kombinasi yang menonjolkan kesan profesional sekaligus tetap terasa personal bagi penerimanya.",
+          "imageAlt": "Branded hardbox anniversary PT Bahar berisi tumbler berlogo, greeting card, dan custom paperbag"
+        },
+        {
+          "slug": "beca-indonesia",
+          "name": "Beca Indonesia",
+          "text": "Merayakan 50 tahun perjalanan, perusahaan konsultan teknik dan advisory ini membagikan Branded Softbox berisi Xiaomi Wireless Earbuds dan Scented Candle 200g — paket yang ringan, berguna, dan menyenangkan untuk dibawa pulang.",
+          "imageAlt": "Gift box 50 tahun Beca Indonesia berisi Xiaomi Wireless Earbuds dan scented candle 200g"
+        },
+        {
+          "slug": "bpam",
+          "name": "BPAM",
+          "text": "Batavia Prosperindo Asset Management memilih paket untuk meredakan stres kerja: Branded Hardbox berisi Paint by Numbers Kit, Beleaf Seeds, Vanilla Rum Cookies, Aurora Scented Candle 100g, Brew Me Tea, dan Greeting Card.",
+          "imageAlt": "Branded hardbox anniversary BPAM berisi paint by numbers kit, bibit Beleaf, cookies, lilin aroma, dan teh"
+        },
+        {
+          "slug": "msp-group",
+          "name": "PT MSP Group",
+          "text": "Pada ulang tahun ke-17, MSP Group membagikan Branded Hardbox berisi Totebag, Tumbler, dan Greeting Card — pilihan sederhana yang menekankan fungsi harian dan pesan terima kasih tertulis.",
+          "imageAlt": "Branded hardbox ulang tahun ke-17 MSP Group berisi totebag, tumbler, dan greeting card"
+        }
+      ]
+    },
+    "needs": {
+      "title": "Gift Box yang Dibangun Mengikuti Kebutuhan Anda",
+      "lead": "Sebelum kami menyusun opsi, ada beberapa hal yang kami perlu tahu dari Anda:",
+      "items": [
+        "Kelompok penerima dan tahun milestone — apakah gift ditujukan untuk seluruh karyawan, kelompok dengan masa kerja tertentu, klien, partner, atau kombinasi ketiganya, dan anniversary ke berapa yang sedang dirayakan.",
+        "Estimasi jumlah — perkiraan unit yang dibutuhkan, termasuk kemungkinan penambahan menjelang hari acara.",
+        "Budget — anggaran per paket atau total proyek, agar opsi yang kami usulkan realistis sejak awal.",
+        "Preferensi produk dan kemasan — kategori item yang Anda bayangkan, jenis box (hardbox, softbox, atau lainnya), serta gaya visual yang diinginkan.",
+        "Kebutuhan branding atau personalisasi — penempatan logo pada item dan kemasan, penyesuaian warna brand, hingga kartu ucapan atau nama penerima.",
+        "Lokasi pengiriman dan target tanggal tiba — dikirim ke kantor pusat, ke alamat masing-masing penerima, atau kombinasi keduanya, beserta tanggal yang harus dicapai."
+      ]
+    },
+    "steps": {
+      "title": "Cara Memulai Proyek Gift Ulang Tahun Perusahaan",
+      "items": [
+        {
+          "title": "Bagikan brief",
+          "text": "Sampaikan tujuan perayaan, profil penerima, estimasi jumlah, budget, dan tanggal acara. Semakin lengkap brief, semakin cepat opsi yang bisa kami siapkan."
+        },
+        {
+          "title": "Tinjau opsi gift",
+          "text": "Tim kami memilihkan item dan mengusulkan beberapa paket sesuai brief dan anggaran Anda, lengkap dengan gambaran kemasan dan penerapan branding."
+        },
+        {
+          "title": "Konfirmasi detail proyek",
+          "text": "Finalisasi item, jumlah, desain kemasan, kebutuhan personalisasi, daftar alamat penerima, dan jadwal pengiriman."
+        },
+        {
+          "title": "Produksi setelah DP atau PO",
+          "text": "Produksi berjalan setelah DP atau PO kami terima, lalu gift dikirim ke kantor atau ke alamat tiap penerima sesuai kesepakatan."
+        }
+      ],
+      "cta": "Minta Proposal Gift Corporate"
+    },
+    "faq": {
+      "title": "Pertanyaan yang Sering Diajukan",
+      "items": [
+        {
+          "q": "Apa saja yang bisa dimasukkan ke gift box ulang tahun perusahaan?",
+          "a": "Apa pun yang sesuai brief Anda. Kami memilih dari aneka produk fungsional dan gaya hidup — mulai dari drinkware, perangkat elektronik kecil, lilin aroma, camilan, hingga item hobi — lalu menatanya dalam kemasan yang disesuaikan. Contoh nyatanya bisa Anda lihat pada proyek Privy, PT Bahar, Beca Indonesia, BPAM, dan PT MSP Group di atas."
+        },
+        {
+          "q": "Bisakah gift box memakai branding perusahaan dan tahun milestone kami?",
+          "a": "Bisa. Branding perusahaan dapat diterapkan pada seluruh item dalam gift, dan warna brand Anda akan kami terapkan pada tema keseluruhan gift box. Untuk elemen tahun milestone, sampaikan sejak awal agar masuk ke dalam desain kemasan."
+        },
+        {
+          "q": "Bisakah Studiokado menyarankan gift sesuai budget kami?",
+          "a": "Bisa. Beri tahu budget Anda, lalu kami akan menyiapkan beberapa opsi yang bisa Anda pilih. Kami juga bisa mengusulkan penyesuaian item bila komposisinya perlu disesuaikan agar tetap muat di anggaran."
+        },
+        {
+          "q": "Apakah ada jumlah minimum pemesanan?",
+          "a": "Untuk proyek corporate, pemesanan biasanya mulai dari 50 unit. Jika kebutuhan Anda lebih kecil, Anda bisa memilih item dan hampers siap kirim melalui bagian Create Hampers atau Quick Hampers."
+        },
+        {
+          "q": "Berapa lama pengerjaan proyek gift ulang tahun perusahaan?",
+          "a": "Tergantung item yang dipilih dan jumlah unitnya. Proyek yang lebih sederhana bisa selesai dalam 4–5 hari, sedangkan proyek besar bisa memakan waktu hingga 1–2 bulan. Karena itu, sebaiknya brief disampaikan jauh sebelum tanggal perayaan."
+        },
+        {
+          "q": "Bisakah gift dikirim ke alamat masing-masing karyawan dan partner?",
+          "a": "Bisa. Kami menangani pengiriman langsung ke tiap penerima — Anda hanya perlu memberikan daftar alamatnya — atau mengirim seluruh gift ke kantor Anda bila lebih praktis. Pengiriman mencakup seluruh Indonesia."
+        }
+      ]
+    },
+    "closing": {
+      "title": "Rencanakan Gift Ulang Tahun Perusahaan bersama Studiokado",
+      "text": "Anniversary berikutnya layak dirayakan dengan gift yang dipikirkan, bukan dipesan tergesa-gesa. Ceritakan brief Anda, dan tim kami akan membantu menyusun paket yang sesuai penerima, identitas brand, dan anggaran — dari pemilihan item hingga pengiriman ke tangan penerimanya.",
+      "cta": "Hubungi Tim Corporate Gifting"
+    },
+    "detailCta": {
+      "title": "Merencanakan Gift Ulang Tahun Perusahaan?",
+      "text": "Sampaikan tanggal, jumlah, dan budget Anda — kami siapkan konsepnya untuk Anda."
+    }
+  },
+  "company-events": {
+    "label": "Acara Perusahaan",
+    "meta": {
+      "title": "Souvenir Acara Perusahaan untuk Event yang Berkesan",
+      "description": "Souvenir acara perusahaan untuk seminar, launching, dan gathering: gift box custom dengan branding perusahaan, dipilih sesuai brief dan budget Anda."
+    },
+    "hero": {
+      "title": "Souvenir Acara Perusahaan yang Meninggalkan Kesan",
+      "tagline": "Satu acara, satu kesan yang dibawa pulang.",
+      "intro": "Setiap acara perusahaan punya tujuan: memperkenalkan produk baru, menyatukan tim, atau merayakan sesuatu yang sudah lama dikerjakan. Setelah rangkaian acara selesai, yang tersisa di tangan peserta sering kali hanya materi presentasi dan kenangan singkat. Souvenir acara perusahaan kami dirancang untuk mengisi celah itu — sebuah gift box yang dipilih sesuai brief Anda, disesuaikan dengan identitas brand, dan dibagikan tepat waktu kepada peserta, tamu, maupun tim internal.",
+      "cta": "Diskusikan Proyek Souvenir Event Anda",
+      "imageAlt": "Gift box souvenir acara perusahaan berisi notebook, tumbler, dan kartu ucapan dengan kemasan berlogo di atas meja"
+    },
+    "tailored": {
+      "title": "Souvenir Acara Perusahaan yang Disesuaikan dengan Brief",
+      "paragraphs": [
+        "Acara perusahaan jarang berdiri sendiri. Ada seminar dan konferensi yang pesertanya datang dari luar kota, ada peluncuran produk yang harus meninggalkan impresi pada media dan mitra, ada gathering internal yang jadi momen apresiasi tim, dan ada perayaan hari besar yang menuntut souvenir bernuansa khusus. Setiap jenis acara membawa audiens, durasi, dan ekspektasi yang berbeda — dan souvenir yang tepat seharusnya mengikuti perbedaan itu, bukan sekadar menempel logo pada satu jenis barang.",
+        "Karena itu, titik awal kami selalu brief Anda. Tim kami memilih item dari beragam kategori produk yang bisa disesuaikan dengan industri, tema acara, dan profil peserta, lalu mengajukan beberapa opsi yang realistis terhadap budget yang Anda tetapkan. Branding perusahaan dapat diterapkan pada item maupun tema gift box, termasuk penyesuaian warna brand agar keseluruhan kemasan terasa sebagai satu kesatuan. Untuk acara yang butuh sentuhan personal — misalnya ucapan dari manajemen atau nama peserta — kami juga menyiapkan kartu ucapan dan penyesuaian per penerima."
+      ]
+    },
+    "ideas": {
+      "title": "Ide Souvenir untuk Berbagai Acara Perusahaan",
+      "items": [
+        {
+          "title": "Seminar & Conference Kit",
+          "text": "Paket untuk peserta yang datang, duduk, dan membawa pulang sesuatu yang berguna: alat tulis, notebook, hingga aksesori yang dipakai selama acara. Fokusnya kepraktisan, karena peserta cenderung membawa pulang barang yang langsung terpakai."
+        },
+        {
+          "title": "Product Launch Set",
+          "text": "Souvenir yang mengikuti tema peluncuran, dengan kemasan yang menonjolkan identitas produk baru. Cocok untuk tamu undangan, mitra, dan media yang perlu mengingat pesan utama acara."
+        },
+        {
+          "title": "Internal Gathering Box",
+          "text": "Paket untuk tim internal saat annual meeting atau gathering: item yang dipakai sehari-hari di kantor, dikemas rapi dan dibagikan merata. Pilihannya cenderung fungsional agar tetap terasa relevan setelah acara selesai."
+        },
+        {
+          "title": "Milestone & Hari Besar Set",
+          "text": "Souvenir untuk acara yang berangkat dari momen tertentu — hari besar nasional, kampanye internal, atau peringatan yang selaras dengan nilai organisasi. Desain dan item disesuaikan dengan tema momen tersebut."
+        }
+      ]
+    },
+    "projects": {
+      "title": "Proyek Souvenir Acara Perusahaan",
+      "items": [
+        {
+          "slug": "sinarmas-mining",
+          "name": "Sinarmas Mining",
+          "text": "Untuk momen digitalisasi perusahaan, kami menyiapkan Branded Hardbox berisi Lanyard, Collapsible Cup, Ring Notebook, Custom Pin, Xiaomi Wireless Earbuds, USB Flash Disk, Bomber Jacket, dan Greeting Card. Kombinasi ini menggabungkan perlengkapan acara, gadget, dan apparel dalam satu kemasan.",
+          "imageAlt": "Branded hardbox souvenir acara Sinarmas Mining berisi lanyard, collapsible cup, notebook, earbuds, flash disk, dan bomber jacket"
+        },
+        {
+          "slug": "sriwijaya-tol",
+          "name": "Waskita Sriwijaya Tol",
+          "text": "Proyek ini menonjolkan kesan premium lewat palet hitam: Branded Hardbox berisi Parker Pen dengan Custom Engraving, Ring Notebook, Travel Mug, dan Greeting Card. Pilihan yang cocok untuk acara resmi dengan tamu terbatas.",
+          "imageAlt": "Branded hardbox hitam berisi Parker Pen, ring notebook, travel mug, dan greeting card untuk acara Waskita Sriwijaya Tol"
+        },
+        {
+          "slug": "mercedes-benz",
+          "name": "Mercedes Benz",
+          "text": "Dua varian Branded Hardbox dengan separator: satu berisi Power Bank Veger, satu lagi berisi LED Tumbler, keduanya membawa logo Mercedes Benz Service dengan kemasan hitam berhiaskan pita senada.",
+          "imageAlt": "Branded hardbox Mercedes Benz Service hitam dengan pita berisi power bank dan LED tumbler"
+        },
+        {
+          "slug": "lionsgate",
+          "name": "Lionsgate",
+          "text": "Untuk memperkenalkan layanan streaming mereka, Lionsgate memilih Branded Hardbox berisi Xiaomi Airdots 2 dengan case berlogo, Tumbler, Movie Blanket, dan Greeting Card — paket yang dibangun di sekitar pengalaman menonton.",
+          "imageAlt": "Branded hardbox Lionsgate berisi Xiaomi Airdots 2, tumbler, movie blanket, dan greeting card"
+        },
+        {
+          "slug": "sekolah-pelita-harapan",
+          "name": "Sekolah Pelita Harapan",
+          "text": "Gift box untuk peserta acara sekolah: Branded Totebag, Notebook, Plastic Pen, Lanyard, dan Greeting Card. Sederhana, mudah dibagikan, dan tetap membawa identitas penyelenggara.",
+          "imageAlt": "Gift box acara Sekolah Pelita Harapan berisi totebag, notebook, pen, lanyard, dan greeting card"
+        }
+      ]
+    },
+    "needs": {
+      "title": "Kebutuhan Gift Box Acara yang Perlu Kami Ketahui",
+      "lead": "Sebelum menyusun opsi, ini yang kami butuhkan dari Anda:",
+      "items": [
+        "Jenis dan tema acara — seminar, konferensi, peluncuran produk, gathering internal, atau perayaan hari besar, termasuk pesan utama yang ingin disampaikan.",
+        "Profil dan estimasi jumlah peserta — siapa penerimanya (tamu undangan, peserta umum, tim internal, mitra) dan berapa unit yang diperkirakan dibutuhkan.",
+        "Budget — anggaran per paket atau total proyek, agar opsi yang kami ajukan sudah realistis sejak awal.",
+        "Preferensi item dan kemasan — kategori produk yang Anda bayangkan, jenis box (hardbox, softbox, atau format lain), serta gaya visual yang diinginkan.",
+        "Kebutuhan branding dan personalisasi — penempatan logo pada item dan kemasan, penyesuaian warna brand, serta kartu ucapan atau nama penerima.",
+        "Lokasi dan tenggat distribusi — apakah souvenir dibagikan di venue acara, dikirim ke kantor, atau dikirim ke alamat masing-masing peserta, beserta tanggal acara."
+      ]
+    },
+    "steps": {
+      "title": "Cara Memulai Proyek Souvenir Acara Perusahaan",
+      "items": [
+        {
+          "title": "Kirimkan brief acara",
+          "text": "Jelaskan tujuan acara, profil peserta, estimasi jumlah, budget, dan tanggal pelaksanaan. Semakin lengkap brief-nya, semakin cepat kami menyusun opsi."
+        },
+        {
+          "title": "Tinjau opsi souvenir",
+          "text": "Tim kami memilih item dan mengajukan beberapa paket yang sesuai dengan brief dan budget Anda, lengkap dengan gambaran kemasan dan penerapan branding."
+        },
+        {
+          "title": "Konfirmasi detail proyek",
+          "text": "Finalisasi item, jumlah unit, desain kemasan, kebutuhan personalisasi, daftar penerima, dan jadwal pengiriman."
+        },
+        {
+          "title": "Produksi dimulai setelah DP atau PO",
+          "text": "Produksi berjalan setelah kami menerima down payment atau purchase order, lalu souvenir dikirim ke lokasi acara, kantor Anda, atau alamat penerima sesuai kesepakatan."
+        }
+      ],
+      "cta": "Minta Proposal Souvenir Event"
+    },
+    "faq": {
+      "title": "Pertanyaan yang Sering Diajukan",
+      "items": [
+        {
+          "q": "Apa itu souvenir acara perusahaan?",
+          "a": "Souvenir acara perusahaan adalah paket hadiah yang dibagikan pada acara korporat — seminar, konferensi, peluncuran produk, gathering, atau perayaan hari besar — kepada peserta, tamu, mitra, atau tim internal. Isinya bisa berupa perlengkapan acara, alat tulis, gadget, apparel, hingga produk lifestyle, dikemas dalam box yang membawa identitas perusahaan."
+        },
+        {
+          "q": "Acara seperti apa yang bisa ditangani?",
+          "a": "Kami mengerjakan souvenir untuk berbagai acara, termasuk annual meeting, acara online maupun offline, peluncuran produk, dan peringatan hari besar. Contoh nyata bisa dilihat pada proyek Sinarmas Mining, Waskita Sriwijaya Tol, Mercedes Benz, Lionsgate, dan Sekolah Pelita Harapan di atas."
+        },
+        {
+          "q": "Apakah souvenir bisa memakai branding perusahaan dan tema acara?",
+          "a": "Bisa. Branding perusahaan diterapkan pada item di dalam souvenir, dan kami berupaya menyesuaikan warna brand pada keseluruhan tema gift box. Untuk elemen bertema acara — seperti logo peringatan atau desain khusus — sampaikan sejak awal agar masuk ke dalam rancangan kemasan."
+        },
+        {
+          "q": "Apakah ada minimum order?",
+          "a": "Untuk proyek corporate, pesanan umumnya mulai dari 50 unit. Jika kebutuhan Anda lebih kecil, Anda dapat memilih item dan hampers siap kirim melalui bagian Create Hampers atau Quick Hampers."
+        },
+        {
+          "q": "Berapa lama pengerjaan souvenir acara?",
+          "a": "Tergantung item yang dipilih dan jumlah unit. Proyek sederhana bisa selesai dalam 4–5 hari, sedangkan proyek yang lebih besar dapat memakan waktu hingga 1–2 bulan. Karena itu, brief sebaiknya dikirim jauh sebelum tanggal acara."
+        },
+        {
+          "q": "Apakah souvenir bisa dikirim ke lokasi acara atau ke masing-masing peserta?",
+          "a": "Bisa. Kami menangani pengiriman langsung ke lokasi acara, ke kantor Anda, atau ke alamat setiap penerima — Anda cukup memberikan daftarnya. Pengiriman mencakup seluruh Indonesia, termasuk ke daerah yang cukup terpencil."
+        }
+      ]
+    },
+    "closing": {
+      "title": "Rencanakan Souvenir Acara Anda Bersama Studiokado",
+      "text": "Acara yang baik layak ditutup dengan souvenir yang dipikirkan, bukan yang dipesan tergesa-gesa. Sampaikan brief acara Anda dan tim kami akan membantu menyusun paket yang sesuai dengan peserta, identitas brand, dan budget Anda — mulai dari pemilihan item hingga pengiriman ke tangan penerima.",
+      "cta": "Hubungi Tim Corporate Gifting Kami"
+    },
+    "detailCta": {
+      "title": "Merencanakan Souvenir Acara Perusahaan?",
+      "text": "Sampaikan tanggal, jumlah, dan budget Anda — kami siapkan konsepnya untuk Anda."
+    }
+  },
+  "employee-appreciation": {
+    "label": "Apresiasi Karyawan",
+    "meta": {
+      "title": "Hadiah Apresiasi Karyawan Custom untuk Tim Anda",
+      "description": "Hadiah apresiasi karyawan custom untuk tim Anda: gift box berisi item fungsional dan relaksasi dengan branding perusahaan, sesuai brief dan budget."
+    },
+    "hero": {
+      "title": "Hadiah Apresiasi Karyawan yang Benar-Benar Terasa",
+      "tagline": "Bukan sekadar hadiah, tapi tanda bahwa kerja mereka diperhatikan.",
+      "intro": "Setiap tim punya ritme kerja yang tidak selalu terlihat dari luar: tenggat yang bergeser, rapat yang menumpuk, dan pekerjaan rutin yang harus tetap selesai. Hadiah apresiasi karyawan kami dirancang untuk hadir di tengah ritme itu — sebuah gift box yang dipilih sesuai kebutuhan tim Anda, membawa identitas perusahaan, dan sampai ke tangan penerima tepat waktu. Tujuannya sederhana: memastikan apresiasi tidak berhenti sebagai kalimat di email, tetapi bisa dipegang dan dipakai sehari-hari.",
+      "cta": "Diskusikan Proyek Apresiasi Karyawan Anda",
+      "imageAlt": "Gift box hadiah apresiasi karyawan berisi mug, kopi, camilan, dan kartu ucapan dengan kemasan berlogo perusahaan"
+    },
+    "tailored": {
+      "title": "Hadiah Apresiasi Karyawan yang Disesuaikan dengan Brief",
+      "paragraphs": [
+        "Apresiasi karyawan bukan satu momen tunggal. Ada apresiasi rutin yang ingin menjaga semangat tim sepanjang tahun, ada pengakuan atas pencapaian tertentu, ada perayaan ulang tahun karyawan, dan ada penghargaan atas masa kerja yang sudah berjalan lama. Setiap konteks membawa kebutuhan yang berbeda: tim lapangan butuh barang yang tahan dipakai, tim kantor cenderung menghargai item yang mendukung rutinitas meja kerja, sementara tim yang bekerja dengan tekanan tinggi sering lebih menghargai paket yang membantu mereka beristirahat.",
+        "Karena itu kami selalu mulai dari brief Anda, bukan dari satu daftar produk tetap. Tim kami memilih item dari beragam kategori yang bisa disesuaikan dengan profil penerima, budaya perusahaan, dan jenis apresiasi yang ingin disampaikan, lalu mengajukan beberapa opsi yang masuk akal terhadap budget yang Anda tetapkan. Branding perusahaan dapat diterapkan pada item di dalam gift box, dan warna brand diupayakan masuk ke keseluruhan tema kemasan. Untuk apresiasi yang lebih personal, kami juga menyiapkan kartu ucapan hingga penyesuaian per penerima — termasuk pencetakan nama karyawan pada item tertentu, seperti yang kami kerjakan untuk Multi Bintang."
+      ]
+    },
+    "ideas": {
+      "title": "Ide Hadiah Apresiasi Karyawan",
+      "items": [
+        {
+          "title": "Daily Essentials Kit",
+          "text": "Paket berisi barang yang dipakai setiap hari kerja: tumbler, botol minum, alat tulis, atau aksesori kerja lainnya. Pilihan paling aman untuk apresiasi rutin karena hampir selalu terpakai dan mudah dibagikan merata."
+        },
+        {
+          "title": "Relaxation & Wind-Down Box",
+          "text": "Paket untuk membantu karyawan beristirahat setelah hari kerja yang padat: lilin aromaterapi, kopi atau teh, camilan, hingga perlengkapan mandi. Cocok untuk tim dengan beban kerja tinggi atau sebagai penutup periode sibuk."
+        },
+        {
+          "title": "Recognition & Milestone Set",
+          "text": "Paket yang lebih formal untuk pengakuan pencapaian atau masa kerja, dengan item berkualitas dan kemasan yang terasa istimewa. Biasanya diberikan dalam jumlah terbatas kepada penerima tertentu."
+        },
+        {
+          "title": "Personalised Name Set",
+          "text": "Paket yang menempatkan sentuhan personal sebagai pusatnya: nama penerima pada mug atau item lain, ditambah kartu ucapan bertuliskan pesan langsung. Membuat apresiasi terasa ditujukan untuk orang tersebut, bukan untuk kelompok."
+        }
+      ]
+    },
+    "projects": {
+      "title": "Proyek Hadiah Apresiasi Karyawan",
+      "items": [
+        {
+          "slug": "akrivia",
+          "name": "Akrivia HCM",
+          "text": "Akrivia memakai pendekatan yang paling dekat dengan ide \"appreciation kit\": Branded Corrugated Box berisi Calendar, Ceramic Mug, TANAMERA Tubruk Arabica, 3x Mini Ritter Sport, dan Greeting Card. Kombinasi ini berbicara tentang hal-hal kecil yang dinikmati saat bekerja — kopi, cokelat, dan meja kerja yang tertata.",
+          "imageAlt": "Employee appreciation kit Akrivia HCM berisi kalender, ceramic mug, kopi Arabica, cokelat Ritter Sport, dan greeting card dalam branded corrugated box"
+        },
+        {
+          "slug": "pertamina-kilang-international",
+          "name": "Pertamina Kilang International",
+          "text": "Untuk mengapresiasi dedikasi tim, Pertamina Kilang International memilih paket yang menekankan kegunaan harian: Branded Hardbox with Separator berisi Foldable Umbrella, 24Bottles, Powerbank, E-money, dan Greeting Card.",
+          "imageAlt": "Branded hardbox with separator berisi payung lipat, botol 24Bottles, powerbank, e-money, dan greeting card untuk karyawan Pertamina Kilang International"
+        },
+        {
+          "slug": "bank-indonesia",
+          "name": "Bank Indonesia",
+          "text": "Bank Indonesia memilih item yang menemani waktu istirahat: Tumbler, Pocket Handsanitizer, Metal Pen with storage box, TJ Honey, Chocolate Chip Cookies, dan 2x Tea Tubes — paket yang mengarah pada secangkir teh hangat setelah jam kerja.",
+          "imageAlt": "Gift box apresiasi karyawan Bank Indonesia berisi tumbler, hand sanitizer, metal pen, madu TJ Honey, cookies, dan dua tube teh"
+        },
+        {
+          "slug": "general-electric",
+          "name": "General Electric",
+          "text": "General Electric menggabungkan gadget dan relaksasi dalam satu box: Xiaomi Airdots 2, Melts with Crunch, Soap Bar, Tea Tube, Custom Bowl, Scented Candle, dan Greeting Card.",
+          "imageAlt": "Gift box apresiasi karyawan General Electric berisi Xiaomi Airdots 2, sabun, lilin aromaterapi, mangkuk custom, teh, dan camilan"
+        },
+        {
+          "slug": "vale",
+          "name": "Vale Indonesia",
+          "text": "Vale Indonesia menempatkan perlengkapan kerja dan waktu luang berdampingan: Branded Hardbox berisi Xiaomi Airdots 2, Leather ID Cardholder with Pouch, Stojo Collapsible Cup, Tumbler, dan Greeting Card.",
+          "imageAlt": "Branded hardbox Vale Indonesia berisi Xiaomi Airdots 2, ID cardholder kulit, Stojo collapsible cup, tumbler, dan greeting card"
+        },
+        {
+          "slug": "multi-bintang",
+          "name": "Multi Bintang",
+          "text": "Proyek ini paling menonjol dari sisi personalisasi: Painting Kit, Face Mask, Custom Mug dengan nama karyawan, Stress Ball, Scented Candle, Melts with Crunch, dan Bath Salt Tube. Seluruhnya diarahkan pada satu tujuan — membantu karyawan bersantai setelah hari yang melelahkan.",
+          "imageAlt": "Gift box apresiasi karyawan Multi Bintang berisi painting kit, face mask, mug custom dengan nama karyawan, stress ball, lilin aromaterapi, dan bath salt"
+        }
+      ]
+    },
+    "needs": {
+      "title": "Kebutuhan Gift Box Apresiasi yang Perlu Kami Ketahui",
+      "lead": "Sebelum menyusun opsi, ini yang kami butuhkan dari Anda:",
+      "items": [
+        "Profil dan estimasi jumlah penerima — siapa yang menerima (seluruh karyawan, tim tertentu, atau penerima terpilih) dan berapa unit yang diperkirakan dibutuhkan.",
+        "Konteks apresiasi — apakah untuk apresiasi rutin, pengakuan pencapaian, ulang tahun karyawan, atau masa kerja, sehingga nada hadiahnya bisa disesuaikan.",
+        "Budget — anggaran per paket atau total proyek, agar opsi yang kami ajukan realistis sejak awal.",
+        "Preferensi item dan kemasan — kategori produk yang Anda bayangkan, jenis box (hardbox, softbox, corrugated, atau format lain), serta gaya visual yang diinginkan.",
+        "Kebutuhan branding dan personalisasi — penempatan logo pada item dan kemasan, penyesuaian warna brand, serta kartu ucapan atau nama penerima.",
+        "Lokasi dan tenggat distribusi — apakah gift box dibagikan di kantor, dikirim ke tiap alamat karyawan, atau kombinasi keduanya, beserta tanggal yang harus dicapai."
+      ]
+    },
+    "steps": {
+      "title": "Cara Memulai Proyek Hadiah Apresiasi Karyawan",
+      "items": [
+        {
+          "title": "Kirimkan brief apresiasi",
+          "text": "Jelaskan tujuan apresiasi, profil penerima, estimasi jumlah, budget, dan tanggal pembagian. Semakin lengkap brief-nya, semakin cepat kami menyusun opsi."
+        },
+        {
+          "title": "Tinjau opsi hadiah",
+          "text": "Tim kami memilih item dan mengajukan beberapa paket yang sesuai dengan brief dan budget Anda, lengkap dengan gambaran kemasan dan penerapan branding."
+        },
+        {
+          "title": "Konfirmasi detail proyek",
+          "text": "Finalisasi item, jumlah unit, desain kemasan, kebutuhan personalisasi, daftar penerima, dan jadwal pengiriman."
+        },
+        {
+          "title": "Produksi dimulai setelah DP atau PO",
+          "text": "Produksi berjalan setelah kami menerima down payment atau purchase order, lalu gift box dikirim ke kantor Anda atau ke alamat masing-masing penerima sesuai kesepakatan."
+        }
+      ],
+      "cta": "Minta Proposal Hadiah Apresiasi"
+    },
+    "faq": {
+      "title": "Pertanyaan yang Sering Diajukan",
+      "items": [
+        {
+          "q": "Apa itu hadiah apresiasi karyawan?",
+          "a": "Hadiah apresiasi karyawan adalah paket yang diberikan perusahaan untuk menghargai kerja, dedikasi, atau pencapaian tim — bisa berupa gift box berisi item fungsional, perlengkapan relaksasi, camilan, hingga barang yang dipersonalisasi dengan nama penerima. Bentuknya bisa diberikan secara rutin maupun pada momen tertentu."
+        },
+        {
+          "q": "Apa bedanya dengan onboarding kit atau hadiah anniversary perusahaan?",
+          "a": "Onboarding kit diberikan kepada karyawan baru sebagai penyambutan, sedangkan hadiah anniversary perusahaan biasanya terikat pada perayaan ulang tahun perusahaan. Hadiah apresiasi karyawan lebih berfokus pada penghargaan atas kontribusi yang sudah berjalan, sehingga isi dan nadanya mengikuti konteks apresiasi yang Anda tentukan."
+        },
+        {
+          "q": "Apakah ada minimum order?",
+          "a": "Untuk proyek corporate, pesanan umumnya mulai dari 50 unit. Jika kebutuhan Anda lebih kecil, Anda dapat memilih item dan hampers siap kirim melalui bagian Create Hampers atau Quick Hampers."
+        },
+        {
+          "q": "Bisakah item dipersonalisasi dengan nama karyawan?",
+          "a": "Bisa. Pada proyek Multi Bintang, kami mencetak nama karyawan pada mug di dalam paket. Sampaikan kebutuhan personalisasi sejak awal agar bisa masuk ke dalam rancangan item dan kemasan."
+        },
+        {
+          "q": "Berapa lama pengerjaan hadiah apresiasi karyawan?",
+          "a": "Tergantung item yang dipilih dan jumlah unit. Proyek sederhana bisa selesai dalam 4–5 hari, sedangkan proyek yang lebih besar dapat memakan waktu hingga 1–2 bulan."
+        },
+        {
+          "q": "Apakah gift box bisa dikirim ke alamat masing-masing karyawan?",
+          "a": "Bisa. Kami menangani pengiriman langsung ke alamat setiap penerima — Anda cukup memberikan daftarnya — atau mengirim seluruh pesanan ke kantor jika itu lebih praktis. Pengiriman mencakup seluruh Indonesia, termasuk daerah yang cukup terpencil."
+        }
+      ]
+    },
+    "closing": {
+      "title": "Rencanakan Hadiah Apresiasi Karyawan Bersama Studiokado",
+      "text": "Apresiasi yang baik datang dari pemahaman atas siapa yang menerimanya. Sampaikan brief Anda dan tim kami akan membantu menyusun paket yang sesuai dengan profil tim, identitas brand, dan budget perusahaan — mulai dari pemilihan item hingga pengiriman ke tangan penerima.",
+      "cta": "Hubungi Tim Corporate Gifting Kami"
+    },
+    "detailCta": {
+      "title": "Merencanakan Hadiah Apresiasi Karyawan?",
+      "text": "Sampaikan tanggal, jumlah, dan budget Anda — kami siapkan konsepnya untuk Anda."
+    }
+  },
+  "client-appreciation": {
+    "label": "Apresiasi Klien",
+    "meta": {
+      "title": "Hadiah Apresiasi Klien yang Membangun Relasi",
+      "description": "Hadiah apresiasi klien berupa gift box custom dan hamper artisan, dengan branding perusahaan dan pengiriman ke seluruh Indonesia sesuai brief Anda."
+    },
+    "hero": {
+      "title": "Hadiah Apresiasi Klien yang Menjaga Relasi Tetap Hidup",
+      "tagline": "Relasi bisnis tumbuh dari hal-hal kecil yang diingat.",
+      "intro": "Klien tidak hanya menilai perusahaan dari hasil kerja, tetapi juga dari cara perusahaan memperlakukan mereka di luar proyek. Hadiah apresiasi klien kami dirancang untuk momen-momen itu: akhir tahun, ulang tahun perusahaan klien, atau sekadar jeda di tengah kerja sama yang sudah berjalan lama. Setiap paket dipilih sesuai brief Anda, membawa identitas perusahaan, dan dikirim langsung ke tangan penerima — agar apresiasi terasa nyata, bukan sekadar formalitas.",
+      "cta": "Diskusikan Proyek Apresiasi Klien Anda",
+      "imageAlt": "Gift box hadiah apresiasi klien berisi camilan artisan, teh, dan kartu ucapan dengan kemasan berlogo perusahaan"
+    },
+    "tailored": {
+      "title": "Hadiah Apresiasi Klien yang Disesuaikan dengan Brief",
+      "paragraphs": [
+        "Bentuk apresiasi klien sangat beragam. Ada perusahaan yang ingin mengirim hamper di musim perayaan, ada yang memilih momen ulang tahun klien, ada yang ingin berterima kasih setelah proyek besar selesai, dan ada yang menjaga relasi lewat pengiriman rutin sepanjang tahun. Penerimanya pun tidak selalu seragam: sebagian klien adalah kontak harian di level operasional, sebagian lagi eksekutif yang mengambil keputusan. Nada hadiah untuk keduanya sebaiknya berbeda.",
+        "Karena itu kami mulai dari brief Anda, bukan dari satu paket siap pakai. Tim kami memilih item dari beragam kategori — makanan dan minuman artisan, perlengkapan meja kerja, gadget, hingga produk lifestyle — lalu mengajukan beberapa opsi yang sesuai dengan profil penerima dan budget yang Anda tetapkan. Branding perusahaan diterapkan pada item di dalam paket, dan warna brand diupayakan masuk ke keseluruhan tema kemasan. Untuk pengiriman ke banyak kontak di kota berbeda, kami juga menangani distribusi langsung ke alamat masing-masing penerima."
+      ]
+    },
+    "ideas": {
+      "title": "Ide Hadiah Apresiasi Klien",
+      "items": [
+        {
+          "title": "Artisan Food & Beverage Hamper",
+          "text": "Paket berisi camilan, kopi, teh, dan sajian artisan yang dinikmati bersama. Cocok untuk klien yang menghargai pengalaman mencicipi, dan mudah disesuaikan dengan preferensi rasa maupun kebutuhan bebas alkohol."
+        },
+        {
+          "title": "Desk Essentials Set",
+          "text": "Paket berisi notebook, pen, travel mug, atau cardholder dalam kemasan ber-branding. Pilihan yang aman untuk relasi profesional karena dipakai sehari-hari dan tidak memerlukan penyesuaian khusus."
+        },
+        {
+          "title": "Gadget & Utility Box",
+          "text": "Paket dengan speaker, powerbank, wireless charger, atau tumbler sebagai inti. Terasa lebih bernilai bagi klien yang bekerja mobile dan sering berurusan dengan perangkat elektronik."
+        },
+        {
+          "title": "Lifestyle & Wind-Down Set",
+          "text": "Paket yang mengarah pada waktu luang: lilin aromaterapi, teh, cokelat, hingga tote bag. Cocok untuk klien yang sudah cukup dekat dan menghargai sentuhan personal."
+        }
+      ]
+    },
+    "projects": {
+      "title": "Proyek Hadiah Apresiasi Klien",
+      "items": [
+        {
+          "slug": "philip-morris",
+          "name": "Philip Morris",
+          "text": "Untuk menyampaikan terima kasih kepada mitra bisnisnya, Philip Morris memilih large gift basket berisi aneka artisan snack: Momentea English Breakfast tea, brownies, Yava Cashew Cacao Pack, dan D'Lanier Almond Praline. Pendekatannya bukan pada gadget, melainkan pada pengalaman menikmati camilan bersama.",
+          "imageAlt": "Large gift basket apresiasi klien Philip Morris berisi teh Momentea, brownies, Yava Cashew Cacao, dan D'Lanier Almond Praline"
+        },
+        {
+          "slug": "tik-tok",
+          "name": "TikTok",
+          "text": "TikTok memilih paket yang membantu penerima beristirahat: Hardbox with Branded Sleeve berisi Mug with Company Branding, Brew Me Tea, Scented Candle, KAKAW Almond Milk Chocolate, dan Greeting Card — kombinasi yang cocok untuk klien di industri yang bergerak cepat.",
+          "imageAlt": "Branded hardbox dengan sleeve TikTok berisi mug berlogo, teh Brew Me Tea, lilin aromaterapi, cokelat KAKAW, dan greeting card"
+        },
+        {
+          "slug": "alibaba-cloud",
+          "name": "Alibaba Cloud",
+          "text": "Alibaba Cloud menekankan kegunaan: Branded Hardbox with Separator berisi Calendar, Speaker, Powerbank, dan Greeting Card. Paket yang rapi, praktis, dan tetap terasa istimewa saat dibuka.",
+          "imageAlt": "Branded hardbox with separator Alibaba Cloud berisi kalender, speaker, powerbank, dan greeting card"
+        },
+        {
+          "slug": "orica-x-kaltim",
+          "name": "Orica x Kaltim",
+          "text": "Proyek kolaborasi dua perusahaan ini diwujudkan dalam Branded Hardbox berisi Wireless Charger, Tumbler, dan Greeting Card. Item dipilih karena dipakai setiap hari, sekaligus mendukung meja kerja yang lebih tertata.",
+          "imageAlt": "Branded hardbox Orica x Kaltim berisi wireless charger, tumbler, dan greeting card"
+        },
+        {
+          "slug": "darwinbox",
+          "name": "Darwinbox",
+          "text": "Darwinbox menggabungkan perlengkapan kerja dan camilan: Branded Hardbox berisi Travel Mug, KAKAW Premium Chocolate, Vanilla Rum Cookies yang bebas alkohol, Luggage Tag with Pouch, dan Greeting Card.",
+          "imageAlt": "Branded hardbox Darwinbox berisi travel mug, cokelat KAKAW, cookies vanilla rum bebas alkohol, luggage tag, dan greeting card"
+        },
+        {
+          "slug": "linkedin",
+          "name": "LinkedIn",
+          "text": "LinkedIn memilih paket yang sederhana dan mudah dibawa: Branded Corrugated Box berisi Tote Bag dan Tumbler. Dua item yang menemani aktivitas profesional sehari-hari, dengan logo yang tetap terlihat.",
+          "imageAlt": "Branded corrugated box LinkedIn berisi tote bag putih berlogo dan tumbler"
+        }
+      ]
+    },
+    "needs": {
+      "title": "Kebutuhan Gift Box Apresiasi Klien yang Perlu Kami Ketahui",
+      "lead": "Sebelum menyusun opsi, ini yang kami butuhkan dari Anda:",
+      "items": [
+        "Profil dan estimasi jumlah klien — siapa penerimanya (kontak operasional, eksekutif, mitra, atau campuran) dan berapa unit yang diperkirakan dibutuhkan.",
+        "Momen apresiasi — apakah untuk akhir tahun, ulang tahun klien, penutupan proyek, atau pengiriman rutin, sehingga nada dan isi paket bisa disesuaikan.",
+        "Budget — anggaran per paket atau total proyek, agar opsi yang kami ajukan realistis sejak awal.",
+        "Preferensi item dan kemasan — kategori produk yang Anda bayangkan (makanan, perlengkapan kerja, gadget, atau lifestyle), jenis kemasan, serta gaya visual yang diinginkan.",
+        "Kebutuhan branding dan personalisasi — penempatan logo pada item dan kemasan, penyesuaian warna brand, serta kartu ucapan atau nama penerima.",
+        "Lokasi dan tenggat pengiriman — apakah paket dikirim ke kantor Anda untuk dibagikan, atau langsung ke alamat setiap klien, beserta tanggal yang harus dicapai."
+      ]
+    },
+    "steps": {
+      "title": "Cara Memulai Proyek Hadiah Apresiasi Klien",
+      "items": [
+        {
+          "title": "Kirimkan brief apresiasi",
+          "text": "Jelaskan tujuan apresiasi, profil klien, estimasi jumlah, budget, dan tanggal pengiriman. Semakin lengkap brief-nya, semakin cepat kami menyusun opsi."
+        },
+        {
+          "title": "Tinjau opsi hadiah",
+          "text": "Tim kami memilih item dan mengajukan beberapa paket yang sesuai dengan brief dan budget Anda, lengkap dengan gambaran kemasan dan penerapan branding."
+        },
+        {
+          "title": "Konfirmasi detail proyek",
+          "text": "Finalisasi item, jumlah unit, desain kemasan, kebutuhan personalisasi, daftar penerima, dan jadwal pengiriman."
+        },
+        {
+          "title": "Produksi dimulai setelah DP atau PO",
+          "text": "Produksi berjalan setelah kami menerima down payment atau purchase order, lalu paket dikirim ke kantor Anda atau langsung ke alamat setiap penerima sesuai kesepakatan."
+        }
+      ],
+      "cta": "Minta Proposal Hadiah Apresiasi Klien"
+    },
+    "faq": {
+      "title": "Pertanyaan yang Sering Diajukan",
+      "items": [
+        {
+          "q": "Apa itu hadiah apresiasi klien?",
+          "a": "Hadiah apresiasi klien adalah paket yang diberikan perusahaan kepada pelanggan atau mitra bisnis sebagai tanda terima kasih. Bentuknya bisa gift box berisi perlengkapan kerja, hamper makanan dan minuman, gadget, atau produk lifestyle, dengan kemasan yang membawa identitas perusahaan."
+        },
+        {
+          "q": "Kapan waktu yang tepat untuk mengirim apresiasi klien?",
+          "a": "Tidak ada satu waktu yang wajib. Sebagian perusahaan memilih akhir tahun dan musim perayaan, sebagian menyesuaikan dengan ulang tahun perusahaan klien, penutupan proyek, atau momen kemitraan tertentu. Yang penting, pengiriman direncanakan cukup awal agar tiba tepat waktu."
+        },
+        {
+          "q": "Apakah bisa memilih paket tanpa alkohol?",
+          "a": "Bisa. Kami menyesuaikan isi paket dengan brief Anda, termasuk menghindari item tertentu. Sebagai gambaran, proyek Darwinbox memakai Vanilla Rum Cookies yang bebas alkohol, sementara TikTok dan Philip Morris memilih teh, cokelat, dan camilan."
+        },
+        {
+          "q": "Apakah ada minimum order?",
+          "a": "Untuk proyek corporate, pesanan umumnya mulai dari 50 unit. Jika kebutuhan Anda lebih kecil, Anda dapat memilih item dan hampers siap kirim melalui bagian Create Hampers atau Quick Hampers."
+        },
+        {
+          "q": "Berapa lama pengerjaan hadiah apresiasi klien?",
+          "a": "Tergantung item yang dipilih dan jumlah unit. Proyek sederhana bisa selesai dalam 4–5 hari, sedangkan proyek yang lebih besar dapat memakan waktu hingga 1–2 bulan."
+        },
+        {
+          "q": "Apakah paket bisa dikirim langsung ke alamat masing-masing klien?",
+          "a": "Bisa. Kami menangani pengiriman langsung ke alamat setiap penerima — Anda cukup memberikan daftarnya — atau mengirim seluruh pesanan ke kantor Anda untuk dibagikan. Pengiriman mencakup seluruh Indonesia, termasuk daerah yang cukup terpencil."
+        }
+      ]
+    },
+    "closing": {
+      "title": "Rencanakan Hadiah Apresiasi Klien Bersama Studiokado",
+      "text": "Apresiasi yang baik terasa dirancang untuk penerimanya, bukan diambil dari rak. Sampaikan brief Anda dan tim kami akan membantu menyusun paket yang sesuai dengan profil klien, identitas brand, dan budget perusahaan — mulai dari pemilihan item hingga pengiriman ke tangan mereka.",
+      "cta": "Hubungi Tim Corporate Gifting Kami"
+    },
+    "detailCta": {
+      "title": "Merencanakan Hadiah Apresiasi Klien?",
+      "text": "Sampaikan tanggal, jumlah, dan budget Anda — kami siapkan konsepnya untuk Anda."
+    }
+  },
+  "year-end-gifting": {
+    "label": "Hadiah Akhir Tahun",
+    "meta": {
+      "title": "Hadiah Akhir Tahun Perusahaan yang Berkesan",
+      "description": "Hadiah akhir tahun perusahaan: gift box custom berisi item relaksasi dan perlengkapan kerja, branding perusahaan, kirim ke seluruh Indonesia."
+    },
+    "hero": {
+      "title": "Hadiah Akhir Tahun Perusahaan yang Menutup Tahun dengan Baik",
+      "tagline": "Cara sederhana mengatakan: terima kasih sudah bertahan bersama kami tahun ini.",
+      "intro": "Desember selalu membawa dua hal sekaligus: keinginan untuk merayakan apa yang sudah selesai, dan kebutuhan untuk menjaga relasi yang membuat tahun itu berjalan. Hadiah akhir tahun perusahaan kami dirancang untuk keduanya — gift box yang dipilih sesuai brief Anda, membawa identitas brand, dan dikirim tepat waktu sebelum orang-orang menerima liburannya. Isinya bukan sekadar barang, tetapi pesan bahwa kerja sama selama setahun terakhir dicatat dan dihargai.",
+      "cta": "Diskusikan Proyek Hadiah Akhir Tahun Anda",
+      "imageAlt": "Gift box hadiah akhir tahun perusahaan berisi lilin aromaterapi, teh, dan kartu ucapan dengan kemasan berlogo"
+    },
+    "tailored": {
+      "title": "Hadiah Akhir Tahun Perusahaan yang Disesuaikan dengan Brief",
+      "paragraphs": [
+        "Akhir tahun adalah momen ketika satu paket sering harus menjangkau penerima yang sangat berbeda: klien strategis, mitra kerja, tim internal, hingga kontak harian di level operasional. Ekspektasi mereka tidak sama. Klien eksekutif mungkin menghargai kemasan yang tenang dan rapi, sementara tim internal lebih menghargai barang yang benar-benar dipakai setelah libur. Ada juga perusahaan yang ingin mengirim satu paket seragam, dan ada yang memilih dua tingkat paket agar anggaran tetap terkendali tanpa membuat penerima merasa dibedakan secara canggung.",
+        "Karena itu kami mulai dari brief Anda. Tim kami memilih item dari beragam kategori — perlengkapan relaksasi, lilin aromaterapi, perlengkapan meja kerja, alat tulis, hingga makanan dan minuman — lalu mengajukan beberapa opsi yang sesuai dengan profil penerima dan budget yang Anda tetapkan. Branding perusahaan diterapkan pada item di dalam paket, dan warna brand diupayakan masuk ke tema keseluruhan gift box, termasuk pilihan warna kemasan dan detail seperti pita atau sleeve. Untuk pengiriman ke banyak kota, kami menangani distribusi langsung ke alamat masing-masing penerima."
+      ]
+    },
+    "ideas": {
+      "title": "Ide Hadiah Akhir Tahun Perusahaan",
+      "items": [
+        {
+          "title": "Year-End Relaxation Box",
+          "text": "Paket yang berpusat pada waktu istirahat: lilin aromaterapi, eye pillow, reed diffuser, atau essential oil. Paling terasa relevan di akhir tahun, ketika penerima baru saja menutup pekerjaan besar dan mulai melambat."
+        },
+        {
+          "title": "Desk & Stationery Set",
+          "text": "Paket berisi notebook hardcover, pen, botol minum, atau tumbler dalam kemasan ber-branding. Pilihan yang aman untuk penerima campuran karena langsung terpakai saat kembali bekerja di awal tahun."
+        },
+        {
+          "title": "Home Ambience Set",
+          "text": "Paket untuk suasana rumah: lilin, diffuser, humidifier, atau teh artisan. Cocok untuk klien dan mitra yang menghargai hadiah yang dinikmati di rumah, bukan di kantor."
+        },
+        {
+          "title": "Tiered Hampers",
+          "text": "Dua varian paket dengan isi berbeda untuk dua kelompok penerima — satu versi lebih ringkas, satu versi lebih lengkap. Berguna ketika daftar penerima panjang dan komposisinya beragam."
+        }
+      ]
+    },
+    "projects": {
+      "title": "Proyek Hadiah Akhir Tahun Perusahaan",
+      "items": [
+        {
+          "slug": "xiaomi",
+          "name": "Xiaomi",
+          "text": "Xiaomi menyusun Year-End Appreciation Collection dalam Branded Hardbox with Separator bernuansa putih dan oranye, dengan logo di bagian tutup. Isinya Back Pillow with Lumbar Support, Artisan Chocolate Korté rasa cashew dan sea salt, Umbrella, Scented Candle, dan Greeting Card. Kombinasi ini bergerak dari kenyamanan fisik menuju suasana tenang — dan kemasannya sendiri jadi bagian dari pesan.",
+          "imageAlt": "Branded hardbox putih dan oranye Xiaomi berisi back pillow, cokelat artisan Korté, payung, lilin aromaterapi, dan greeting card"
+        },
+        {
+          "slug": "kearney",
+          "name": "Kearney",
+          "text": "Kearney memilih pendekatan yang lebih tenang lewat hardbox hitam berlogo: Eye Pillow with Scent, Water Bottle, Premium Hardcover Notebook, Scented Candle, dan Parker Pen. Ada keseimbangan yang jelas antara waktu istirahat dan perlengkapan kerja yang serius.",
+          "imageAlt": "Branded hardbox hitam Kearney berisi eye pillow, botol minum, notebook hardcover, lilin aromaterapi, dan Parker Pen"
+        },
+        {
+          "slug": "lamudi",
+          "name": "Lamudi",
+          "text": "Lamudi membuat dua varian hamper yang bisa disesuaikan dengan penerimanya, keduanya memakai aksen biru dan frasa \"open a new page\" untuk menyambut tahun berikutnya.\n\nVarian pertama: Branded Hardbox berisi Reed Diffuser, Essential Oil, dan Scented Candle — seluruhnya diarahkan pada suasana ruang yang menenangkan.\n\nVarian kedua: Brass Box transparan berisi Air Humidifier, Ceramic Coffee Mug, Scented Candle, Premium Artisan Tea, Wooden Coaster, dan Greeting Card — lebih lengkap, dengan teh dan mug sebagai inti momen menikmati sore.",
+          "imageAlt": "Dua varian hamper akhir tahun Lamudi, hardbox berisi reed diffuser dan essential oil serta brass box berisi air humidifier, mug keramik, teh artisan, dan greeting card"
+        }
+      ]
+    },
+    "needs": {
+      "title": "Kebutuhan Gift Box Akhir Tahun yang Perlu Kami Ketahui",
+      "lead": "Sebelum menyusun opsi, ini yang kami butuhkan dari Anda:",
+      "items": [
+        "Profil dan estimasi jumlah penerima — siapa yang menerima (klien, mitra, tim internal, atau campuran) dan berapa unit yang diperkirakan dibutuhkan.",
+        "Komposisi penerima — apakah akan memakai satu paket seragam atau beberapa tingkatan paket, sehingga isi dan kemasannya bisa dibedakan dengan rapi.",
+        "Budget — anggaran per paket atau total proyek, agar opsi yang kami ajukan realistis sejak awal.",
+        "Preferensi item dan kemasan — kategori produk yang Anda bayangkan (relaksasi, perkakas meja, makanan dan minuman), jenis box, serta gaya visual yang diinginkan.",
+        "Kebutuhan branding dan personalisasi — penempatan logo pada item dan kemasan, penyesuaian warna brand, serta kartu ucapan atau nama penerima.",
+        "Jadwal produksi dan pengiriman — tanggal paket harus tiba, apakah dikirim ke kantor atau langsung ke alamat penerima, dan apakah ada kota yang perlu diprioritaskan."
+      ]
+    },
+    "steps": {
+      "title": "Cara Memulai Proyek Hadiah Akhir Tahun Perusahaan",
+      "items": [
+        {
+          "title": "Kirimkan brief akhir tahun",
+          "text": "Jelaskan profil penerima, estimasi jumlah, budget, dan tanggal pengiriman. Untuk pengiriman Desember, brief yang masuk lebih awal memberi ruang lebih besar untuk menyesuaikan item."
+        },
+        {
+          "title": "Tinjau opsi hadiah",
+          "text": "Tim kami memilih item dan mengajukan beberapa paket yang sesuai dengan brief dan budget Anda, lengkap dengan gambaran kemasan dan penerapan branding."
+        },
+        {
+          "title": "Konfirmasi detail proyek",
+          "text": "Finalisasi item, jumlah unit, desain kemasan, kebutuhan personalisasi, daftar penerima, dan jadwal pengiriman."
+        },
+        {
+          "title": "Produksi dimulai setelah DP atau PO",
+          "text": "Produksi berjalan setelah kami menerima down payment atau purchase order, lalu paket dikirim ke kantor Anda atau langsung ke alamat setiap penerima sesuai kesepakatan."
+        }
+      ],
+      "cta": "Minta Proposal Hadiah Akhir Tahun"
+    },
+    "faq": {
+      "title": "Pertanyaan yang Sering Diajukan",
+      "items": [
+        {
+          "q": "Apa itu hadiah akhir tahun perusahaan?",
+          "a": "Hadiah akhir tahun perusahaan adalah paket yang diberikan kepada klien, mitra, atau tim internal menjelang tutup tahun sebagai tanda terima kasih. Isinya bisa berupa perlengkapan relaksasi, alat tulis dan perlengkapan kerja, lilin aromaterapi, hingga makanan dan minuman, dalam kemasan yang membawa identitas perusahaan."
+        },
+        {
+          "q": "Kapan sebaiknya mulai menyiapkan hadiah akhir tahun?",
+          "a": "Semakin awal semakin baik, terutama jika pengirimannya menumpuk di bulan Desember. Pengerjaan proyek corporate bisa memakan waktu 4–5 hari untuk paket sederhana, tetapi proyek yang lebih besar dapat mencapai 1–2 bulan, jadi brief sebaiknya dikirim jauh sebelum tanggal pengiriman."
+        },
+        {
+          "q": "Bisakah membuat dua varian paket untuk penerima berbeda?",
+          "a": "Bisa. Lamudi, misalnya, memakai dua varian hamper: satu berisi reed diffuser, essential oil, dan scented candle; satu lagi berisi brass box dengan air humidifier, ceramic mug, scented candle, premium artisan tea, wooden coaster, dan greeting card. Pendekatan ini membantu menyesuaikan paket dengan kelompok penerima tanpa membuat prosesnya rumit."
+        },
+        {
+          "q": "Apakah ada minimum order?",
+          "a": "Untuk proyek corporate, pesanan umumnya mulai dari 50 unit. Jika kebutuhan Anda lebih kecil, Anda dapat memilih item dan hampers siap kirim melalui bagian Create Hampers atau Quick Hampers, termasuk koleksi hampers Natal dan akhir tahun."
+        },
+        {
+          "q": "Berapa lama pengerjaan hadiah akhir tahun perusahaan?",
+          "a": "Tergantung item yang dipilih dan jumlah unit. Proyek sederhana bisa selesai dalam 4–5 hari, sedangkan proyek yang lebih besar dapat memakan waktu hingga 1–2 bulan."
+        },
+        {
+          "q": "Apakah paket bisa dikirim langsung ke alamat masing-masing penerima?",
+          "a": "Bisa. Kami menangani pengiriman langsung ke alamat setiap penerima — Anda cukup memberikan daftarnya — atau mengirim seluruh pesanan ke kantor Anda untuk dibagikan. Pengiriman mencakup seluruh Indonesia, termasuk daerah yang cukup terpencil."
+        }
+      ]
+    },
+    "closing": {
+      "title": "Rencanakan Hadiah Akhir Tahun Perusahaan Bersama Studiokado",
+      "text": "Akhir tahun adalah kesempatan yang tidak terulang setiap bulan. Sampaikan brief Anda dan tim kami akan membantu menyusun paket yang sesuai dengan profil penerima, identitas brand, dan budget perusahaan — mulai dari pemilihan item hingga pengiriman ke tangan mereka sebelum tahun berganti.",
+      "cta": "Hubungi Tim Corporate Gifting Kami"
+    },
+    "detailCta": {
+      "title": "Merencanakan Hadiah Akhir Tahun Perusahaan?",
+      "text": "Sampaikan tanggal, jumlah, dan budget Anda — kami siapkan konsepnya untuk Anda."
+    }
+  }
+}

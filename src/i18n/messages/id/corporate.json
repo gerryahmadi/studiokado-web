@@ -87,10 +87,48 @@
   "portfolio": {
     "title": "Portofolio Kado Corporate",
     "description": "Jelajahi proyek corporate gifting custom yang kami buat untuk brand-brand terkemuka di berbagai industri.",
-    "cta": "Minta Konsultasi"
+    "cta": "Minta Konsultasi",
+    "viewCategory": "Lihat semua proyek {category} →"
   },
   "projectDetail": {
     "back": "Kembali ke Portofolio",
-    "related": "Proyek Terkait"
+    "related": "Proyek Terkait",
+    "breadcrumb": {
+      "home": "Beranda",
+      "corporate": "Corporate Gift",
+      "projects": "Proyek"
+    },
+    "eyebrow": "{category} — Proyek Klien",
+    "completed": "Proyek selesai: {date}",
+    "by": "Oleh Studiokado",
+    "requestQuote": "Minta Penawaran",
+    "whatsapp": "Chat via WhatsApp",
+    "whatsappMessage": "Halo Studiokado, saya ingin merencanakan corporate gift seperti proyek {project}.",
+    "detailsTitle": "Detail Proyek",
+    "details": {
+      "client": "Klien",
+      "occasion": "Momen",
+      "giftSet": "Isi Gift Set",
+      "services": "Layanan"
+    },
+    "aboutTitle": "Tentang Proyek Ini",
+    "planCta": "Rencanakan Proyek Serupa",
+    "faqTitle": "{category} — Pertanyaan yang Sering Diajukan",
+    "faqTitleGeneric": "Pertanyaan yang Sering Diajukan",
+    "ctaTitle": "Merencanakan Corporate Gift?",
+    "ctaText": "Sampaikan tanggal, jumlah, dan budget Anda — kami siapkan konsepnya untuk Anda."
+  },
+  "category": {
+    "breadcrumb": {
+      "home": "Beranda",
+      "corporate": "Corporate Gift",
+      "projects": "Semua Proyek"
+    },
+    "viewProject": "Lihat proyek →",
+    "moreProjects": "Proyek Lain di Kategori Ini",
+    "whatsapp": "Chat via WhatsApp",
+    "whatsappMessage": "Halo Studiokado, saya ingin mendiskusikan proyek gift {category}.",
+    "email": "Email",
+    "whatsappLabel": "WhatsApp"
   }
 }

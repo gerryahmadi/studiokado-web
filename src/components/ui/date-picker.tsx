@@ -27,6 +27,7 @@ export function DatePicker({
   min,
   required,
   className,
+  onChange,
   "aria-label": ariaLabel,
 }: {
   id?: string;
@@ -37,6 +38,8 @@ export function DatePicker({
   min?: string | null;
   required?: boolean;
   className?: string;
+  /** Called with the picked day (yyyy-mm-dd), or "" when cleared. */
+  onChange?: (value: string) => void;
   "aria-label"?: string;
 }) {
   const { locale } = useI18n();
@@ -81,6 +84,7 @@ export function DatePicker({
           onSelect={(d) => {
             setValue(d);
             setOpen(false);
+            onChange?.(d ? toIso(d) : "");
           }}
         />
       </PopoverContent>

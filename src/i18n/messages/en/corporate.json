@@ -87,10 +87,48 @@
   "portfolio": {
     "title": "Corporate Gift Portfolio",
     "description": "Explore custom corporate gifting projects crafted for leading brands across industries.",
-    "cta": "Request a Consultation"
+    "cta": "Request a Consultation",
+    "viewCategory": "See all {category} projects →"
   },
   "projectDetail": {
     "back": "Back to Portfolio",
-    "related": "Related Project"
+    "related": "Related Projects",
+    "breadcrumb": {
+      "home": "Home",
+      "corporate": "Corporate Gift",
+      "projects": "Projects"
+    },
+    "eyebrow": "{category} — Client Project",
+    "completed": "Project completed: {date}",
+    "by": "By Studiokado",
+    "requestQuote": "Request a Quotation",
+    "whatsapp": "Chat on WhatsApp",
+    "whatsappMessage": "Hi Studiokado, I'd like to plan a corporate gift similar to the {project} project.",
+    "detailsTitle": "Project Details",
+    "details": {
+      "client": "Client",
+      "occasion": "Occasion",
+      "giftSet": "Gift Set",
+      "services": "Services"
+    },
+    "aboutTitle": "About This Project",
+    "planCta": "Plan a Similar Project",
+    "faqTitle": "{category} — Frequently Asked Questions",
+    "faqTitleGeneric": "Frequently Asked Questions",
+    "ctaTitle": "Planning a Corporate Gift?",
+    "ctaText": "Tell us your date, quantity, and budget — we'll prepare the concept for you."
+  },
+  "category": {
+    "breadcrumb": {
+      "home": "Home",
+      "corporate": "Corporate Gift",
+      "projects": "All Projects"
+    },
+    "viewProject": "View project →",
+    "moreProjects": "More Projects in This Category",
+    "whatsapp": "Chat on WhatsApp",
+    "whatsappMessage": "Hi Studiokado, I'd like to discuss a {category} gift project.",
+    "email": "Email",
+    "whatsappLabel": "WhatsApp"
   }
 }

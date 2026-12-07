@@ -206,6 +206,13 @@
   .article-content th,
   .article-content td { @apply border border-bistre/15 px-3 py-2 text-left align-top; }
   .article-content th { @apply bg-ivory font-semibold; }
+  /* Corporate project page: "What's Inside" / "How the Project Ran" share one editor field; its
+     headings match the page's section headings. */
+  .project-content h2 { @apply mt-8 border-none pb-0 font-heading text-2xl font-normal first:mt-0 md:text-3xl; }
+  .project-content h3 { @apply mt-2 font-heading text-lg font-normal md:text-xl; }
+  .project-content h3 + p { @apply -mt-3; }
+  .project-content ul { @apply gap-x-10 sm:columns-2; }
+  .project-content li { break-inside: avoid; }
 }
 
 /* Thin warm scrollbar (journal table of contents). */

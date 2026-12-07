@@ -1,0 +1,168 @@
+{
+  "meta": {
+    "title": "Rencanakan Corporate Gift Anda",
+    "description": "Ceritakan proyek corporate gift Anda dalam lima langkah singkat — momen, jumlah, budget, branding, dan pengiriman — lalu tim kami siapkan proposalnya."
+  },
+  "title": "Rencanakan Corporate Gift Anda",
+  "intro": "Lima langkah singkat, sebagian besar cukup diketuk. Tim corporate gifting kami memakai jawaban Anda untuk menyiapkan proposal.",
+  "stepOf": "Langkah {current} dari {total}",
+  "next": "Lanjut",
+  "back": "Kembali",
+  "edit": "Ubah",
+  "required": "Pilih salah satu opsi untuk melanjutkan.",
+  "resume": {
+    "title": "Lanjutkan isian terakhir?",
+    "text": "Jawaban yang sempat Anda isi di perangkat ini masih tersimpan.",
+    "continue": "Lanjutkan",
+    "restart": "Mulai dari awal"
+  },
+  "steps": {
+    "occasion": {
+      "title": "Acaranya apa?",
+      "recipientsLabel": "Untuk siapa penerimanya?",
+      "recipientsHint": "Boleh pilih lebih dari satu"
+    },
+    "quantity": {
+      "title": "Berapa banyak & budget berapa?",
+      "quantityLabel": "Jumlah gift box",
+      "smallOrder": "Di bawah 50 unit?",
+      "smallOrderLink": "Lihat hampers siap kirim",
+      "budgetLabel": "Budget per box",
+      "estimate": "Perkiraan total: {range}",
+      "estimateNote": "Estimasi awal — angka final dari tim kami.",
+      "upTo": "hingga {value}",
+      "from": "mulai {value}"
+    },
+    "contents": {
+      "title": "Isi & branding",
+      "stylesLabel": "Gaya isi box",
+      "brandingLabel": "Branding",
+      "packagingLabel": "Kemasan",
+      "multiHint": "Boleh pilih lebih dari satu"
+    },
+    "delivery": {
+      "title": "Pengiriman & waktu",
+      "destinationLabel": "Gift dikirim ke mana?",
+      "regionsLabel": "Wilayah pengiriman",
+      "dateLabel": "Target tanggal tiba",
+      "orPickDate": "atau pilih tanggal",
+      "rushNote": "Proyek besar bisa butuh 1–2 bulan — tim kami akan konfirmasi jadwalnya."
+    },
+    "contact": {
+      "title": "Kontak Anda",
+      "name": "Nama lengkap",
+      "company": "Nama perusahaan",
+      "phone": "Nomor WhatsApp",
+      "email": "Email",
+      "methodLabel": "Cara dihubungi",
+      "note": "Catatan (opsional)",
+      "notePlaceholder": "Hal lain yang perlu kami tahu: tema, item yang dihindari, referensi…",
+      "summaryTitle": "Periksa brief Anda",
+      "submit": "Kirim Brief",
+      "submitWhatsapp": "Kirim via WhatsApp",
+      "sending": "Mengirim…",
+      "privacy": "Data ini hanya kami pakai untuk menyiapkan proposal gift Anda."
+    }
+  },
+  "summary": {
+    "title": "Brief Anda",
+    "empty": "Pilihan Anda akan muncul di sini.",
+    "occasion": "Acara",
+    "recipients": "Penerima",
+    "quantity": "Jumlah",
+    "budget": "Budget per box",
+    "estimate": "Estimasi",
+    "styles": "Isi box",
+    "branding": "Branding",
+    "packaging": "Kemasan",
+    "destination": "Dikirim ke",
+    "regions": "Wilayah",
+    "arrival": "Target tiba",
+    "contactMethod": "Dihubungi via",
+    "units": "{count} unit",
+    "show": "Lihat brief",
+    "hide": "Tutup brief"
+  },
+  "errors": {
+    "check": "Periksa kembali kolom yang ditandai."
+  },
+  "success": {
+    "title": "Terima kasih — brief Anda sudah terkirim",
+    "text": "Tim corporate gifting kami akan menghubungi Anda dalam 1×24 jam dengan pilihan gift sesuai brief Anda.",
+    "similar": "Lihat contoh proyek serupa",
+    "back": "Kembali ke Corporate Gift"
+  },
+  "whatsappIntro": "Halo Studiokado, berikut brief corporate gift saya:",
+  "options": {
+    "occasion": {
+      "client-appreciation": "Client Appreciation",
+      "employee-appreciation": "Employee Appreciation",
+      "employee-welcome-kit": "Employee Welcome Kit / Onboarding",
+      "company-anniversary": "Company Anniversary",
+      "year-end-gifting": "Year End / Seasonal Gifting",
+      "company-events": "Event / Seminar Kit",
+      "other": "Lainnya"
+    },
+    "recipients": {
+      "clients": "Klien / Partner",
+      "employees": "Karyawan",
+      "executives": "Manajemen / Eksekutif",
+      "attendees": "Peserta Event"
+    },
+    "budget": {
+      "under-150k": "Di bawah Rp150rb",
+      "150k-300k": "Rp150 – 300rb",
+      "300k-500k": "Rp300 – 500rb",
+      "500k-1m": "Rp500rb – 1jt",
+      "over-1m": "Di atas Rp1jt",
+      "unsure": "Belum tahu / fleksibel"
+    },
+    "styles": {
+      "snacks": "Snack & minuman",
+      "drinkware": "Drinkware",
+      "desk": "Alat kantor / desk",
+      "tech": "Tech / gadget",
+      "wellness": "Wellness / self-care",
+      "local": "Produk lokal / UMKM",
+      "recommend": "Belum tahu, minta rekomendasi"
+    },
+    "branding": {
+      "logo-box": "Logo di box",
+      "logo-item": "Logo di item",
+      "brand-colors": "Warna brand perusahaan",
+      "card": "Kartu ucapan",
+      "names": "Personalisasi nama per penerima",
+      "none": "Tanpa branding"
+    },
+    "packaging": {
+      "hardbox": "Hardbox",
+      "softbox": "Softbox",
+      "totebag": "Totebag",
+      "wooden": "Wooden box",
+      "recommend": "Sesuaikan rekomendasi tim"
+    },
+    "destination": {
+      "office": "Ke kantor kami saja",
+      "each": "Ke alamat tiap penerima",
+      "mixed": "Campuran keduanya"
+    },
+    "regions": {
+      "jabodetabek": "Jabodetabek",
+      "java": "Jawa",
+      "outside-java": "Luar Jawa",
+      "nationwide": "Seluruh Indonesia",
+      "international": "Internasional"
+    },
+    "timing": {
+      "asap": "Secepatnya",
+      "2-weeks": "2 minggu",
+      "1-month": "1 bulan",
+      "tentative": "Masih tentatif"
+    },
+    "contactMethod": {
+      "whatsapp": "WhatsApp",
+      "email": "Email",
+      "phone": "Telepon"
+    }
+  }
+}

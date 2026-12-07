@@ -1,0 +1,168 @@
+{
+  "meta": {
+    "title": "Plan Your Corporate Gift",
+    "description": "Tell us about your corporate gift project in five short steps — occasion, quantity, budget, branding, and delivery — and our team will prepare a proposal."
+  },
+  "title": "Plan Your Corporate Gift",
+  "intro": "Five short steps, mostly taps. Our corporate gifting team will use your answers to prepare a proposal.",
+  "stepOf": "Step {current} of {total}",
+  "next": "Next",
+  "back": "Back",
+  "edit": "Edit",
+  "required": "Please choose an option to continue.",
+  "resume": {
+    "title": "Continue your last brief?",
+    "text": "We kept the answers you started earlier on this device.",
+    "continue": "Continue",
+    "restart": "Start over"
+  },
+  "steps": {
+    "occasion": {
+      "title": "What's the occasion?",
+      "recipientsLabel": "Who will receive the gifts?",
+      "recipientsHint": "Choose any that apply"
+    },
+    "quantity": {
+      "title": "How many, and what budget?",
+      "quantityLabel": "Number of gift boxes",
+      "smallOrder": "Fewer than 50 units?",
+      "smallOrderLink": "See ready-to-ship hampers",
+      "budgetLabel": "Budget per box",
+      "estimate": "Estimated total: {range}",
+      "estimateNote": "An initial estimate only — final figures come from our team.",
+      "upTo": "up to {value}",
+      "from": "from {value}"
+    },
+    "contents": {
+      "title": "Contents & branding",
+      "stylesLabel": "What should go in the box?",
+      "brandingLabel": "Branding",
+      "packagingLabel": "Packaging",
+      "multiHint": "Choose any that apply"
+    },
+    "delivery": {
+      "title": "Delivery & timing",
+      "destinationLabel": "Where should the gifts go?",
+      "regionsLabel": "Delivery regions",
+      "dateLabel": "Target arrival",
+      "orPickDate": "or pick a date",
+      "rushNote": "Large projects can take 1–2 months — our team will confirm the schedule with you."
+    },
+    "contact": {
+      "title": "Your contact details",
+      "name": "Full name",
+      "company": "Company name",
+      "phone": "WhatsApp number",
+      "email": "Email",
+      "methodLabel": "Best way to reach you",
+      "note": "Notes (optional)",
+      "notePlaceholder": "Anything else we should know: theme, items to avoid, references…",
+      "summaryTitle": "Review your brief",
+      "submit": "Send Brief",
+      "submitWhatsapp": "Send via WhatsApp",
+      "sending": "Sending…",
+      "privacy": "We use these details only to prepare your gift proposal."
+    }
+  },
+  "summary": {
+    "title": "Your brief",
+    "empty": "Your choices will appear here as you go.",
+    "occasion": "Occasion",
+    "recipients": "Recipients",
+    "quantity": "Quantity",
+    "budget": "Budget per box",
+    "estimate": "Estimate",
+    "styles": "Box contents",
+    "branding": "Branding",
+    "packaging": "Packaging",
+    "destination": "Deliver to",
+    "regions": "Regions",
+    "arrival": "Target arrival",
+    "contactMethod": "Contact via",
+    "units": "{count} units",
+    "show": "View brief",
+    "hide": "Hide brief"
+  },
+  "errors": {
+    "check": "Please check the highlighted fields."
+  },
+  "success": {
+    "title": "Thank you — your brief has been sent",
+    "text": "Our corporate gifting team will contact you within 1×24 hours with gift options for your brief.",
+    "similar": "See similar projects",
+    "back": "Back to Corporate Gift"
+  },
+  "whatsappIntro": "Hi Studiokado, here is my corporate gift brief:",
+  "options": {
+    "occasion": {
+      "client-appreciation": "Client Appreciation",
+      "employee-appreciation": "Employee Appreciation",
+      "employee-welcome-kit": "Employee Welcome Kit / Onboarding",
+      "company-anniversary": "Company Anniversary",
+      "year-end-gifting": "Year End / Seasonal Gifting",
+      "company-events": "Event / Seminar Kit",
+      "other": "Something else"
+    },
+    "recipients": {
+      "clients": "Clients / Partners",
+      "employees": "Employees",
+      "executives": "Management / Executives",
+      "attendees": "Event attendees"
+    },
+    "budget": {
+      "under-150k": "Under Rp150k",
+      "150k-300k": "Rp150k – 300k",
+      "300k-500k": "Rp300k – 500k",
+      "500k-1m": "Rp500k – 1m",
+      "over-1m": "Over Rp1m",
+      "unsure": "Not sure yet / flexible"
+    },
+    "styles": {
+      "snacks": "Snacks & drinks",
+      "drinkware": "Drinkware",
+      "desk": "Office & desk items",
+      "tech": "Tech & gadgets",
+      "wellness": "Wellness & self-care",
+      "local": "Local / SME products",
+      "recommend": "Not sure, recommend"
+    },
+    "branding": {
+      "logo-box": "Logo on the box",
+      "logo-item": "Logo on items",
+      "brand-colors": "Company brand colours",
+      "card": "Greeting card",
+      "names": "Name per recipient",
+      "none": "No branding"
+    },
+    "packaging": {
+      "hardbox": "Hardbox",
+      "softbox": "Softbox",
+      "totebag": "Totebag",
+      "wooden": "Wooden box",
+      "recommend": "Recommend for me"
+    },
+    "destination": {
+      "office": "Our office only",
+      "each": "Each recipient's address",
+      "mixed": "A mix of both"
+    },
+    "regions": {
+      "jabodetabek": "Jabodetabek",
+      "java": "Java",
+      "outside-java": "Outside Java",
+      "nationwide": "All of Indonesia",
+      "international": "International"
+    },
+    "timing": {
+      "asap": "As soon as possible",
+      "2-weeks": "In 2 weeks",
+      "1-month": "In 1 month",
+      "tentative": "Still tentative"
+    },
+    "contactMethod": {
+      "whatsapp": "WhatsApp",
+      "email": "Email",
+      "phone": "Phone"
+    }
+  }
+}

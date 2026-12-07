@@ -34,6 +34,11 @@ const nextConfig: NextConfig = {
       { source: "/form-inquiry-personal/:path*", destination: "/inquiry-form", permanent: true },
       // The single sample project page became one page per project.
       { source: "/corporate-gift/detail", destination: "/corporate-gift/projects", permanent: false },
+      // Old site's corporate URLs. Category pages kept their URL (/corporate-hampers/all-projects/<category>);
+      // the rest moved under /corporate-gift.
+      { source: "/corporate-hampers", destination: "/corporate-gift", permanent: true },
+      { source: "/corporate-hampers/all-projects", destination: "/corporate-gift/projects", permanent: true },
+      { source: "/corporate-hampers/all-projects/:category/:slug", destination: "/corporate-gift/projects/:slug", permanent: true },
       // Create Hampers has no index page; the flow starts at the box step.
       { source: "/create-hampers", destination: "/create-hampers/package", permanent: false },
     ];

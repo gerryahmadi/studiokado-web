@@ -5,19 +5,31 @@
 // (src/i18n/messages/*/corporate.json). This file keeps the non-text config.
 
 import type { Locale } from "@/i18n/config";
+import type { Dictionary } from "@/i18n/messages/en";
 import { laravelHeaders, laravelUrl } from "./api";
 
 const img = (name: string) => `/images/corporate/${name}`;
 
 export const corporateProjectHref = (slug: string) => `/corporate-gift/projects/${encodeURIComponent(slug)}`;
 
+// Category pages keep the old site's URLs (/corporate-hampers/all-projects/<category slug>).
+export const corporateCategoryHref = (slug: string) => `/corporate-hampers/all-projects/${encodeURIComponent(slug)}`;
+
+// Step-by-step corporate brief form; `occasion` (a category slug) preselects the first step.
+export const corporateBriefHref = (occasion?: string | null) =>
+  occasion ? `/corporate-gift/brief?occasion=${encodeURIComponent(occasion)}` : "/corporate-gift/brief";
+
 // Studiokado's main WhatsApp line; used when the Laravel setting cta_whatsapp is empty.
 const FALLBACK_WHATSAPP = "6281282098155";
-export const whatsappHref = (number: string | null) => `https://wa.me/${(number || FALLBACK_WHATSAPP).replace(/\D/g, "")}`;
+export const whatsappHref = (number: string | null, text?: string) =>
+  `https://wa.me/${(number || FALLBACK_WHATSAPP).replace(/\D/g, "")}${text ? `?text=${encodeURIComponent(text)}` : ""}`;
+
+// Shown as text on the category pages and the project page call-to-action.
+export const corporateContact = { email: "corporate@studiokado.co.id", whatsapp: "+62 812-8209-8155" };
 
 export const corporateHero = {
   image: img("hero.png"), // used when no corporate banner is uploaded in the admin
-  primaryHref: "/corporate-merchandise",
+  primaryHref: "/corporate-gift/brief",
   // Laravel has no single catalog file; the merchandise catalog page stands in for it.
   secondaryHref: "/corporate-merchandise",
 };
@@ -36,9 +48,26 @@ export const corporateSpecialists = [
 ] as const;
 
 export const portfolio = {
-  ctaHref: "/corporate-merchandise",
+  ctaHref: "/corporate-gift/brief",
   cardsPerRow: 4,
 };
+
+// Copy of a category page (corporate-categories.json, editable in the CMS), keyed by CorporateCategory slug.
+export type CategoryCopy = Dictionary["corporateCategories"]["company-anniversary"];
+
+export function categoryCopy(dictionary: Dictionary, slug: string | null | undefined): CategoryCopy | null {
+  if (!slug) return null;
+  return (dictionary.corporateCategories as Record<string, CategoryCopy>)[slug] ?? null;
+}
+
+// A category page goes live once its copy has body text (an intro or the "tailored" paragraphs); until
+// then it returns 404 and nothing links to it. Employee Welcome Kit has no copy from the client yet.
+export const categoryPageLive = (copy: CategoryCopy | null): copy is CategoryCopy =>
+  Boolean(copy && (copy.hero.intro.trim() || copy.tailored.paragraphs.some((p) => p.trim())));
+
+// Category slugs whose page is live, for client components that only get a slug.
+export const liveCategorySlugs = (dictionary: Dictionary) =>
+  Object.keys(dictionary.corporateCategories).filter((slug) => categoryPageLive(categoryCopy(dictionary, slug)));
 
 export const projectDetailBackHref = "/corporate-gift/projects";
 
@@ -56,17 +85,33 @@ export type CorporateLandingResponse = {
 
 export type CorporateProjectsResponse = {
   hero_image: string | null;
+  whatsapp: string | null;
   categories: { slug: string; title: string; projects: CorporateProject[] }[];
 };
 
 export type CorporateProjectDetail = {
   slug: string;
   title: string;
+  /** Page heading (Titles tab in the admin), the client name when not set. */
+  heading: string;
   category: string | null;
+  category_slug: string | null;
   subtitle: string | null;
   images: string[];
-  // `html` is admin-authored HTML from the corporate CMS.
+  date: string | null;
+  location: string | null;
+  details: { client: string | null; occasion: string | null; gift_set: string | null; services: string | null };
+  // `about`, `content` and `sections[].html` are admin-authored HTML from the corporate CMS.
+  about: string | null;
+  /** "What's Inside" and "How the Project Ran", one rich-text field. */
+  content: string | null;
+  /** Project FAQ; empty means use the category page's FAQ. */
+  faq: { q: string; a: string }[];
+  /** Closing call-to-action of this project; empty fields fall back to the category's `detailCta`. */
+  cta: { title: string | null; text: string | null };
+  /** Legacy Content 1 / Content 2 blocks, shown while `about` and `content` are both empty. */
   sections: { title: string | null; html: string | null; image: string | null }[];
+  whatsapp: string | null;
   meta: { title: string; description: string | null };
   related: CorporateProject[];
 };
@@ -89,5 +134,25 @@ export const getCorporateProjects = async (locale: Locale) =>
   (await corporateFetch<CorporateProjectsResponse>("/api/corporate/projects", locale))!;
 
 // null when the project doesn't exist.
-export const getCorporateProject = (slug: string, locale: Locale) =>
-  corporateFetch<CorporateProjectDetail>(`/api/corporate/projects/${encodeURIComponent(slug)}`, locale);
+// Fields added to the API later are defaulted, so a response cached (or served) from before they existed
+// still renders: the web and Laravel are deployed separately.
+export const getCorporateProject = async (slug: string, locale: Locale): Promise<CorporateProjectDetail | null> => {
+  const p = await corporateFetch<Partial<CorporateProjectDetail>>(`/api/corporate/projects/${encodeURIComponent(slug)}`, locale);
+  if (!p) return null;
+  return {
+    ...p,
+    heading: p.heading ?? p.title,
+    category_slug: p.category_slug ?? null,
+    date: p.date ?? null,
+    location: p.location ?? null,
+    details: { client: null, occasion: null, gift_set: null, services: null, ...p.details },
+    about: p.about ?? null,
+    content: p.content ?? null,
+    faq: p.faq ?? [],
+    cta: { title: null, text: null, ...p.cta },
+    sections: p.sections ?? [],
+    images: p.images ?? [],
+    related: p.related ?? [],
+    whatsapp: p.whatsapp ?? null,
+  } as CorporateProjectDetail;
+};

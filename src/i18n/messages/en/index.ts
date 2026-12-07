@@ -1,12 +1,14 @@
 // English dictionary: the source of truth for the dictionary's shape.
 // Every other locale must provide exactly these keys (checked by the `satisfies Dictionary` in its index.ts).
 import about from "./about.json";
+import brief from "./brief.json";
 import account from "./account.json";
 import careers from "./careers.json";
 import cart from "./cart.json";
 import checkout from "./checkout.json";
 import common from "./common.json";
 import corporate from "./corporate.json";
+import corporateCategories from "./corporate-categories.json";
 import hamper from "./hamper.json";
 import home from "./home.json";
 import inquiry from "./inquiry.json";
@@ -24,6 +26,8 @@ const dictionary = {
   common,
   home,
   corporate,
+  corporateCategories,
+  brief,
   inquiry,
   tracking,
   shop,

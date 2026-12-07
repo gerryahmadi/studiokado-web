@@ -5,8 +5,16 @@ import { ProjectCard } from "@/components/corporate/project-card";
 import { ScrollRow } from "@/components/corporate/scroll-row";
 import { SiteShell } from "@/components/layout/site-shell";
 import { WordReveal } from "@/components/shared/reveal";
+import { format } from "@/i18n/format";
 import { getDictionary, getLocale } from "@/i18n/server";
-import { corporateHero, corporateProjectHref, getCorporateProjects, portfolio } from "@/lib/corporate-data";
+import {
+  corporateCategoryHref,
+  corporateHero,
+  corporateProjectHref,
+  getCorporateProjects,
+  liveCategorySlugs,
+  portfolio,
+} from "@/lib/corporate-data";
 
 export async function generateMetadata(): Promise<Metadata> {
   const { corporate, common } = await getDictionary();
@@ -14,7 +22,9 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 export default async function CorporateProjectsPage() {
-  const [{ hero_image, categories }, { corporate, common }] = await Promise.all([getCorporateProjects(await getLocale()), getDictionary()]);
+  const [{ hero_image, categories }, dictionary] = await Promise.all([getCorporateProjects(await getLocale()), getDictionary()]);
+  const { corporate, common } = dictionary;
+  const liveCategories = liveCategorySlugs(dictionary);
   const t = corporate.portfolio;
 
   return (
@@ -66,6 +76,14 @@ export default async function CorporateProjectsPage() {
                     </div>
                   </div>
                 </ScrollRow>
+                {liveCategories.includes(c.slug) && (
+                  <Link
+                    href={corporateCategoryHref(c.slug)}
+                    className="-mt-10 w-fit text-base text-aloeswood underline underline-offset-4 hover:text-bistre"
+                  >
+                    {format(t.viewCategory, { category: c.title })}
+                  </Link>
+                )}
               </div>
             ))}
           </div>

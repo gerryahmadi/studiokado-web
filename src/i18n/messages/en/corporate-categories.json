@@ -1,0 +1,796 @@
+{
+  "employee-welcome-kit": {
+    "label": "Employee Welcome Kit",
+    "meta": {
+      "title": "Employee Welcome Kit",
+      "description": ""
+    },
+    "hero": {
+      "title": "Employee Welcome Kit",
+      "tagline": "",
+      "intro": "",
+      "cta": "",
+      "imageAlt": ""
+    },
+    "tailored": {
+      "title": "",
+      "paragraphs": []
+    },
+    "ideas": {
+      "title": "",
+      "items": []
+    },
+    "projects": {
+      "title": "",
+      "items": []
+    },
+    "needs": {
+      "title": "",
+      "lead": "",
+      "items": []
+    },
+    "steps": {
+      "title": "",
+      "items": [],
+      "cta": ""
+    },
+    "faq": {
+      "title": "",
+      "items": []
+    },
+    "closing": {
+      "title": "",
+      "text": "",
+      "cta": ""
+    },
+    "detailCta": {
+      "title": "Planning an Employee Welcome Kit?",
+      "text": "Tell us your date, quantity, and budget — we'll prepare the concept for you."
+    }
+  },
+  "company-anniversary": {
+    "label": "Company Anniversary",
+    "meta": {
+      "title": "Corporate Anniversary Souvenirs for Every Milestone",
+      "description": "Custom corporate anniversary souvenirs and gift boxes for employees, clients, and partners. Branding to your brief, delivered across Indonesia."
+    },
+    "hero": {
+      "title": "Corporate Anniversary Souvenirs Worth Remembering",
+      "tagline": "Celebrating growth with the people who built it.",
+      "intro": "Every year a company adds is more than a number on a profile page. Behind it are the team members who stayed, the clients who trusted you with repeat work, and the partners who grew alongside you. We design corporate anniversary souvenirs as a tangible way to say thank you: a gift box chosen to your brief, dressed in your brand identity, and delivered on time into the hands of the people who earned it.",
+      "cta": "Discuss Your Anniversary Gift Project",
+      "imageAlt": "Corporate anniversary gift box containing a tumbler, speaker, and scented candle in branded packaging on a table"
+    },
+    "tailored": {
+      "title": "Corporate Anniversary Souvenirs, Tailored to Your Brief",
+      "paragraphs": [
+        "For employees, an anniversary is a reminder that their years of service have direction and are valued. For clients, the occasion confirms that the working relationship was never a one-project transaction. For partners, the celebration signals that their collaboration helped shape the company's journey. One celebration, three groups of recipients, three different ways to feel appreciated — which is why anniversary souvenirs cannot be treated like ordinary event merchandise.",
+        "How we tailor them is straightforward: we start with your brief, not a catalogue. Our team selects items that fit your industry, company culture, and recipient profile, then proposes several options that stay within the budget you set. Company branding can be applied to both the items and the gift box theme, including adjustments to your brand colours so the whole package reads as one piece. Where you need a more personal touch, we also make room for greeting cards and per-recipient customisation."
+      ]
+    },
+    "ideas": {
+      "title": "Anniversary Gift Ideas",
+      "items": [
+        {
+          "title": "Milestone Celebration Box",
+          "text": "A gift box themed around the anniversary year or logo, combining functional items with commemorative keepsakes. Ideal for handing out uniformly to the whole team at the peak of the event."
+        },
+        {
+          "title": "Premium Executive Set",
+          "text": "A formal-leaning package for strategic clients and partners: premium desk or lifestyle items in a neatly finished rigid box. Keeps the impression professional without feeling excessive."
+        },
+        {
+          "title": "Celebration Drinkware Set",
+          "text": "A branded tumbler, bottle, or drinking accessory as the centrepiece. The most-used option day to day, so your company name keeps showing up on the recipient's desk."
+        },
+        {
+          "title": "Personal Keepsake Set",
+          "text": "A package that leads with a personal touch: the recipient's name, a signed greeting card, or items tailored per recipient group. A good fit for tenure recognition and long-term relationships."
+        }
+      ]
+    },
+    "projects": {
+      "title": "Corporate Anniversary Gift Projects",
+      "items": [
+        {
+          "slug": "privy",
+          "name": "Privy",
+          "text": "This digital identity company marked its milestone with a package of everyday devices: a Xiaomi Tumbler with a temperature display, a Sony Bluetooth Speaker, a Samsung Wireless Charger, and a Premium Reed Diffuser — chosen to suit a team that lives with gadgets.",
+          "imageAlt": "Privy anniversary gift box with a Xiaomi Tumbler, Sony Bluetooth Speaker, Samsung Wireless Charger, and reed diffuser"
+        },
+        {
+          "slug": "bahar",
+          "name": "PT Bahar",
+          "text": "The law firm took a classic approach: a Branded Hardbox with a separator, a logo-bearing Tumbler, a Greeting Card, and a Custom Paperbag. A combination that underscores professionalism while still feeling personal to each recipient.",
+          "imageAlt": "PT Bahar anniversary branded hardbox with a logo tumbler, greeting card, and custom paperbag"
+        },
+        {
+          "slug": "beca-indonesia",
+          "name": "Beca Indonesia",
+          "text": "Celebrating 50 years, this engineering and advisory consultancy gave out a Branded Softbox containing Xiaomi Wireless Earbuds and a 200g Scented Candle — a package that is light, useful, and genuinely pleasant to take home.",
+          "imageAlt": "Beca Indonesia 50th anniversary gift box with Xiaomi Wireless Earbuds and a 200g scented candle"
+        },
+        {
+          "slug": "bpam",
+          "name": "BPAM",
+          "text": "Batavia Prosperindo Asset Management chose a package built for unwinding after work: a Branded Hardbox with a Paint by Numbers Kit, Beleaf Seeds, Vanilla Rum Cookies, a 100g Aurora Scented Candle, Brew Me Tea, and a Greeting Card.",
+          "imageAlt": "BPAM anniversary branded hardbox with a paint by numbers kit, Beleaf seeds, cookies, scented candle, and tea"
+        },
+        {
+          "slug": "msp-group",
+          "name": "PT MSP Group",
+          "text": "For its 17th anniversary, MSP Group distributed a Branded Hardbox containing a Totebag, a Tumbler, and a Greeting Card — a simple choice that emphasises daily usefulness and a written message of thanks.",
+          "imageAlt": "PT MSP Group 17th anniversary branded hardbox with a totebag, tumbler, and greeting card"
+        }
+      ]
+    },
+    "needs": {
+      "title": "Gift Boxes Built Around What You Need",
+      "lead": "Before we put options together, here is what we need to know from you:",
+      "items": [
+        "Recipient groups and milestone year — whether the gift is for all employees, a group with a specific tenure, clients, partners, or a mix of all three, and which anniversary is being celebrated.",
+        "Estimated quantity — the number of units you expect, including any additions closer to the event date.",
+        "Budget — your per-package or total project budget, so the options we propose are realistic from the start.",
+        "Product and packaging preferences — the item categories you have in mind, the type of box (hardbox, softbox, or another format), and the visual style you want.",
+        "Branding or personalisation needs — logo placement on items and packaging, brand colour adjustments, and greeting cards or recipient names.",
+        "Delivery locations and target arrival date — whether gifts go to a head office, to each recipient's address, or a combination of both, along with the date they must arrive by."
+      ]
+    },
+    "steps": {
+      "title": "How to Start Your Corporate Anniversary Gift Project",
+      "items": [
+        {
+          "title": "Share your brief",
+          "text": "Tell us the purpose of the celebration, who the recipients are, your estimated quantity, budget, and event date. The more complete the brief, the faster we can put options together."
+        },
+        {
+          "title": "Review the gift options",
+          "text": "Our team selects items and proposes several packages that fit your brief and budget, along with an outline of the packaging and how branding will be applied."
+        },
+        {
+          "title": "Confirm the project details",
+          "text": "Finalise items, quantities, packaging design, personalisation needs, the recipient address list, and the delivery schedule."
+        },
+        {
+          "title": "Production begins after DP or PO",
+          "text": "Production starts once we receive your down payment or purchase order, after which gifts are delivered to your office or to each recipient's address as agreed."
+        }
+      ],
+      "cta": "Request a Corporate Gift Proposal"
+    },
+    "faq": {
+      "title": "Frequently Asked Questions",
+      "items": [
+        {
+          "q": "What can go into a corporate anniversary gift box?",
+          "a": "Whatever fits your brief. We select from a wide range of functional and lifestyle products — from drinkware and small electronic devices to scented candles, snacks, and hobby items — and arrange them in packaging tailored to you. For real examples, see the Privy, PT Bahar, Beca Indonesia, BPAM, and PT MSP Group projects above."
+        },
+        {
+          "q": "Can the gift box carry our company branding and milestone year?",
+          "a": "Yes. Company branding can be applied to every item in the gift, and we will apply your brand colours to the overall theme of the gift box. For milestone-year elements, let us know from the start so they can be built into the packaging design."
+        },
+        {
+          "q": "Can Studiokado suggest gifts that fit our budget?",
+          "a": "Yes. Tell us your budget and we will prepare several options for you to choose from. We can also propose adjustments to the item mix if the composition needs to be reworked to stay within your budget."
+        },
+        {
+          "q": "Is there a minimum order quantity?",
+          "a": "For corporate projects, orders typically start at 50 units. If you need fewer, you can pick items and ready-made hampers through our Create Hampers or Quick Hampers sections."
+        },
+        {
+          "q": "How long does a corporate anniversary gift project take?",
+          "a": "It depends on the items chosen and the number of units. Simpler projects can be completed in 4–5 days, while larger projects may take up to 1–2 months. That is why it helps to share your brief well before the celebration date."
+        },
+        {
+          "q": "Can gifts be shipped to each employee's and partner's address?",
+          "a": "Yes. We handle delivery directly to each recipient — you only need to provide the address list — or ship the full order to your office if that is more practical. Delivery covers all of Indonesia."
+        }
+      ]
+    },
+    "closing": {
+      "title": "Plan Your Corporate Anniversary Gifts with Studiokado",
+      "text": "Your next anniversary deserves gifts that were thought through, not ordered in a hurry. Tell us your brief and our team will help build a package that fits your recipients, your brand identity, and your budget — from item selection through to delivery into their hands.",
+      "cta": "Contact Our Corporate Gifting Team"
+    },
+    "detailCta": {
+      "title": "Planning a Company Anniversary Gift?",
+      "text": "Tell us your date, quantity, and budget — we'll prepare the concept for you."
+    }
+  },
+  "company-events": {
+    "label": "Company Event",
+    "meta": {
+      "title": "Company Event Souvenirs That Leave a Lasting Impression",
+      "description": "Company event souvenirs for seminars, launches, and gatherings: custom gift boxes with your branding, chosen to your brief and budget in Indonesia."
+    },
+    "hero": {
+      "title": "Company Event Souvenirs That Leave a Lasting Impression",
+      "tagline": "One event, one impression worth taking home.",
+      "intro": "Every company event has a purpose: introducing a new product, bringing the team together, or celebrating something that took a long time to build. Once the programme ends, what often remains in participants' hands is a set of presentation slides and a brief memory of the day. Our company event souvenirs are designed to fill that gap — a gift box chosen to your brief, aligned with your brand identity, and handed out on time to attendees, guests, and internal teams.",
+      "cta": "Discuss Your Event Souvenir Project",
+      "imageAlt": "Company event souvenir gift box with a notebook, tumbler, and greeting card in branded packaging on a table"
+    },
+    "tailored": {
+      "title": "Company Event Souvenirs Tailored to Your Brief",
+      "paragraphs": [
+        "Company events rarely stand alone. There are seminars and conferences with participants arriving from out of town, product launches that need to leave an impression on media and partners, internal gatherings that serve as a moment of team appreciation, and national or organisational celebrations that call for souvenirs with a specific theme. Each type of event brings a different audience, duration, and expectation — and the right souvenir should follow those differences rather than simply putting a logo on one type of item.",
+        "That is why our starting point is always your brief. Our team selects items from a wide range of product categories that can be adapted to your industry, event theme, and participant profile, then proposes several options that are realistic against the budget you set. Company branding can be applied to both the items and the gift box theme, including adjustments to your brand colours so the whole package reads as one piece. For events that call for a personal touch — a message from management, or each participant's name, for instance — we also prepare greeting cards and per-recipient customisation."
+      ]
+    },
+    "ideas": {
+      "title": "Souvenir Ideas for Different Company Events",
+      "items": [
+        {
+          "title": "Seminar & Conference Kit",
+          "text": "A package for attendees who arrive, take a seat, and go home with something useful: stationery, notebooks, and accessories used during the event itself. The focus is practicality, since participants tend to keep what they can use straight away."
+        },
+        {
+          "title": "Product Launch Set",
+          "text": "Souvenirs built around the launch theme, with packaging that highlights the new product's identity. A good fit for invited guests, partners, and media who need to remember the core message of the event."
+        },
+        {
+          "title": "Internal Gathering Box",
+          "text": "A package for the team at annual meetings or gatherings: everyday office items, neatly packed and distributed evenly. The selection leans functional so it stays relevant after the event is over."
+        },
+        {
+          "title": "Milestone & Observance Set",
+          "text": "Souvenirs for events anchored to a particular moment — a national day, an internal campaign, or a commemoration that aligns with the organisation's values. The design and items follow the theme of that moment."
+        }
+      ]
+    },
+    "projects": {
+      "title": "Company Event Souvenir Projects",
+      "items": [
+        {
+          "slug": "sinarmas-mining",
+          "name": "Sinarmas Mining",
+          "text": "For the company's digitalisation milestone, we prepared a Branded Hardbox containing a Lanyard, Collapsible Cup, Ring Notebook, Custom Pin, Xiaomi Wireless Earbuds, USB Flash Disk, Bomber Jacket, and Greeting Card. The combination brings event essentials, gadgets, and apparel together in a single package.",
+          "imageAlt": "Sinarmas Mining company event branded hardbox with a lanyard, collapsible cup, notebook, earbuds, flash disk, and bomber jacket"
+        },
+        {
+          "slug": "sriwijaya-tol",
+          "name": "Waskita Sriwijaya Tol",
+          "text": "This project leaned on a premium feel through a black palette: a Branded Hardbox with a Parker Pen with Custom Engraving, a Ring Notebook, a Travel Mug, and a Greeting Card. A fitting choice for a formal event with a limited guest list.",
+          "imageAlt": "Black branded hardbox with a Parker Pen, ring notebook, travel mug, and greeting card for the Waskita Sriwijaya Tol event"
+        },
+        {
+          "slug": "mercedes-benz",
+          "name": "Mercedes Benz",
+          "text": "Two variants of a Branded Hardbox with separators: one containing a Veger Power Bank, the other an LED Tumbler, both carrying the Mercedes Benz Service logo in black packaging finished with a matching ribbon.",
+          "imageAlt": "Black Mercedes Benz Service branded hardbox with a ribbon containing a power bank and an LED tumbler"
+        },
+        {
+          "slug": "lionsgate",
+          "name": "Lionsgate",
+          "text": "To introduce their streaming service, Lionsgate chose a Branded Hardbox containing Xiaomi Airdots 2 with a branded case, a Tumbler, a Movie Blanket, and a Greeting Card — a package built around the experience of watching.",
+          "imageAlt": "Lionsgate branded hardbox with Xiaomi Airdots 2, a tumbler, a movie blanket, and a greeting card"
+        },
+        {
+          "slug": "sekolah-pelita-harapan",
+          "name": "Sekolah Pelita Harapan",
+          "text": "Gift boxes for the school event's participants: a Branded Totebag, Notebook, Plastic Pen, Lanyard, and Greeting Card. Simple, easy to distribute, and still carrying the organiser's identity.",
+          "imageAlt": "Sekolah Pelita Harapan event gift box with a totebag, notebook, pen, lanyard, and greeting card"
+        }
+      ]
+    },
+    "needs": {
+      "title": "What We Need to Know About Your Event Gift Boxes",
+      "lead": "Before we put options together, here is what we need from you:",
+      "items": [
+        "Event type and theme — seminar, conference, product launch, internal gathering, or a milestone celebration, including the main message you want to convey.",
+        "Participant profile and estimated quantity — who the recipients are (invited guests, general attendees, internal team, partners) and roughly how many units you expect to need.",
+        "Budget — your per-package or total project budget, so the options we propose are realistic from the start.",
+        "Item and packaging preferences — the product categories you have in mind, the type of box (hardbox, softbox, or another format), and the visual style you want.",
+        "Branding and personalisation needs — logo placement on items and packaging, brand colour adjustments, and greeting cards or recipient names.",
+        "Distribution locations and deadline — whether souvenirs are handed out at the venue, shipped to your office, or sent to each participant's address, along with the event date."
+      ]
+    },
+    "steps": {
+      "title": "How to Start Your Company Event Souvenir Project",
+      "items": [
+        {
+          "title": "Send us the event brief",
+          "text": "Tell us the purpose of the event, the participant profile, your estimated quantity, budget, and event date. The more complete the brief, the faster we can put options together."
+        },
+        {
+          "title": "Review the souvenir options",
+          "text": "Our team selects items and proposes several packages that fit your brief and budget, along with an outline of the packaging and how branding will be applied."
+        },
+        {
+          "title": "Confirm the project details",
+          "text": "Finalise items, quantities, packaging design, personalisation needs, the recipient list, and the delivery schedule."
+        },
+        {
+          "title": "Production begins after DP or PO",
+          "text": "Production starts once we receive your down payment or purchase order, after which souvenirs are delivered to the venue, your office, or each recipient's address as agreed."
+        }
+      ],
+      "cta": "Request an Event Souvenir Proposal"
+    },
+    "faq": {
+      "title": "Frequently Asked Questions",
+      "items": [
+        {
+          "q": "What are company event souvenirs?",
+          "a": "Company event souvenirs are gift packages distributed at corporate events — seminars, conferences, product launches, gatherings, or milestone celebrations — to attendees, guests, partners, or internal teams. The contents can range from event essentials and stationery to gadgets, apparel, and lifestyle products, packed in a box that carries the company's identity."
+        },
+        {
+          "q": "What kinds of events do you handle?",
+          "a": "We produce souvenirs for a wide range of events, including annual meetings, online and offline events, product launches, and milestone celebrations. Real examples can be seen in the Sinarmas Mining, Waskita Sriwijaya Tol, Mercedes Benz, Lionsgate, and Sekolah Pelita Harapan projects above."
+        },
+        {
+          "q": "Can the souvenirs carry our company branding and event theme?",
+          "a": "Yes. Company branding is applied to the items inside the gift, and we aim to apply your brand colours to the overall theme of the gift box. For event-specific elements — such as a milestone logo or a custom design — let us know from the start so they can be built into the packaging design."
+        },
+        {
+          "q": "Is there a minimum order quantity?",
+          "a": "For corporate projects, orders typically start at 50 units. If you need fewer, you can pick items and ready-made hampers through our Create Hampers or Quick Hampers sections."
+        },
+        {
+          "q": "How long does a company event souvenir project take?",
+          "a": "It depends on the items chosen and the number of units. Simpler projects can be completed in 4–5 days, while larger projects may take up to 1–2 months. That is why it helps to send your brief well before the event date."
+        },
+        {
+          "q": "Can souvenirs be delivered to the venue or to each participant?",
+          "a": "Yes. We handle delivery directly to the venue, to your office, or to each recipient's address — you only need to provide the list. Delivery covers all of Indonesia, including more remote areas."
+        }
+      ]
+    },
+    "closing": {
+      "title": "Plan Your Event Souvenirs with Studiokado",
+      "text": "A well-run event deserves souvenirs that were thought through, not ordered in a hurry. Send us your event brief and our team will help build a package that fits your participants, your brand identity, and your budget — from item selection through to delivery into their hands.",
+      "cta": "Contact Our Corporate Gifting Team"
+    },
+    "detailCta": {
+      "title": "Planning Company Event Souvenirs?",
+      "text": "Tell us your date, quantity, and budget — we'll prepare the concept for you."
+    }
+  },
+  "employee-appreciation": {
+    "label": "Employee Appreciation",
+    "meta": {
+      "title": "Custom Employee Appreciation Gifts for Your Team",
+      "description": "Custom employee appreciation gifts for your team: gift boxes with functional and relaxation items carrying your company branding, to your brief and budget."
+    },
+    "hero": {
+      "title": "Employee Appreciation Gifts That Genuinely Land",
+      "tagline": "Not just a gift — a sign that their work is noticed.",
+      "intro": "Every team keeps a rhythm that is not always visible from the outside: shifting deadlines, back-to-back meetings, and routine work that still has to get done. Our employee appreciation gifts are designed to sit inside that rhythm — a gift box chosen to fit your team, carrying the company's identity, and reaching recipients on time. The aim is simple: make sure appreciation does not stop at a sentence in an email, but can be held and used day to day.",
+      "cta": "Discuss Your Employee Appreciation Project",
+      "imageAlt": "Employee appreciation gift box with a mug, coffee, snacks, and a greeting card in branded packaging"
+    },
+    "tailored": {
+      "title": "Employee Appreciation Gifts Tailored to Your Brief",
+      "paragraphs": [
+        "Employee appreciation is never a single moment. There is the regular kind that keeps team morale steady through the year, recognition for a specific achievement, birthday celebrations for staff, and acknowledgement of long service. Each context brings different needs: field teams need items that hold up to daily use, office teams tend to value things that support their desk routine, while teams working under pressure often appreciate a package that helps them switch off.",
+        "That is why we always start from your brief rather than a fixed product list. Our team selects items from a wide range of categories that can be adapted to the recipient profile, company culture, and the type of appreciation you want to convey, then proposes several options that make sense against the budget you set. Company branding can be applied to the items inside the gift box, and we aim to bring your brand colours into the overall theme of the packaging. For more personal recognition, we also prepare greeting cards and per-recipient customisation — including printing an employee's name on a specific item, as we did for Multi Bintang."
+      ]
+    },
+    "ideas": {
+      "title": "Employee Appreciation Gift Ideas",
+      "items": [
+        {
+          "title": "Daily Essentials Kit",
+          "text": "A package of things used every working day: a tumbler, a water bottle, stationery, or other work accessories. The safest choice for regular appreciation because it is almost always used and easy to distribute evenly."
+        },
+        {
+          "title": "Relaxation & Wind-Down Box",
+          "text": "A package that helps employees rest after a demanding day: scented candles, coffee or tea, snacks, and bath essentials. A good fit for teams under heavy workload or as a close to a busy period."
+        },
+        {
+          "title": "Recognition & Milestone Set",
+          "text": "A more formal package for recognising achievement or length of service, with quality items and packaging that feels special. Usually given in limited numbers to specific recipients."
+        },
+        {
+          "title": "Personalised Name Set",
+          "text": "A package that puts the personal touch at its centre: the recipient's name on a mug or another item, plus a greeting card with a direct message. It makes appreciation feel addressed to that person rather than to a group."
+        }
+      ]
+    },
+    "projects": {
+      "title": "Employee Appreciation Gift Projects",
+      "items": [
+        {
+          "slug": "akrivia",
+          "name": "Akrivia HCM",
+          "text": "Akrivia took the approach closest to the idea of an \"appreciation kit\": a Branded Corrugated Box containing a Calendar, Ceramic Mug, TANAMERA Tubruk Arabica, 3x Mini Ritter Sport, and a Greeting Card. The combination speaks to the small things enjoyed while working — coffee, chocolate, and an orderly desk.",
+          "imageAlt": "Akrivia HCM employee appreciation kit with a calendar, ceramic mug, Arabica coffee, Ritter Sport chocolates, and a greeting card in a branded corrugated box"
+        },
+        {
+          "slug": "pertamina-kilang-international",
+          "name": "Pertamina Kilang International",
+          "text": "To appreciate its team's dedication, Pertamina Kilang International chose a package centred on everyday usefulness: a Branded Hardbox with Separator containing a Foldable Umbrella, 24Bottles, Powerbank, E-money, and a Greeting Card.",
+          "imageAlt": "Branded hardbox with separator containing a foldable umbrella, 24Bottles, powerbank, e-money card, and greeting card for Pertamina Kilang International employees"
+        },
+        {
+          "slug": "bank-indonesia",
+          "name": "Bank Indonesia",
+          "text": "Bank Indonesia chose items that accompany time off: a Tumbler, Pocket Handsanitizer, Metal Pen with storage box, TJ Honey, Chocolate Chip Cookies, and 2x Tea Tubes — a package that points toward a warm cup of tea after working hours.",
+          "imageAlt": "Bank Indonesia employee appreciation gift box with a tumbler, hand sanitizer, metal pen, TJ Honey, cookies, and two tea tubes"
+        },
+        {
+          "slug": "general-electric",
+          "name": "General Electric",
+          "text": "General Electric combined gadgets and relaxation in a single box: Xiaomi Airdots 2, Melts with Crunch, Soap Bar, Tea Tube, Custom Bowl, Scented Candle, and a Greeting Card.",
+          "imageAlt": "General Electric employee appreciation gift box with Xiaomi Airdots 2, soap, a scented candle, a custom bowl, tea, and snacks"
+        },
+        {
+          "slug": "vale",
+          "name": "Vale Indonesia",
+          "text": "Vale Indonesia placed work essentials and leisure side by side: a Branded Hardbox containing Xiaomi Airdots 2, a Leather ID Cardholder with Pouch, a Stojo Collapsible Cup, a Tumbler, and a Greeting Card.",
+          "imageAlt": "Vale Indonesia branded hardbox with Xiaomi Airdots 2, a leather ID cardholder, a Stojo collapsible cup, a tumbler, and a greeting card"
+        },
+        {
+          "slug": "multi-bintang",
+          "name": "Multi Bintang",
+          "text": "This project stands out for its personalisation: a Painting Kit, Face Mask, Custom Mug with the employee's name, Stress Ball, Scented Candle, Melts with Crunch, and a Bath Salt Tube. All of it is directed at one goal — helping employees unwind after a tiring day.",
+          "imageAlt": "Multi Bintang employee appreciation gift box with a painting kit, face mask, custom mug printed with an employee's name, stress ball, scented candle, and bath salt"
+        }
+      ]
+    },
+    "needs": {
+      "title": "What We Need to Know About Your Appreciation Gift Boxes",
+      "lead": "Before we put options together, here is what we need from you:",
+      "items": [
+        "Recipient profile and estimated quantity — who receives the gift (the whole company, a specific team, or selected recipients) and roughly how many units you expect to need.",
+        "The context for the appreciation — whether it is for regular recognition, an achievement, employee birthdays, or length of service, so the tone of the gift can be matched.",
+        "Budget — your per-package or total project budget, so the options we propose are realistic from the start.",
+        "Item and packaging preferences — the product categories you have in mind, the type of box (hardbox, softbox, corrugated, or another format), and the visual style you want.",
+        "Branding and personalisation needs — logo placement on items and packaging, brand colour adjustments, and greeting cards or recipient names.",
+        "Distribution locations and deadline — whether gift boxes are handed out at the office, shipped to each employee's address, or a combination of both, along with the date they need to arrive by."
+      ]
+    },
+    "steps": {
+      "title": "How to Start Your Employee Appreciation Gift Project",
+      "items": [
+        {
+          "title": "Send us the appreciation brief",
+          "text": "Tell us the purpose of the appreciation, the recipient profile, your estimated quantity, budget, and distribution date. The more complete the brief, the faster we can put options together."
+        },
+        {
+          "title": "Review the gift options",
+          "text": "Our team selects items and proposes several packages that fit your brief and budget, along with an outline of the packaging and how branding will be applied."
+        },
+        {
+          "title": "Confirm the project details",
+          "text": "Finalise items, quantities, packaging design, personalisation needs, the recipient list, and the delivery schedule."
+        },
+        {
+          "title": "Production begins after DP or PO",
+          "text": "Production starts once we receive your down payment or purchase order, after which gift boxes are delivered to your office or to each recipient's address as agreed."
+        }
+      ],
+      "cta": "Request an Appreciation Gift Proposal"
+    },
+    "faq": {
+      "title": "Frequently Asked Questions",
+      "items": [
+        {
+          "q": "What are employee appreciation gifts?",
+          "a": "Employee appreciation gifts are packages a company gives to recognise its team's work, dedication, or achievements — from gift boxes of functional items and relaxation essentials to snacks and items personalised with the recipient's name. They can be given regularly or on specific occasions."
+        },
+        {
+          "q": "How are these different from an onboarding kit or a company anniversary gift?",
+          "a": "An onboarding kit is given to new joiners as a welcome, while company anniversary gifts are tied to the company's own milestone celebration. Employee appreciation gifts focus on recognising contributions already being made, so their contents and tone follow the context you set."
+        },
+        {
+          "q": "Is there a minimum order quantity?",
+          "a": "For corporate projects, orders typically start at 50 units. If you need fewer, you can pick items and ready-made hampers through our Create Hampers or Quick Hampers sections."
+        },
+        {
+          "q": "Can items be personalised with an employee's name?",
+          "a": "Yes. In the Multi Bintang project, we printed employees' names on the mugs inside the package. Let us know your personalisation needs from the start so they can be built into the item and packaging design."
+        },
+        {
+          "q": "How long does an employee appreciation gift project take?",
+          "a": "It depends on the items chosen and the number of units. Simpler projects can be completed in 4–5 days, while larger projects may take up to 1–2 months."
+        },
+        {
+          "q": "Can gift boxes be delivered to each employee's address?",
+          "a": "Yes. We handle delivery directly to each recipient's address — you only need to provide the list — or ship the full order to your office if that is more practical. Delivery covers all of Indonesia, including more remote areas."
+        }
+      ]
+    },
+    "closing": {
+      "title": "Plan Your Employee Appreciation Gifts with Studiokado",
+      "text": "Good appreciation comes from understanding who receives it. Send us your brief and our team will help build a package that fits your team's profile, your brand identity, and your company's budget — from item selection through to delivery into their hands.",
+      "cta": "Contact Our Corporate Gifting Team"
+    },
+    "detailCta": {
+      "title": "Planning an Employee Appreciation Gift?",
+      "text": "Tell us your date, quantity, and budget — we'll prepare the concept for you."
+    }
+  },
+  "client-appreciation": {
+    "label": "Client Appreciation",
+    "meta": {
+      "title": "Client Appreciation Gifts That Keep Relationships Alive",
+      "description": "Client appreciation gifts in custom gift boxes and artisan hampers, carrying your company branding and delivered across Indonesia to your brief."
+    },
+    "hero": {
+      "title": "Client Appreciation Gifts That Keep Relationships Alive",
+      "tagline": "Business relationships grow from the small things people remember.",
+      "intro": "Clients judge a company not only by the work delivered, but by how it treats them outside the project. Our client appreciation gifts are designed for exactly those moments: the end of the year, a client's company anniversary, or simply a pause in a partnership that has been running for years. Each package is chosen to your brief, carries your company's identity, and is delivered straight into the recipient's hands — so the appreciation feels real rather than routine.",
+      "cta": "Discuss Your Client Appreciation Project",
+      "imageAlt": "Client appreciation gift box with artisan snacks, tea, and a greeting card in company-branded packaging"
+    },
+    "tailored": {
+      "title": "Client Appreciation Gifts Tailored to Your Brief",
+      "paragraphs": [
+        "Client appreciation takes many forms. Some companies want to send hampers during the festive season, some choose the client's anniversary, some say thank you once a large project closes, and others maintain the relationship through regular deliveries across the year. The recipients are not uniform either: some clients are day-to-day operational contacts, others are executives who make the decisions. The tone of the gift should differ for each.",
+        "That is why we start from your brief rather than a ready-made package. Our team selects items from a wide range of categories — artisan food and drink, desk essentials, gadgets, and lifestyle products — then proposes several options that fit the recipient profile and the budget you set. Company branding is applied to the items inside the package, and we aim to bring your brand colours into the overall theme of the packaging. For deliveries to many contacts across different cities, we also handle distribution directly to each recipient's address."
+      ]
+    },
+    "ideas": {
+      "title": "Client Appreciation Gift Ideas",
+      "items": [
+        {
+          "title": "Artisan Food & Beverage Hamper",
+          "text": "A package of snacks, coffee, tea, and artisan treats to be enjoyed together. A good fit for clients who value the experience of tasting, and easy to adapt to taste preferences or alcohol-free requirements."
+        },
+        {
+          "title": "Desk Essentials Set",
+          "text": "A package of notebooks, pens, travel mugs, or cardholders in branded packaging. A safe choice for professional relationships because the items are used daily and need no special handling."
+        },
+        {
+          "title": "Gadget & Utility Box",
+          "text": "A package built around a speaker, powerbank, wireless charger, or tumbler. It feels more substantial to clients who work on the move and deal with devices all day."
+        },
+        {
+          "title": "Lifestyle & Wind-Down Set",
+          "text": "A package pointed at time off: scented candles, tea, chocolate, and a tote bag. Best suited to clients you already know well and who value a personal touch."
+        }
+      ]
+    },
+    "projects": {
+      "title": "Client Appreciation Gift Projects",
+      "items": [
+        {
+          "slug": "philip-morris",
+          "name": "Philip Morris",
+          "text": "To thank its business partners, Philip Morris chose a large gift basket of artisan snacks: Momentea English Breakfast tea, brownies, a Yava Cashew Cacao Pack, and D'Lanier Almond Praline. The approach is not about gadgets but about the experience of sharing something good to eat.",
+          "imageAlt": "Philip Morris client appreciation gift basket with Momentea tea, brownies, Yava Cashew Cacao, and D'Lanier Almond Praline"
+        },
+        {
+          "slug": "tik-tok",
+          "name": "TikTok",
+          "text": "TikTok chose a package that helps recipients switch off: a Hardbox with Branded Sleeve containing a Mug with Company Branding, Brew Me Tea, a Scented Candle, KAKAW Almond Milk Chocolate, and a Greeting Card — a combination that suits clients in a fast-moving industry.",
+          "imageAlt": "TikTok branded hardbox with a sleeve containing a logo mug, Brew Me Tea, a scented candle, KAKAW chocolate, and a greeting card"
+        },
+        {
+          "slug": "alibaba-cloud",
+          "name": "Alibaba Cloud",
+          "text": "Alibaba Cloud emphasised usefulness: a Branded Hardbox with Separator containing a Calendar, Speaker, Powerbank, and Greeting Card. A tidy, practical package that still feels special when opened.",
+          "imageAlt": "Alibaba Cloud branded hardbox with separator containing a calendar, speaker, powerbank, and greeting card"
+        },
+        {
+          "slug": "orica-x-kaltim",
+          "name": "Orica x Kaltim",
+          "text": "This collaboration between two companies took the form of a Branded Hardbox containing a Wireless Charger, a Tumbler, and a Greeting Card. The items were chosen because they are used every day, while also supporting a tidier desk.",
+          "imageAlt": "Orica x Kaltim branded hardbox containing a wireless charger, tumbler, and greeting card"
+        },
+        {
+          "slug": "darwinbox",
+          "name": "Darwinbox",
+          "text": "Darwinbox combined work essentials with treats: a Branded Hardbox containing a Travel Mug, KAKAW Premium Chocolate, alcohol-free Vanilla Rum Cookies, a Luggage Tag with Pouch, and a Greeting Card.",
+          "imageAlt": "Darwinbox branded hardbox containing a travel mug, KAKAW chocolate, alcohol-free vanilla rum cookies, a luggage tag, and a greeting card"
+        },
+        {
+          "slug": "linkedin",
+          "name": "LinkedIn",
+          "text": "LinkedIn chose a package that is simple and easy to carry: a Branded Corrugated Box containing a Tote Bag and a Tumbler. Two items that accompany everyday professional life, with the logo still clearly visible.",
+          "imageAlt": "LinkedIn branded corrugated box containing a white logo tote bag and a tumbler"
+        }
+      ]
+    },
+    "needs": {
+      "title": "What We Need to Know About Your Client Appreciation Gift Boxes",
+      "lead": "Before we put options together, here is what we need from you:",
+      "items": [
+        "Client profile and estimated quantity — who receives the gift (operational contacts, executives, partners, or a mix) and roughly how many units you expect to need.",
+        "The occasion — whether it is for the end of the year, a client's anniversary, the close of a project, or a regular delivery, so the tone and contents can be matched.",
+        "Budget — your per-package or total project budget, so the options we propose are realistic from the start.",
+        "Item and packaging preferences — the product categories you have in mind (food, desk essentials, gadgets, or lifestyle), the type of packaging, and the visual style you want.",
+        "Branding and personalisation needs — logo placement on items and packaging, brand colour adjustments, and greeting cards or recipient names.",
+        "Delivery locations and deadline — whether packages are shipped to your office for distribution or directly to each client's address, along with the date they need to arrive by."
+      ]
+    },
+    "steps": {
+      "title": "How to Start Your Client Appreciation Gift Project",
+      "items": [
+        {
+          "title": "Send us the appreciation brief",
+          "text": "Tell us the purpose of the appreciation, the client profile, your estimated quantity, budget, and delivery date. The more complete the brief, the faster we can put options together."
+        },
+        {
+          "title": "Review the gift options",
+          "text": "Our team selects items and proposes several packages that fit your brief and budget, along with an outline of the packaging and how branding will be applied."
+        },
+        {
+          "title": "Confirm the project details",
+          "text": "Finalise items, quantities, packaging design, personalisation needs, the recipient list, and the delivery schedule."
+        },
+        {
+          "title": "Production begins after DP or PO",
+          "text": "Production starts once we receive your down payment or purchase order, after which packages are delivered to your office or directly to each recipient's address as agreed."
+        }
+      ],
+      "cta": "Request a Client Appreciation Gift Proposal"
+    },
+    "faq": {
+      "title": "Frequently Asked Questions",
+      "items": [
+        {
+          "q": "What are client appreciation gifts?",
+          "a": "Client appreciation gifts are packages a company gives to its customers or business partners as a token of thanks. They can take the form of gift boxes of desk essentials, hampers of food and drink, gadgets, or lifestyle products, in packaging that carries the company's identity."
+        },
+        {
+          "q": "When is the right time to send client appreciation gifts?",
+          "a": "There is no single required timing. Some companies choose the end of the year and the festive season, others align with a client's company anniversary, the close of a project, or a particular partnership milestone. What matters is planning the delivery early enough to arrive on time."
+        },
+        {
+          "q": "Can we choose an alcohol-free package?",
+          "a": "Yes. We adapt the contents to your brief, including avoiding specific items. As an example, the Darwinbox project used alcohol-free Vanilla Rum Cookies, while TikTok and Philip Morris chose tea, chocolate, and snacks."
+        },
+        {
+          "q": "Is there a minimum order quantity?",
+          "a": "For corporate projects, orders typically start at 50 units. If you need fewer, you can pick items and ready-made hampers through our Create Hampers or Quick Hampers sections."
+        },
+        {
+          "q": "How long does a client appreciation gift project take?",
+          "a": "It depends on the items chosen and the number of units. Simpler projects can be completed in 4–5 days, while larger projects may take up to 1–2 months."
+        },
+        {
+          "q": "Can packages be delivered directly to each client's address?",
+          "a": "Yes. We handle delivery directly to each recipient's address — you only need to provide the list — or ship the full order to your office for distribution. Delivery covers all of Indonesia, including more remote areas."
+        }
+      ]
+    },
+    "closing": {
+      "title": "Plan Your Client Appreciation Gifts with Studiokado",
+      "text": "Good appreciation feels designed for the person receiving it, not picked off a shelf. Send us your brief and our team will help build a package that fits your client profile, your brand identity, and your company's budget — from item selection through to delivery into their hands.",
+      "cta": "Contact Our Corporate Gifting Team"
+    },
+    "detailCta": {
+      "title": "Planning a Client Appreciation Gift?",
+      "text": "Tell us your date, quantity, and budget — we'll prepare the concept for you."
+    }
+  },
+  "year-end-gifting": {
+    "label": "Year-End Gifting",
+    "meta": {
+      "title": "Year-End Corporate Gifts That Close the Year Well",
+      "description": "Year-end corporate gifts: custom gift boxes with relaxation and work essentials, your company branding, delivered across Indonesia."
+    },
+    "hero": {
+      "title": "Year-End Corporate Gifts That Close the Year Properly",
+      "tagline": "A simple way to say: thank you for staying with us this year.",
+      "intro": "December always brings two things at once: the wish to celebrate what is finished, and the need to look after the relationships that made the year work. Our year-end corporate gifts are designed for both — a gift box chosen to your brief, carrying your brand identity, and delivered in time before people leave for the holidays. What is inside is more than an object; it is a message that the past year's collaboration was noticed and valued.",
+      "cta": "Discuss Your Year-End Gift Project",
+      "imageAlt": "Year-end corporate gift box with a scented candle, tea, and a greeting card in branded packaging"
+    },
+    "tailored": {
+      "title": "Year-End Corporate Gifts Tailored to Your Brief",
+      "paragraphs": [
+        "The end of the year is a moment when a single package often has to reach very different recipients: strategic clients, business partners, internal teams, and day-to-day operational contacts. Their expectations are not the same. Executive clients may value calm, tidy packaging, while internal teams value items they will actually use after the break. Some companies want to send one uniform package; others choose two tiers of gifting so the budget stays controlled without making recipients feel awkwardly ranked.",
+        "That is why we start from your brief. Our team selects items from a wide range of categories — relaxation essentials, scented candles, desk accessories, stationery, and food and drink — then proposes several options that fit the recipient profile and the budget you set. Company branding is applied to the items inside the package, and we aim to bring your brand colours into the overall theme of the gift box, including packaging colours and details such as ribbons or sleeves. For deliveries to many cities, we handle distribution directly to each recipient's address."
+      ]
+    },
+    "ideas": {
+      "title": "Year-End Corporate Gift Ideas",
+      "items": [
+        {
+          "title": "Year-End Relaxation Box",
+          "text": "A package centred on rest: scented candles, an eye pillow, a reed diffuser, or essential oil. It feels most relevant at the end of the year, when recipients have just closed out a big stretch of work and are starting to slow down."
+        },
+        {
+          "title": "Desk & Stationery Set",
+          "text": "A package of hardcover notebooks, pens, water bottles, or tumblers in branded packaging. A safe choice for mixed recipients because it gets used as soon as people return to work in the new year."
+        },
+        {
+          "title": "Home Ambience Set",
+          "text": "A package for the home: candles, diffusers, humidifiers, or artisan tea. A good fit for clients and partners who appreciate a gift enjoyed at home rather than at the office."
+        },
+        {
+          "title": "Tiered Hampers",
+          "text": "Two package variants with different contents for two groups of recipients — one more compact, one more complete. Useful when the recipient list is long and its composition is varied."
+        }
+      ]
+    },
+    "projects": {
+      "title": "Year-End Corporate Gift Projects",
+      "items": [
+        {
+          "slug": "xiaomi",
+          "name": "Xiaomi",
+          "text": "Xiaomi put together its Year-End Appreciation Collection in a Branded Hardbox with Separator in white and orange, with the logo on the lid. Inside are a Back Pillow with Lumbar Support, Korté artisan chocolate in cashew and sea salt, an Umbrella, a Scented Candle, and a Greeting Card. The combination moves from physical comfort toward a calmer atmosphere — and the packaging itself is part of the message.",
+          "imageAlt": "White and orange Xiaomi branded hardbox containing a back pillow, Korté artisan chocolate, an umbrella, a scented candle, and a greeting card"
+        },
+        {
+          "slug": "kearney",
+          "name": "Kearney",
+          "text": "Kearney took a quieter approach with a black branded hardbox: an Eye Pillow with Scent, a Water Bottle, a Premium Hardcover Notebook, a Scented Candle, and a Parker Pen. There is a clear balance between time to rest and serious work essentials.",
+          "imageAlt": "Black Kearney branded hardbox containing an eye pillow, water bottle, hardcover notebook, scented candle, and Parker Pen"
+        },
+        {
+          "slug": "lamudi",
+          "name": "Lamudi",
+          "text": "Lamudi created two hamper variants that can be matched to the recipient, both using blue accents and the phrase \"open a new page\" to welcome the year ahead.\n\nFirst variant: a Branded Hardbox containing a Reed Diffuser, Essential Oil, and Scented Candle — all aimed at a calming room atmosphere.\n\nSecond variant: a transparent Brass Box containing an Air Humidifier, Ceramic Coffee Mug, Scented Candle, Premium Artisan Tea, Wooden Coaster, and Greeting Card — more complete, with tea and a mug at the centre of an afternoon ritual.",
+          "imageAlt": "Two Lamudi year-end hamper variants, a hardbox with a reed diffuser and essential oil plus a brass box with an air humidifier, ceramic mug, artisan tea, and a greeting card"
+        }
+      ]
+    },
+    "needs": {
+      "title": "What We Need to Know About Your Year-End Gift Boxes",
+      "lead": "Before we put options together, here is what we need from you:",
+      "items": [
+        "Recipient profile and estimated quantity — who receives the gift (clients, partners, internal teams, or a mix) and roughly how many units you expect to need.",
+        "Recipient composition — whether you will use one uniform package or several tiers, so the contents and packaging can be differentiated neatly.",
+        "Budget — your per-package or total project budget, so the options we propose are realistic from the start.",
+        "Item and packaging preferences — the product categories you have in mind (relaxation, desk items, food and drink), the type of box, and the visual style you want.",
+        "Branding and personalisation needs — logo placement on items and packaging, brand colour adjustments, and greeting cards or recipient names.",
+        "Production and delivery schedule — the date the packages must arrive, whether they go to your office or directly to recipients' addresses, and whether any cities need priority."
+      ]
+    },
+    "steps": {
+      "title": "How to Start Your Year-End Corporate Gift Project",
+      "items": [
+        {
+          "title": "Send us the year-end brief",
+          "text": "Tell us the recipient profile, your estimated quantity, budget, and delivery date. For December delivery, a brief that arrives earlier leaves more room to adjust the items."
+        },
+        {
+          "title": "Review the gift options",
+          "text": "Our team selects items and proposes several packages that fit your brief and budget, along with an outline of the packaging and how branding will be applied."
+        },
+        {
+          "title": "Confirm the project details",
+          "text": "Finalise items, quantities, packaging design, personalisation needs, the recipient list, and the delivery schedule."
+        },
+        {
+          "title": "Production begins after DP or PO",
+          "text": "Production starts once we receive your down payment or purchase order, after which packages are delivered to your office or directly to each recipient's address as agreed."
+        }
+      ],
+      "cta": "Request a Year-End Gift Proposal"
+    },
+    "faq": {
+      "title": "Frequently Asked Questions",
+      "items": [
+        {
+          "q": "What are year-end corporate gifts?",
+          "a": "Year-end corporate gifts are packages given to clients, partners, or internal teams as the year closes, as a token of thanks. They can contain relaxation essentials, stationery and work accessories, scented candles, or food and drink, in packaging that carries the company's identity."
+        },
+        {
+          "q": "When should we start preparing year-end gifts?",
+          "a": "The earlier the better, especially when deliveries pile up in December. Corporate projects can take 4–5 days for a simple package, but larger projects can reach 1–2 months, so the brief should be sent well before the delivery date."
+        },
+        {
+          "q": "Can we create two package variants for different recipients?",
+          "a": "Yes. Lamudi, for example, used two hamper variants: one with a reed diffuser, essential oil, and scented candle; another with a brass box containing an air humidifier, ceramic mug, scented candle, premium artisan tea, wooden coaster, and greeting card. This approach helps match packages to recipient groups without making the process complicated."
+        },
+        {
+          "q": "Is there a minimum order quantity?",
+          "a": "For corporate projects, orders typically start at 50 units. If you need fewer, you can pick items and ready-made hampers through our Create Hampers or Quick Hampers sections, including the Christmas and year-end hamper collection."
+        },
+        {
+          "q": "How long does a year-end corporate gift project take?",
+          "a": "It depends on the items chosen and the number of units. Simpler projects can be completed in 4–5 days, while larger projects may take up to 1–2 months."
+        },
+        {
+          "q": "Can packages be delivered directly to each recipient's address?",
+          "a": "Yes. We handle delivery directly to each recipient's address — you only need to provide the list — or ship the full order to your office for distribution. Delivery covers all of Indonesia, including more remote areas."
+        }
+      ]
+    },
+    "closing": {
+      "title": "Plan Your Year-End Corporate Gifts with Studiokado",
+      "text": "The end of the year is an opportunity that does not come around every month. Send us your brief and our team will help build a package that fits your recipient profile, your brand identity, and your company's budget — from item selection through to delivery into their hands before the year turns.",
+      "cta": "Contact Our Corporate Gifting Team"
+    },
+    "detailCta": {
+      "title": "Planning Year-End Corporate Gifts?",
+      "text": "Tell us your date, quantity, and budget — we'll prepare the concept for you."
+    }
+  }
+}
