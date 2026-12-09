@@ -40,8 +40,6 @@ export const orderDetailCards = ["moq", "pricing", "leadTime"] as const;
 
 export const merchandiseHref = "/corporate-merchandise";
 
-export const reachMap = img("map.svg");
-
 export const corporateSpecialists = [
   { key: "adyn", name: "Adyn", image: img("contact-adyn.png") },
   { key: "dea", name: "Dea", image: img("contact-dea.png") },

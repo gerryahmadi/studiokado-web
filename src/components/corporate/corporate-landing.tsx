@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { Faq } from "@/components/home/faq";
 import { Testimonials } from "@/components/home/testimonials";
+import { ReachMap } from "@/components/corporate/reach-map";
 import { FeatureCards } from "@/components/shared/feature-cards";
 import { Reveal, WordReveal } from "@/components/shared/reveal";
 import { SectionLabel } from "@/components/shared/section-label";
@@ -12,7 +13,6 @@ import {
   corporateSpecialists,
   merchandiseHref,
   orderDetailCards,
-  reachMap,
   whatsappHref,
   whyUsCards,
   type CorporateLandingResponse,
@@ -179,9 +179,9 @@ export async function CorporateLanding({ data }: { data: CorporateLandingRespons
       {/* Reach */}
       <section className="mx-auto flex max-w-[1200px] flex-col items-center gap-12 py-[100px] md:px-[60px]">
         <Heading label={t.reach.label} title={t.reach.title} description={t.reach.description} />
-        {/* Decorative world map ("Map" component in Framer). */}
+        {/* Dotted world map; hovering it lights up the countries Studiokado ships to. */}
         <Reveal className="w-full">
-          <Image src={reachMap} alt="" width={1200} height={625} unoptimized className="h-auto w-full" />
+          <ReachMap />
         </Reveal>
       </section>
 

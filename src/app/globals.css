@@ -154,6 +154,39 @@
   to { transform: translateX(-50%); }
 }
 
+/* Corporate "Reach" world map (components/corporate/reach-map.tsx): dim dots; on hover (always on
+   touch screens) the countries Studiokado ships to light up and pulse. */
+.reach-map .reach-land,
+.reach-map .reach-dot {
+  fill: var(--color-bistre);
+  opacity: 0.18;
+}
+.reach-map .reach-dot {
+  transform-box: fill-box;
+  transform-origin: center;
+  transition: opacity 0.4s ease, fill 0.4s ease;
+}
+.reach-map:hover .reach-dot {
+  fill: var(--color-aloeswood);
+  opacity: 1;
+  animation: reach-pulse 1.6s ease-in-out infinite; /* delay is inline, per column */
+}
+@media (hover: none) {
+  .reach-map .reach-dot {
+    fill: var(--color-aloeswood);
+    opacity: 1;
+    animation: reach-pulse 1.6s ease-in-out infinite;
+  }
+}
+@keyframes reach-pulse {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.4); opacity: 0.6; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .reach-map .reach-dot,
+  .reach-map:hover .reach-dot { animation: none; }
+}
+
 /* Scroll-in motion (components/shared/reveal.tsx), matching the Framer "appear" effects. */
 [data-reveal],
 [data-word] {
