@@ -35,10 +35,115 @@
     }
   },
   "customGifts": {
-    "label": "YANG KAMI BUAT",
+    "label": "KEAHLIAN KAMI",
     "title": "Gift Box Custom & Merchandise Bermerek untuk Setiap Momen",
     "description": "Beritahu kami tujuan acara Anda, dan kami akan merancang opsi gifting yang paling relevan dengan audiens dan anggaran perusahaan Anda.",
-    "cta": "Ceritakan Kebutuhan Anda →"
+    "cta": "Ceritakan Kebutuhan Anda →",
+    "cards": {
+      "all": {
+        "title": "Proyek Hampers Corporate",
+        "description": "Gift box premium yang dirancang khusus untuk kebutuhan corporate skala besar. Dikustomisasi penuh, dari packaging hingga isi, sesuai identitas brand Anda."
+      },
+      "employee-welcome-kit": {
+        "title": "Employee Welcome Kit",
+        "description": "Paket onboarding berkualitas berisi perlengkapan bermerek agar karyawan baru merasa dihargai dan cepat menyatu sejak hari pertama."
+      },
+      "company-anniversary": {
+        "title": "Ulang Tahun Perusahaan",
+        "description": "Hampers kenangan eksklusif untuk merayakan pencapaian bisnis Anda dan berbagi kebahagiaan dengan stakeholder dan mitra setia."
+      },
+      "company-events": {
+        "title": "Acara Perusahaan",
+        "description": "Event kit, paket PR, dan merchandise bermerek yang dikurasi untuk meningkatkan pengalaman seminar, summit, atau acara perusahaan Anda."
+      },
+      "employee-appreciation": {
+        "title": "Apresiasi Karyawan",
+        "description": "Hadiah bermakna untuk mengapresiasi pencapaian, meningkatkan semangat tim, dan merayakan kerja keras karyawan sepanjang tahun."
+      },
+      "client-appreciation": {
+        "title": "Proyek Hampers Apresiasi Klien",
+        "description": "Kado VIP premium untuk mempererat hubungan B2B dan menunjukkan rasa terima kasih kepada klien dan mitra strategis terpenting Anda."
+      }
+    }
+  },
+  "successStories": {
+    "label": "KISAH SUKSES",
+    "title": "Kisah Sukses & Studi Kasus Corporate Gifting",
+    "viewProject": "Lihat Proyek →",
+    "cta": "Diskusikan Proyek Serupa →"
+  },
+  "process": {
+    "label": "PROSES MUDAH",
+    "title": "Cara Memesan Hampers Corporate Custom dalam 4 Langkah",
+    "steps": {
+      "brief": {
+        "title": "Kirim Brief Anda",
+        "description": "Sampaikan jumlah yang dibutuhkan, target budget, dan tanggal pengiriman."
+      },
+      "quote": {
+        "title": "Kurasi & Penawaran",
+        "description": "Kami menyiapkan pilihan kado terkurasi dan proposal harga yang rinci untuk Anda tinjau."
+      },
+      "approval": {
+        "title": "Persetujuan Desain",
+        "description": "Tinjau prototipe atau mockup packaging custom dan bermerek Anda."
+      },
+      "delivery": {
+        "title": "Produksi & Pengiriman",
+        "description": "Kami memproduksi, merakit, dan mengirim langsung ke kantor Anda atau ke banyak alamat penerima."
+      }
+    }
+  },
+  "delivery": {
+    "label": "OPSI PENGIRIMAN",
+    "title": "Pengiriman ke Seluruh Indonesia & Multi-Alamat untuk Kado Massal",
+    "description": "Baik semua kado dikirim sekaligus ke kantor pusat maupun satu per satu ke ratusan karyawan di berbagai kota, tim logistik fulfillment kami memastikan semuanya tiba dengan aman dan tepat waktu."
+  },
+  "clientFeedback": {
+    "label": "ULASAN KLIEN",
+    "title": "Kata klien kami",
+    "description": "Ulasan dari Mitra Corporate Gifting Kami"
+  },
+  "quote": {
+    "title": "Minta Penawaran untuk Proyek Kado Bisnis Anda Berikutnya",
+    "description": "Ceritakan kebutuhan Anda dan tim corporate gifting kami akan membalas dalam 1×24 jam.",
+    "fields": {
+      "name": "Nama",
+      "company": "Perusahaan",
+      "email": "Email Kantor",
+      "phone": "Telepon atau WhatsApp",
+      "occasion": "Apa yang Anda rencanakan?",
+      "quantity": "Perkiraan Jumlah",
+      "budget": "Budget per Kado",
+      "date": "Tanggal Pengiriman",
+      "locations": "Lokasi Pengiriman",
+      "requirements": "Ceritakan kebutuhan Anda"
+    },
+    "placeholders": {
+      "name": "Jane Smith",
+      "company": "PT Contoh Indonesia",
+      "email": "jane@perusahaan.com",
+      "phone": "0812 3456 7890",
+      "select": "Pilih…",
+      "quantity": "Min. order 50 pax",
+      "locations": "mis. kantor Jakarta, atau 20 kota di Indonesia",
+      "requirements": "Item yang diinginkan, branding, packaging, atau hal lain yang perlu kami ketahui"
+    },
+    "notesLabels": {
+      "locations": "Lokasi pengiriman",
+      "requirements": "Kebutuhan"
+    },
+    "privacy": "Data Anda hanya kami gunakan untuk menanggapi permintaan ini dengan aman.",
+    "submit": "Minta Proposal Gratis",
+    "sending": "Mengirim…",
+    "error": "Permintaan Anda gagal terkirim. Silakan coba lagi atau hubungi kami via WhatsApp.",
+    "successTitle": "Terima kasih — permintaan Anda sudah terkirim",
+    "successText": "Tim corporate gifting kami akan menghubungi Anda dalam 1×24 jam dengan pilihan kado untuk proyek Anda."
+  },
+  "faqHeading": {
+    "label": "FAQ",
+    "title": "Pertanyaan Seputar Pesanan Corporate",
+    "description": "Berikut pertanyaan yang paling sering diajukan klien sebelum memulai."
   },
   "orderDetails": {
     "label": "DETAIL PESANAN",
@@ -70,8 +175,8 @@
     "description": "Jangkauan kami mencakup 17+ negara, menghubungkan bisnis dengan klien, mitra, dan tim mereka dari Indonesia hingga Amerika Serikat, Singapura, Australia, Eropa, dan lainnya."
   },
   "specialists": {
-    "title": "Butuh Bantuan Memilih Kado Corporate yang Tepat?",
-    "description": "Spesialis corporate gifting kami siap membantu Anda",
+    "title": "Hubungi Spesialis Gifting B2B Kami",
+    "description": "Butuh bantuan segera? Hubungi Account Manager kami langsung via WhatsApp untuk membahas kebutuhan perusahaan Anda.",
     "cta": "Chat via WhatsApp →",
     "people": {
       "adyn": {
@@ -85,8 +190,9 @@
     }
   },
   "portfolio": {
-    "title": "Portofolio Kado Corporate",
-    "description": "Jelajahi proyek corporate gifting custom yang kami buat untuk brand-brand terkemuka di berbagai industri.",
+    "eyebrow": "PORTOFOLIO KAMI",
+    "title": "Proyek & Studi Kasus Corporate Gifting",
+    "description": "Jelajahi portofolio lengkap proyek kado custom, merchandise bermerek, dan hampers corporate yang kami buat untuk ratusan brand terkemuka. Temukan inspirasi untuk program gifting perusahaan Anda berikutnya.",
     "cta": "Minta Konsultasi",
     "viewCategory": "Lihat semua proyek {category} →"
   },

@@ -16,7 +16,7 @@ type TopBarSettings = {
 };
 
 // Used when Laravel is unreachable.
-const fallback: TopBarSettings = { active: true, link: "/quick-hampers", text: {}, cta: {} };
+const fallback: TopBarSettings = { active: true, link: "/corporate-gift", text: {}, cta: {} };
 
 const fetchSettings = cache(async (): Promise<TopBarSettings> => {
   try {

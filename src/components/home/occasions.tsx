@@ -8,15 +8,13 @@ export async function Occasions() {
   const t = (await getDictionary()).home.occasions;
 
   return (
-    <section className="relative z-10 flex flex-col gap-6 bg-ivory px-6 pb-[60px] pt-[52px] md:px-[50px]">
-      <div className="flex flex-col gap-2.5">
+    <section className="relative z-10 flex flex-col gap-6 bg-ivory px-6 pb-[60px] pt-[52px] text-aloeswood md:px-[60px]">
+      <div className="mx-auto flex max-w-[480px] flex-col items-center gap-2.5 text-center">
         <WordReveal text={t.eyebrow} className="text-sm" />
-        <div className="flex flex-col justify-between gap-4 md:flex-row md:items-center md:gap-10">
-          <WordReveal as="h2" text={t.title} delay={0.1} className="font-heading text-3xl text-aloeswood" />
-          <WordReveal text={t.description} delay={0.3} stagger={0.02} className="text-sm md:w-[478px] md:text-right" />
-        </div>
+        <WordReveal as="h2" text={t.title} delay={0.1} className="font-heading text-3xl" />
+        <WordReveal text={t.description} delay={0.3} stagger={0.02} className="text-[15px] leading-relaxed" />
       </div>
-      <div className="flex gap-5 overflow-x-auto pb-2 [scrollbar-width:none]">
+      <div className="flex gap-5 overflow-x-auto pb-3 [scrollbar-color:rgba(60,43,33,0.25)_transparent] [scrollbar-width:thin]">
         {occasions.items.map((o) => (
           <Link
             key={o.key}

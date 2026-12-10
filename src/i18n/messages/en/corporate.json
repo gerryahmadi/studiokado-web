@@ -35,10 +35,115 @@
     }
   },
   "customGifts": {
-    "label": "WHAT WE CREATE",
+    "label": "OUR EXPERTISE",
     "title": "Custom Gift Boxes & Branded Merchandise for Every Occasion",
     "description": "Tell us the purpose of your event, and we’ll design the gifting options that best fit your audience and company budget.",
-    "cta": "Tell Us What You Need →"
+    "cta": "Tell Us What You Need →",
+    "cards": {
+      "all": {
+        "title": "Corporate Hampers Projects",
+        "description": "Premium, bespoke gift boxes designed for large-scale corporate needs. Fully customized from packaging to contents to reflect your brand identity."
+      },
+      "employee-welcome-kit": {
+        "title": "Employee Welcome Kit",
+        "description": "High-quality onboarding packages filled with branded essentials to make new hires feel valued and deeply integrated from day one."
+      },
+      "company-anniversary": {
+        "title": "Company Anniversary",
+        "description": "Exclusive commemorative hampers to celebrate your business milestones and share the joy with key stakeholders and loyal partners."
+      },
+      "company-events": {
+        "title": "Company Event",
+        "description": "Curated event kits, PR packages, and branded merchandise designed to elevate the experience of your seminars, summits, or corporate gatherings."
+      },
+      "employee-appreciation": {
+        "title": "Employee Appreciation",
+        "description": "Meaningful rewards to recognize achievements, boost team morale, and celebrate your staff's hard work throughout the year."
+      },
+      "client-appreciation": {
+        "title": "Client Appreciation Hampers Projects",
+        "description": "Premium VIP gifts to strengthen B2B relationships and show sincere gratitude to your most valuable clients and strategic partners."
+      }
+    }
+  },
+  "successStories": {
+    "label": "SUCCESS STORIES",
+    "title": "Corporate Gifting Success Stories & Case Studies",
+    "viewProject": "View Project →",
+    "cta": "Discuss a Similar Project →"
+  },
+  "process": {
+    "label": "SEAMLESS PROCESS",
+    "title": "How to Order Bespoke Corporate Hampers in 4 Steps",
+    "steps": {
+      "brief": {
+        "title": "Send Your Brief",
+        "description": "Tell us your required quantity, target budget, and delivery date."
+      },
+      "quote": {
+        "title": "Curation & Quote",
+        "description": "We present curated gift options and a detailed pricing proposal for your review."
+      },
+      "approval": {
+        "title": "Design Approval",
+        "description": "Review prototypes or mockups of your customized and branded packaging."
+      },
+      "delivery": {
+        "title": "Production & Delivery",
+        "description": "Sit back while we produce, assemble, and ship directly to your office or multiple individual addresses."
+      }
+    }
+  },
+  "delivery": {
+    "label": "DELIVERY OPTIONS",
+    "title": "Nationwide Delivery & Multi-Address Shipping for Bulk Gifts",
+    "description": "Whether you need all gifts sent in bulk to your headquarters or shipped individually to hundreds of remote employees across the country, our fulfillment logistics team ensures they arrive safely and on schedule."
+  },
+  "clientFeedback": {
+    "label": "CLIENT FEEDBACK",
+    "title": "What our clients say",
+    "description": "Reviews from Our Corporate Gifting Partners"
+  },
+  "quote": {
+    "title": "Request a Quote for Your Next Business Gifting Project",
+    "description": "Tell us what you need and our corporate gifting team will reply within 1×24 hours.",
+    "fields": {
+      "name": "Name",
+      "company": "Company",
+      "email": "Work Email",
+      "phone": "Phone or WhatsApp",
+      "occasion": "What are you planning?",
+      "quantity": "Estimated Quantity",
+      "budget": "Budget per Gift",
+      "date": "Required Delivery Date",
+      "locations": "Delivery Locations",
+      "requirements": "Tell us about your requirements"
+    },
+    "placeholders": {
+      "name": "Jane Smith",
+      "company": "PT Example Indonesia",
+      "email": "jane@company.com",
+      "phone": "0812 3456 7890",
+      "select": "Select…",
+      "quantity": "Min. order 50 pax",
+      "locations": "e.g. Jakarta office, or 20 cities across Indonesia",
+      "requirements": "Items you have in mind, branding, packaging, or anything else we should know"
+    },
+    "notesLabels": {
+      "locations": "Delivery locations",
+      "requirements": "Requirements"
+    },
+    "privacy": "We'll use your details to respond to this request securely.",
+    "submit": "Request a Free Proposal",
+    "sending": "Sending…",
+    "error": "We couldn't send your request. Please try again or contact us on WhatsApp.",
+    "successTitle": "Thank you — your request has been sent",
+    "successText": "Our corporate gifting team will contact you within 1×24 hours with gift options for your project."
+  },
+  "faqHeading": {
+    "label": "FAQ",
+    "title": "Frequently Asked Questions About Corporate Orders",
+    "description": "Here are the top questions our clients ask before getting started."
   },
   "orderDetails": {
     "label": "ORDER DETAILS",
@@ -70,8 +175,8 @@
     "description": "Our reach extends across 17+ countries, connecting businesses with their clients, partners, and teams from Indonesia to the USA, Singapore, Australia, Europe, and beyond."
   },
   "specialists": {
-    "title": "Need Help Choosing the Right Corporate Gift?",
-    "description": "Our corporate gifting specialists are ready to assist you",
+    "title": "Contact Our B2B Gifting Specialists",
+    "description": "Prefer immediate assistance? Connect directly with our Account Managers via WhatsApp to discuss your company's needs.",
     "cta": "Chat via WhatsApp →",
     "people": {
       "adyn": {
@@ -85,8 +190,9 @@
     }
   },
   "portfolio": {
-    "title": "Corporate Gift Portfolio",
-    "description": "Explore custom corporate gifting projects crafted for leading brands across industries.",
+    "eyebrow": "OUR PORTFOLIO",
+    "title": "Corporate Gifting Projects & Case Studies",
+    "description": "Explore our extensive portfolio of custom gifting projects, branded merchandise, and corporate hampers crafted for hundreds of leading brands. Find the perfect inspiration for your company's next gifting initiative.",
     "cta": "Request a Consultation",
     "viewCategory": "See all {category} projects →"
   },

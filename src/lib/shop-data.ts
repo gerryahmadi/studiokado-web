@@ -1,6 +1,6 @@
 // Quick Hampers page (/quick-hampers, same path as Laravel's QuickHampersController@index).
-// Page copy, filters and products come from the Laravel API (GET /api/quick-hampers).
-// The banner image is still static. TODO: replace with data from the Laravel API.
+// Page copy, banner, filters and products come from the Laravel API (GET /api/quick-hampers).
+// The banner is set in the admin (Banner Images > "Quick Hampers - banner (new site)"); shopPage.banner is the fallback.
 
 import type { Locale } from "@/i18n/config";
 import { laravelHeaders, laravelUrl } from "./api";
@@ -9,7 +9,10 @@ import type { ProductSummary } from "./product-data";
 export const QUICK_HAMPERS_PATH = "/quick-hampers";
 
 // Query params Laravel's getProducts() reads; each takes a single value.
-export const SHOP_QUERY_KEYS = ["search", "price", "occasion", "season", "category", "page"] as const;
+export const SHOP_QUERY_KEYS = ["search", "price", "occasion", "season", "category", "sort", "page"] as const;
+
+// Values of the `sort` param (Laravel Controller::getProducts); "" keeps the admin order ("Relevance").
+export const SHOP_SORTS = ["", "newest", "price-asc", "price-desc", "name-asc", "name-desc"] as const;
 
 export type ShopFilterItem = { label: string; name: string; value: string };
 
@@ -25,6 +28,7 @@ export type QuickHampersResponse = {
     content: string | null;
     meta: { title: string; description: string | null; keywords: string | null };
   };
+  banner: { image: string | null; image_mobile: string | null } | null;
   filters: ShopFilter[];
   products: ProductSummary[];
   pagination: { current_page: number; last_page: number; per_page: number; total: number };
@@ -89,5 +93,5 @@ export async function getRandomQuickHampers(count: number, exclude: string[] = [
 
 // Copy (empty state, filter labels) lives in the `shop` dictionary.
 export const shopPage = {
-  banner: "/images/home/summer-banner.png",
+  banner: "/images/shop/quick-hampers-banner.jpg", // the Framer banner
 };

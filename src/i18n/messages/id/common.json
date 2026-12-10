@@ -5,8 +5,8 @@
     "titleSuffix": "Studiokado"
   },
   "topBar": {
-    "text": "Blooming Raya 🌸 Koleksi Lebaran Terbatas –",
-    "cta": "Belanja Sekarang"
+    "text": "Koleksi Corporate Gifting –",
+    "cta": "Lihat Pilihan Kami"
   },
   "nav": {
     "home": "Beranda Studiokado",
@@ -43,6 +43,10 @@
     "estimate": "≈ {amount} · Pembayaran diproses dalam IDR."
   },
   "footer": {
+    "tagline": "Hampers, kotak kado custom, dan kado corporate untuk momen personal maupun bisnis.",
+    "connectWithUs": "Terhubung dengan kami",
+    "weAccept": "Kami menerima",
+    "rights": "{year} Studiokado. Hak cipta dilindungi.",
     "columns": {
       "company": "Perusahaan",
       "help": "Bantuan",
@@ -51,6 +55,7 @@
     "links": {
       "aboutUs": "Tentang kami",
       "createHampers": "Buat hampers",
+      "quickHampers": "Quick hampers",
       "corporateHampers": "Hampers corporate",
       "faqs": "FAQ",
       "becomeVendor": "Menjadi vendor",

@@ -97,7 +97,7 @@ export function Showcase({ projects }: { projects: CorporateProject[] }) {
         </div>
 
         <div className="mt-12 flex flex-wrap items-center justify-end gap-2.5 border-t border-bistre/15 pt-6">
-          <Link href="/create-hampers/occasion" className="rounded-full bg-aloeswood px-5 py-2.5 text-xs font-medium text-white transition-colors hover:bg-bistre">
+          <Link href="/create-hampers/package" className="rounded-full bg-aloeswood px-5 py-2.5 text-xs font-medium text-white transition-colors hover:bg-bistre">
             {t.personalCta}
           </Link>
           <Link

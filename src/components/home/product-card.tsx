@@ -7,15 +7,18 @@ import { Price } from "@/components/price";
 export function ProductCard({
   product,
   badgeSide = "left",
+  wide = false,
   className = "",
 }: {
   product: Product;
   badgeSide?: "left" | "right";
+  /** 320×252 photo (home carousels); square elsewhere, as in Framer. */
+  wide?: boolean;
   className?: string;
 }) {
   return (
     <Link href={product.href} className={`group flex flex-col gap-3 bg-[#fffef5] ${className}`}>
-      <div className="relative aspect-square w-full overflow-hidden rounded-xl bg-ivory">
+      <div className={`relative w-full overflow-hidden rounded-xl bg-ivory ${wide ? "aspect-[320/252]" : "aspect-square"}`}>
         <Image
           src={product.image}
           alt={product.brand}
@@ -39,9 +42,9 @@ export function ProductCard({
           <span className="truncate text-sm text-neutral-600">{product.name}</span>
         </div>
         <div className="flex flex-col items-end text-sm">
-          <span><Price value={product.price} /></span>
+          <span className="text-[#b10000]"><Price value={product.price} /></span>
           {product.comparePrice && (
-            <span className="text-neutral-500 line-through"><Price value={product.comparePrice} /></span>
+            <span className="text-bistre/50 line-through"><Price value={product.comparePrice} /></span>
           )}
         </div>
       </div>

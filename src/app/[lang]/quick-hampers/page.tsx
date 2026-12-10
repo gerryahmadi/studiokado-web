@@ -1,9 +1,11 @@
 import type { Metadata } from "next";
 import Image from "next/image";
+import { Testimonials } from "@/components/home/testimonials";
 import { SiteShell } from "@/components/layout/site-shell";
 import { ShopCatalog } from "@/components/shop/shop-catalog";
 import { format } from "@/i18n/format";
 import { getDictionary, getLocale } from "@/i18n/server";
+import { customerTestimonials } from "@/lib/home-data";
 import { toProductCard } from "@/lib/product-data";
 import { getQuickHampers, shopPage, toShopQuery } from "@/lib/shop-data";
 
@@ -23,7 +25,7 @@ export async function generateMetadata({ searchParams }: PageProps<"/[lang]/quic
 export default async function QuickHampersPage({ searchParams }: PageProps<"/[lang]/quick-hampers">) {
   const query = toShopQuery(await searchParams);
   const locale = await getLocale();
-  const [{ page, filters, products, pagination }, { shop }] = await Promise.all([
+  const [{ page, banner, filters, products, pagination }, { shop, home }] = await Promise.all([
     getQuickHampers(query, locale),
     getDictionary(locale),
   ]);
@@ -34,7 +36,18 @@ export default async function QuickHampersPage({ searchParams }: PageProps<"/[la
     <SiteShell>
       <div className="pt-[calc(var(--top-bar-h)+80px)]">
         <div className="relative h-[75vh] min-h-[320px] w-full">
-          <Image src={shopPage.banner} alt={heading} fill priority sizes="100vw" className="object-cover" />
+          {/* Admin: Banner Images > "Quick Hampers - banner (new site)"; the Framer banner when none is set. */}
+          <Image
+            src={banner?.image ?? shopPage.banner}
+            alt={heading}
+            fill
+            priority
+            sizes="100vw"
+            className={`object-cover ${banner?.image_mobile && banner.image_mobile !== banner.image ? "hidden md:block" : ""}`}
+          />
+          {banner?.image_mobile && banner.image_mobile !== banner.image && (
+            <Image src={banner.image_mobile} alt={heading} fill priority sizes="100vw" className="object-cover md:hidden" />
+          )}
         </div>
         <div className="flex flex-col gap-3 bg-[#fffef5] px-6 py-[50px] md:px-10">
           <h1 className="font-heading text-4xl">{heading}</h1>
@@ -49,6 +62,8 @@ export default async function QuickHampersPage({ searchParams }: PageProps<"/[la
           pagination={pagination}
           query={query}
         />
+        {/* "What are they saying" section from the Framer shop page. */}
+        <Testimonials items={customerTestimonials(home.testimonials)} heading={shop.reviews} />
       </div>
     </SiteShell>
   );

@@ -9,7 +9,7 @@ import { LanguageSwitcher } from "./language-switcher";
 // Mirrors the "Navbar white" component in Framer.
 const links = [
   { key: "quickHampers", href: "/quick-hampers" },
-  { key: "createHampers", href: "/create-hampers/occasion" },
+  { key: "createHampers", href: "/create-hampers/package" },
   { key: "corporateHampers", href: "/corporate-gift" },
   { key: "journal", href: "/journal" },
   { key: "faqs", href: "/faqs" },
@@ -35,7 +35,7 @@ export async function Navbar() {
         </Link>
 
         {/* Centred like Framer from 1160px; below that it sits in flow, tighter, so it can't overlap the logo/icons. */}
-        <ul className="hidden w-max items-center gap-4 text-[13px] lg:flex min-[1160px]:absolute min-[1160px]:left-1/2 min-[1160px]:-translate-x-1/2 min-[1160px]:gap-8 min-[1160px]:text-sm">
+        <ul className="hidden w-max items-center gap-4 text-[13px] lg:flex min-[1320px]:absolute min-[1320px]:left-1/2 min-[1320px]:-translate-x-1/2 min-[1160px]:gap-8 min-[1160px]:text-sm">
           {links.map((l) => (
             <li key={l.key}>
               <Link href={l.href} className="flex items-center gap-1 whitespace-nowrap transition-colors hover:text-aloeswood">

@@ -35,12 +35,13 @@ export default async function CorporateProjectsPage() {
           <div className="absolute inset-0 bg-black/40" />
           <div className="relative z-10 flex max-w-[80%] flex-col gap-6 pb-8 text-white md:pl-[50px]">
             <div className="flex flex-col gap-4">
+              <p className="text-sm tracking-wide">{t.eyebrow}</p>
               <WordReveal as="h1" text={t.title} stagger={0.06} className="font-heading text-4xl md:text-5xl" />
               <WordReveal text={t.description} delay={0.4} stagger={0.02} className="max-w-[691px] text-lg" />
             </div>
             <Link
               href={portfolio.ctaHref}
-              className="w-fit rounded-full bg-[#8b5e3c] px-[30px] py-[15px] text-white transition-opacity hover:opacity-90"
+              className="w-fit rounded-full border border-white px-[30px] py-[15px] text-white transition-colors hover:bg-white hover:text-bistre"
             >
               {t.cta}
             </Link>

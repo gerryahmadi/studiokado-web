@@ -13,7 +13,7 @@ import {
   type ShopFilter,
   type ShopQuery,
 } from "@/lib/shop-data";
-import { CatalogFilterPanel, CatalogPagination, catalogHref } from "./catalog-controls";
+import { CatalogFilterPanel, CatalogPagination, CatalogSort, catalogHref } from "./catalog-controls";
 
 export function ShopCatalog({
   products,
@@ -35,15 +35,18 @@ export function ShopCatalog({
     <div className="flex flex-col bg-[#fffef5] pb-[100px]">
       <div className="flex flex-wrap items-center justify-between gap-5 bg-[#fffef5] px-6 md:px-10">
         <span className="text-sm text-[#030607]/60">{format(t.total, { count: pagination.total })}</span>
-        <button
-          type="button"
-          onClick={() => setShowFilters((s) => !s)}
-          aria-expanded={showFilters}
-          className="flex items-center gap-1 text-sm"
-        >
-          <SlidersHorizontal className="size-4" strokeWidth={1.5} />
-          {t.filter}
-        </button>
+        <div className="flex items-center gap-5">
+          <CatalogSort basePath={QUICK_HAMPERS_PATH} query={query} />
+          <button
+            type="button"
+            onClick={() => setShowFilters((s) => !s)}
+            aria-expanded={showFilters}
+            className="flex items-center gap-1 text-sm"
+          >
+            <SlidersHorizontal className="size-4" strokeWidth={1.5} />
+            {t.filter}
+          </button>
+        </div>
       </div>
 
       {showFilters && (

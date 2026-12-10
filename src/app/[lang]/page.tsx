@@ -12,11 +12,11 @@ import { SpecialEvent } from "@/components/home/special-event";
 import { Testimonials } from "@/components/home/testimonials";
 import { SiteShell } from "@/components/layout/site-shell";
 import { getDictionary } from "@/i18n/server";
-import { homeFaqKeys, homeTestimonials } from "@/lib/home-data";
+import { customerTestimonials, homeFaqKeys, reviewsCtaHref } from "@/lib/home-data";
 
 export default async function HomePage() {
   const { home } = await getDictionary();
-  const testimonials = homeTestimonials.map((t) => ({ ...t, ...home.testimonials[t.key] }));
+  const testimonials = customerTestimonials(home.testimonials);
   const faq = homeFaqKeys.map((key) => home.faq[key]);
 
   return (
@@ -28,10 +28,14 @@ export default async function HomePage() {
       <HowItWorks />
       <CorporateGifting />
       <BrideStory />
-      <Testimonials items={testimonials} />
+      <Testimonials
+        items={testimonials}
+        heading={home.reviews}
+        cta={{ label: home.reviews.cta, href: reviewsCtaHref }}
+      />
       <Instagram />
       <Journal />
-      <Faq items={faq} />
+      <Faq items={faq} heading={home.faqHeading} />
       <SpecialEvent />
     </SiteShell>
   );

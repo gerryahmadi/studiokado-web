@@ -11,8 +11,8 @@ import { format } from "@/i18n/format";
 import { CART_UPDATED_EVENT } from "@/lib/cart";
 import { addHamperToCart } from "@/lib/cart-actions";
 import { whatsappHref } from "@/lib/corporate-data";
-import { HAMPER_PLACEHOLDER_IMAGE, earliestDeliveryDate, hamperStepHref, type HamperStepKey } from "@/lib/hamper-data";
-import { useHamper, saveCheckoutPrefill } from "@/lib/hamper-store";
+import { HAMPER_PLACEHOLDER_IMAGE, hamperStepHref, type HamperStepKey } from "@/lib/hamper-data";
+import { useHamper } from "@/lib/hamper-store";
 import { formatRupiah } from "@/lib/home-data";
 import { HamperBottomBar } from "./hamper-bottom-bar";
 import { HamperHeader } from "./hamper-header";
@@ -47,26 +47,17 @@ function Section({ title, edit, editLabel, children }: { title: string; edit: Ha
   );
 }
 
-// Step 4: everything at a glance, then pay (the box goes into the cart and checkout opens with the
-// delivery details filled in) or hand the box to the team on WhatsApp.
+// Step 4, Review ("Final Touches"): everything at a glance, then "Complete Box" puts it in the cart
+// (delivery details are asked at checkout), or hand the box to the team on WhatsApp.
 export function ReviewStep() {
   const router = useRouter();
-  const { box, items, card, note, total, occasion, recipients, delivery, reset } = useHamper();
-  const { t: messages, locale } = useI18n();
+  const { box, items, card, note, total, reset } = useHamper();
+  const { t: messages } = useI18n();
   const t = messages.hamper.review;
   const h = messages.hamper;
   const [pending, startTransition] = useTransition();
   const [error, setError] = useState<string | null>(null);
 
-  const occasionLabel = occasion ? (h.occasion.options as Record<string, string>)[occasion] : "";
-  const recipientLabels = recipients.map((r) => (h.occasion.recipients as Record<string, string>)[r] ?? r).join(", ");
-  const datePassed = Boolean(delivery.date) && delivery.date < earliestDeliveryDate();
-  const dateText = delivery.date
-    ? new Intl.DateTimeFormat(locale === "id" ? "id-ID" : "en-GB", { weekday: "long", day: "numeric", month: "long", year: "numeric" }).format(
-        new Date(`${delivery.date}T00:00:00`),
-      )
-    : "";
-  const sendTo = delivery.to === "me" ? t.toMe : format(t.toRecipient, { name: delivery.name || "—" });
 
   const pay = () => {
     if (!box) return;
@@ -82,21 +73,17 @@ export function ReviewStep() {
         return;
       }
       window.dispatchEvent(new CustomEvent(CART_UPDATED_EVENT, { detail: result.cart.item_count }));
-      saveCheckoutPrefill(delivery);
       reset();
-      router.push("/checkout");
+      router.push("/cart");
     });
   };
 
   const whatsappText = () =>
     [
       t.whatsappIntro,
-      occasionLabel && `- ${t.occasion}: ${occasionLabel}${recipientLabels ? ` (${recipientLabels})` : ""}`,
       box && `- ${format(h.bar.box, { name: box.name, size: box.size })}: ${formatRupiah(box.price)}`,
       ...items.map(({ item, qty }) => `- ${item.name} ×${qty}: ${formatRupiah(item.price * qty)}`),
       `- ${t.card}: ${card ? `${card.name}${note.message ? ` — "${note.message}"` : ""}` : t.noCard}`,
-      dateText && `- ${t.date}: ${dateText}`,
-      `- ${t.delivery}: ${sendTo}${delivery.address ? `, ${delivery.address}` : ""}`,
       `- ${t.subtotal}: ${formatRupiah(total)}`,
     ]
       .filter(Boolean)
@@ -110,7 +97,7 @@ export function ReviewStep() {
         {!box ? (
           <div className="flex flex-col items-center gap-4 py-10 text-center">
             <p>{t.notStarted}</p>
-            <Link href={hamperStepHref("occasion")} className="rounded-full bg-[#690000] px-8 py-3 text-white transition-opacity hover:opacity-90">
+            <Link href={hamperStepHref("package")} className="rounded-full bg-[#690000] px-8 py-3 text-white transition-opacity hover:opacity-90">
               {t.chooseBox}
             </Link>
           </div>
@@ -123,15 +110,9 @@ export function ReviewStep() {
                   <Image src={box.image ?? HAMPER_PLACEHOLDER_IMAGE} alt={box.name} fill sizes="176px" className="object-cover" />
                 </div>
                 <div className="flex flex-col justify-center gap-1">
-                  {occasionLabel && (
-                    <p className="text-sm uppercase tracking-[0.12em] text-[#ce6a47]">
-                      {occasionLabel}
-                      {recipientLabels && <span className="normal-case tracking-normal text-bistre/60"> · {recipientLabels}</span>}
-                    </p>
-                  )}
                   <p className="font-heading text-2xl">{format(h.bar.box, { name: box.name, size: box.size })}</p>
-                  <Link href={hamperStepHref("occasion")} className="w-fit text-sm text-[#ce6a47] hover:underline">
-                    {t.edit} {t.occasion.toLowerCase()}
+                  <Link href={hamperStepHref("package")} className="w-fit text-sm text-[#ce6a47] hover:underline">
+                    {t.edit}
                   </Link>
                 </div>
               </div>
@@ -174,26 +155,6 @@ export function ReviewStep() {
                 )}
               </Section>
 
-              <Section title={t.delivery} edit="delivery" editLabel={t.edit}>
-                <dl className="grid gap-2 text-sm sm:grid-cols-[140px_1fr]">
-                  <dt className="text-bistre/60">{messages.hamper.delivery.toLabel}</dt>
-                  <dd>
-                    {sendTo}
-                    {delivery.phone && <span className="text-bistre/60"> · {delivery.phone}</span>}
-                  </dd>
-                  <dt className="text-bistre/60">{t.date}</dt>
-                  <dd className={datePassed || !dateText ? "text-[#b10000]" : undefined}>{datePassed ? t.datePassed : dateText || t.dateMissing}</dd>
-                  {delivery.address && (
-                    <>
-                      <dt className="text-bistre/60">{t.address}</dt>
-                      <dd>
-                        {delivery.address}
-                        {delivery.zip && ` ${delivery.zip}`}
-                      </dd>
-                    </>
-                  )}
-                </dl>
-              </Section>
             </div>
 
             <aside className="flex h-fit flex-col gap-4 rounded-xl bg-white p-5 shadow-sm lg:sticky lg:top-[calc(var(--top-bar-h)+110px)]">
@@ -216,7 +177,7 @@ export function ReviewStep() {
                 onClick={pay}
                 className="h-12 rounded-full bg-[#690000] text-white transition-opacity hover:opacity-90 disabled:cursor-not-allowed disabled:opacity-50"
               >
-                {pending ? h.bar.adding : t.pay}
+                {pending ? h.bar.adding : t.complete}
               </button>
               <a
                 href={whatsappHref(null, whatsappText())}
@@ -232,7 +193,7 @@ export function ReviewStep() {
           </div>
         )}
       </div>
-      {box && <HamperBottomBar ctaLabel={t.pay} onCta={pay} pending={pending} showTotalInCta requireItems mobileOnly />}
+      {box && <HamperBottomBar ctaLabel={t.complete} onCta={pay} pending={pending} showTotalInCta requireItems mobileOnly />}
     </>
   );
 }

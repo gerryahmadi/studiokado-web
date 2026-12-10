@@ -5,7 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
 import { Reveal } from "@/components/shared/reveal";
-import { CatalogFilterPanel, CatalogPagination } from "@/components/shop/catalog-controls";
+import { CatalogFilterPanel, CatalogPagination, CatalogSort } from "@/components/shop/catalog-controls";
 import { QuantityStepper } from "@/components/shared/quantity-stepper";
 import {
   HAMPER_ITEMS_PATH,
@@ -26,12 +26,9 @@ export function ItemsStep({ products, filters, pagination, query }: HamperItemsR
   const { box, items, setItemQty, fits } = useHamper();
   const { t: messages } = useI18n();
   const t = messages.hamper.items;
-  // The panel holds every filter but category (the chips above). It starts open only for a filter the
-  // shopper set there: the occasion the wizard passes along doesn't count.
+  // The panel holds every filter but category (the chips above); it starts open when one of them is set.
   const panelFilters = filters.filter((f) => f.name !== "category");
-  const [showFilters, setShowFilters] = useState(
-    panelFilters.some((f) => f.name !== "occasion" && f.name !== "season" && query[f.name as keyof ShopQuery]),
-  );
+  const [showFilters, setShowFilters] = useState(panelFilters.some((f) => query[f.name as keyof ShopQuery]));
   const qtyOf = (id: number) => items.find((i) => i.item.id === id)?.qty ?? 0;
 
   // Category chips above the gallery: the catalog's own categories, keeping the other filters.
@@ -82,8 +79,28 @@ export function ItemsStep({ products, filters, pagination, query }: HamperItemsR
               </ul>
             </nav>
           )}
-          <div className="flex items-center justify-between">
-            <p className="font-medium">{plural(t.found, pagination.total)}</p>
+          {/* Framer toolbar: search, "N items found", Sort by, filter. Search keeps the other params. */}
+          <div className="flex flex-wrap items-center justify-between gap-4">
+            <div className="flex flex-wrap items-center gap-4">
+              <form action={HAMPER_ITEMS_PATH} role="search" className="flex">
+                {Object.entries(query)
+                  .filter(([key, value]) => value && key !== "search" && key !== "page")
+                  .map(([key, value]) => (
+                    <input key={key} type="hidden" name={key} value={value} />
+                  ))}
+                <input
+                  type="search"
+                  name="search"
+                  defaultValue={query.search ?? ""}
+                  placeholder={t.search}
+                  aria-label={t.searchLabel}
+                  className="h-10 w-60 rounded-md border border-bistre/20 bg-white px-3 text-sm placeholder:text-bistre/50"
+                />
+              </form>
+              <p className="text-sm">{plural(t.found, pagination.total)}</p>
+            </div>
+            <div className="flex items-center gap-3">
+              <CatalogSort basePath={HAMPER_ITEMS_PATH} query={query} />
             <button
               type="button"
               onClick={() => setShowFilters((s) => !s)}
@@ -93,6 +110,7 @@ export function ItemsStep({ products, filters, pagination, query }: HamperItemsR
               <SlidersHorizontal className="size-4" strokeWidth={1.5} />
               {messages.shop.filter}
             </button>
+            </div>
           </div>
           {showFilters && (
             <CatalogFilterPanel basePath={HAMPER_ITEMS_PATH} filters={panelFilters} query={query} clearLabel={messages.shop.clearFilters} />

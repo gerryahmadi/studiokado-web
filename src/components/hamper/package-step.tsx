@@ -7,7 +7,7 @@ import { useMemo, useState } from "react";
 import { Price } from "@/components/price";
 import { useI18n } from "@/i18n/client";
 import { format } from "@/i18n/format";
-import { HAMPER_PLACEHOLDER_IMAGE, hamperItemsHref, isSoldOut, type HamperBox } from "@/lib/hamper-data";
+import { HAMPER_ITEMS_PATH, HAMPER_PLACEHOLDER_IMAGE, hamperStepHref, isSoldOut, type HamperBox } from "@/lib/hamper-data";
 import { useHamper } from "@/lib/hamper-store";
 import { cn } from "@/lib/utils";
 import { HamperHeader } from "./hamper-header";
@@ -24,11 +24,12 @@ const swatches: [RegExp, string][] = [
 ];
 const swatch = (name: string) => swatches.find(([re]) => re.test(name))?.[1] ?? "#cfc6bb";
 
-// Step 2a: the box. Boxes come as colour × size (each a packaging in the admin): pick a size card, then a
+// Step 1, Packaging: the box. Boxes come as colour × size (each a packaging in the admin): pick a size card, then a
 // colour chip. Sold-out combinations stay visible, marked, instead of disappearing.
 export function PackageStep({ boxes }: { boxes: HamperBox[] }) {
   const router = useRouter();
-  const { box: selected, selectBox, occasion } = useHamper();
+  const hamper = useHamper();
+  const { box: selected, selectBox, resumable, step } = hamper;
   const { t: messages } = useI18n();
   const t = messages.hamper.package;
 
@@ -58,6 +59,30 @@ export function PackageStep({ boxes }: { boxes: HamperBox[] }) {
   return (
     <div className="flex flex-col items-center gap-10">
       <HamperHeader current="package" />
+
+      {resumable && (
+        <div className="flex w-full max-w-[960px] flex-col gap-3 rounded-xl border border-[#e3d5bd] bg-[#fdf6ec] p-5 sm:flex-row sm:items-center sm:justify-between">
+          <div>
+            <p className="font-semibold">{messages.hamper.resume.title}</p>
+            <p className="text-sm text-bistre/70">{messages.hamper.resume.text}</p>
+          </div>
+          <div className="flex shrink-0 gap-2">
+            <button
+              type="button"
+              onClick={() => {
+                hamper.resume();
+                router.push(hamperStepHref(step));
+              }}
+              className="rounded-full bg-[#690000] px-5 py-2.5 text-sm text-white"
+            >
+              {messages.hamper.resume.continue}
+            </button>
+            <button type="button" onClick={hamper.reset} className="rounded-full border border-bistre/30 px-5 py-2.5 text-sm">
+              {messages.hamper.resume.restart}
+            </button>
+          </div>
+        </div>
+      )}
 
       <div className="flex w-full max-w-[960px] flex-col gap-10">
         <fieldset className="flex flex-col gap-4">
@@ -153,7 +178,7 @@ export function PackageStep({ boxes }: { boxes: HamperBox[] }) {
             onClick={() => {
               if (!current) return;
               selectBox(current);
-              router.push(hamperItemsHref(occasion));
+              router.push(HAMPER_ITEMS_PATH);
             }}
             className="h-14 rounded-full bg-[#690000] px-12 text-base text-white transition-opacity hover:opacity-90 disabled:cursor-not-allowed disabled:opacity-50"
           >

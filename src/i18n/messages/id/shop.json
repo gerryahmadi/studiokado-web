@@ -5,6 +5,17 @@
   "total": "{count} produk",
   "filter": "filter",
   "clearFilters": "Hapus filter",
+  "sort": {
+    "label": "Urutkan",
+    "options": {
+      "relevance": "Relevansi",
+      "newest": "Terbaru",
+      "price-asc": "Harga: rendah ke tinggi",
+      "price-desc": "Harga: tinggi ke rendah",
+      "name-asc": "Nama: A–Z",
+      "name-desc": "Nama: Z–A"
+    }
+  },
   "pagination": "Halaman",
   "empty": {
     "title": "Produk tidak ditemukan",
@@ -54,5 +65,10 @@
       }
     }
   },
-  "heading": "Quick Hampers untuk Setiap Momen"
+  "heading": "Quick Hampers untuk Setiap Momen",
+  "reviews": {
+    "eyebrow": "ULASAN PELANGGAN",
+    "title": "Kata Mereka",
+    "description": "Sekilas cerita dari pelanggan yang telah membeli hampers penuh makna dari kami."
+  }
 }

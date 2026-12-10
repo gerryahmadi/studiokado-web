@@ -5,11 +5,11 @@ import { shoppingPath } from "@/lib/home-data";
 import { CarouselSection } from "./carousel-section";
 
 export async function ShoppingPath() {
-  const { home, common } = await getDictionary();
+  const { home } = await getDictionary();
   const t = home.shoppingPath;
 
   return (
-    <CarouselSection eyebrow={t.eyebrow} title={t.title} description={t.description} labels={common.carousel}>
+    <CarouselSection eyebrow={t.eyebrow} title={t.title} description={t.description}>
       {shoppingPath.options.map((o) => (
         <Link
           key={o.href}
@@ -25,7 +25,7 @@ export async function ShoppingPath() {
           />
           <div className="absolute inset-0 bg-[linear-gradient(rgba(60,43,33,0)_37%,#3c2b21_87%)]" />
           <div className="relative z-10 flex flex-col p-8 text-white">
-            <p className="max-w-[15rem] text-sm font-medium">{t.options[o.key].label}</p>
+            <p className="max-w-[22rem] text-xl leading-snug">{t.options[o.key].label}</p>
             <span className="max-h-0 overflow-hidden text-sm underline underline-offset-4 opacity-0 transition-all group-hover:mt-3 group-hover:max-h-6 group-hover:opacity-100">
               {t.options[o.key].cta}
             </span>

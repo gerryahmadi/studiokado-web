@@ -21,7 +21,7 @@ export const aboutImages = {
 export const aboutAnchors = ["story", "services", "process", "team", "corporate", "faq"] as const;
 
 export const aboutServices = [
-  { key: "custom", href: "/create-hampers/occasion" },
+  { key: "custom", href: "/create-hampers/package" },
   { key: "quick", href: "/quick-hampers" },
   { key: "corporate", href: "/corporate-gift" },
   { key: "onboarding", href: null },

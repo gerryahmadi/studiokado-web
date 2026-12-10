@@ -104,23 +104,61 @@
       "restraint": "Menahan diri adalah kekuatan, bukan kelemahan"
     }
   },
+  "reviews": {
+    "eyebrow": "ULASAN PELANGGAN",
+    "title": "Ulasan Pelanggan",
+    "description": "Baca ulasan dari pelanggan yang sudah memesan di Studio Kado.",
+    "cta": "Belanja Favorit Pelanggan"
+  },
+  "faqHeading": {
+    "eyebrow": "BANTUAN",
+    "title": "Pertanyaan yang sering diajukan",
+    "description": "Temukan jawaban seputar pemesanan, pesan kado, pengiriman, dan pesanan corporate."
+  },
   "faq": {
-    "recipients": {
-      "q": "Apakah pengiriman dapat dilakukan langsung ke alamat para penerima?",
-      "a": "Ya, kami bisa mengurus pengirimannya untukmu. Kamu hanya perlu memberikan kami alamat-alamat para penerima. Kami juga bisa mengirimkan langsung ke kantormu."
+    "placeOrder": {
+      "q": "Bagaimana cara memesan?",
+      "a": "Pilih produk, tambahkan ke pesanan, lalu ikuti petunjuk checkout. Jika Anda butuh kado custom atau tidak bisa menyelesaikan checkout, hubungi Studio Kado melalui WhatsApp."
     },
-    "nationwide": {
-      "q": "Apakah bisa pengiriman keluar kota diluar Jakarta?",
-      "a": "Tentu, kami bisa kirim ke seluruh Indonesia bahkan ke daerah yang terpencil sekalipun."
+    "giftMessage": {
+      "q": "Apakah saya bisa menambahkan pesan pada kado?",
+      "a": "Pilihan pesan kado tergantung produk dan cara pemesanan. Cek halaman produk atau hubungi kami sebelum memesan."
     },
-    "international": {
-      "q": "Apakah bisa pengiriman keluar negeri?",
-      "a": "Tentu! Untuk info lebih lanjut bisa menghubungi tim kami melalu WhatsApp."
+    "deliveryArea": {
+      "q": "Studio Kado mengirim ke mana saja?",
+      "a": "Area pengiriman tergantung produk dan tujuan. Masukkan alamat pengiriman saat checkout atau hubungi kami untuk memastikan layanan ke lokasi Anda."
+    },
+    "deliveryTime": {
+      "q": "Berapa lama pengirimannya?",
+      "a": "Waktu pengiriman tergantung produk, tujuan, dan tanggal pemesanan. Hubungi kami sebelum memesan jika kado dibutuhkan pada tanggal tertentu."
+    },
+    "customise": {
+      "q": "Apakah hampers bisa dikustomisasi?",
+      "a": "Pilihan kustomisasi tergantung produk dan kebutuhan pesanan. Hubungi kami dengan info acara, item yang diinginkan, dan budget."
+    },
+    "bulkOrder": {
+      "q": "Bagaimana cara memesan untuk corporate atau dalam jumlah besar?",
+      "a": "Kirimkan info acara, perkiraan jumlah, budget, lokasi pengiriman, dan tanggal yang dibutuhkan melalui form permintaan corporate. Minimal pemesanan: 50+. Kami akan mengonfirmasi pilihan, harga, dan jadwal setelah meninjau brief Anda."
     }
+  },
+  "corporateOrders": {
+    "eyebrow": "PESANAN CORPORATE",
+    "title": "Merencanakan Acara Spesial?",
+    "description": "Ceritakan acara, jumlah, budget, dan tanggal pengirimannya. Kami akan membantu menyusun kebutuhan pesanan Anda.",
+    "cta": "Diskusikan Pesanan Corporate →"
   },
   "specialEvent": {
     "title": "Merencanakan Acara Spesial?",
     "description": "Butuh kado untuk 20, 50, atau bahkan 200 tamu? Kami akan membantu Anda membuat hampers personal untuk setiap momen.",
     "cta": "Mulai Konsultasi →"
+  },
+  "personalGift": {
+    "meta": {
+      "title": "Kado Personal",
+      "description": "Hampers terlaris, koleksi Bride Story, dan kado untuk ulang tahun, perpisahan, serta setiap momen personal."
+    },
+    "bestSelling": {
+      "title": "Hampers Terlaris Kami"
+    }
   }
 }

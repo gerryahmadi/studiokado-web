@@ -3,9 +3,7 @@
     "package": "Buat Hampers – Pilih Box",
     "items": "Buat Hampers – Pilih Isi",
     "card": "Buat Hampers – Pilih Kartu",
-    "review": "Buat Hampers – Ringkasan",
-    "occasion": "Buat Hampers – Acara",
-    "delivery": "Buat Hampers – Pengiriman"
+    "review": "Buat Hampers – Ringkasan"
   },
   "intro": {
     "package": {
@@ -24,31 +22,17 @@
       "description": "Pilih dari koleksi desain eksklusif kami yang telah dikurasi."
     },
     "review": {
-      "eyebrow": "Sentuhan Akhir",
-      "title": "",
-      "description": "Periksa box, kartu, dan pengiriman sebelum membayar."
-    },
-    "occasion": {
-      "eyebrow": "Mari Mulai dari",
-      "title": "Untuk Siapa",
-      "description": "Ceritakan acaranya dan siapa penerimanya — kami tampilkan isi dan ucapan kartu yang cocok."
-    },
-    "delivery": {
-      "eyebrow": "Hampir Selesai:",
-      "title": "Pengiriman",
-      "description": "Ke mana dan kapan box ini harus tiba? Masih bisa diubah saat checkout."
+      "eyebrow": "",
+      "title": "Sentuhan Akhir",
+      "description": "Periksa pilihan Anda sebelum menyelesaikan box."
     }
   },
   "steps": {
     "progress": "Progres",
-    "package": "Box",
+    "package": "Kemasan",
     "items": "Isi",
     "card": "Kartu",
-    "review": "Ringkasan",
-    "stepOf": "Langkah {current} dari {total}",
-    "occasion": "Acara",
-    "build": "Bangun Box",
-    "delivery": "Pengiriman"
+    "review": "Ringkasan"
   },
   "items": {
     "chooseBoxFirst": "Pilih box terlebih dahulu —",
@@ -63,58 +47,16 @@
     "doesntFit": "Tidak Muat",
     "inBox": "{count} di Box",
     "next": "Lanjut",
-    "allCategories": "Semua"
+    "allCategories": "Semua",
+    "search": "Cari sesuatu yang istimewa…",
+    "searchLabel": "Cari isi box"
   },
   "card": {
     "free": "Gratis",
     "select": "Pilih Kartu",
     "complete": "Selesaikan Box",
     "addCard": "Tambah kartu ucapan",
-    "noCard": "Tanpa kartu",
-    "next": "Lanjut: Pengiriman",
-    "ideas": "Ide ucapan",
-    "templates": {
-      "birthday": [
-        "Selamat ulang tahun! Semoga tahun ini penuh hal baik — kamu pantas mendapatkan semuanya.",
-        "Bertambah usia, bertambah bahagia. Semoga harimu menyenangkan!",
-        "Selamat ulang tahun, hari ini dan seterusnya selalu bahagia ya!"
-      ],
-      "wedding": [
-        "Selamat menempuh hidup baru! Semoga cinta dan tawa selalu menyertai kalian berdua.",
-        "Dua hati, satu perjalanan indah. Selamat untuk kedua mempelai!",
-        "Semoga cinta kalian makin kuat setiap tahunnya. Happy wedding!"
-      ],
-      "baby": [
-        "Selamat datang di dunia, si kecil! Selamat atas kelahiran buah hati.",
-        "Selamat atas anggota keluarga baru — semoga penuh cinta dan kebahagiaan!",
-        "Semoga si kecil sehat dan bahagia selalu, dan orang tuanya tetap cukup tidur!"
-      ],
-      "graduation": [
-        "Selamat wisuda! Bangga dengan semua yang sudah kamu capai.",
-        "Kamu berhasil! Selamat memulai babak baru.",
-        "Kerja keras terbayar — selamat atas kelulusannya!"
-      ],
-      "eid": [
-        "Selamat Hari Raya Idul Fitri. Mohon maaf lahir dan batin.",
-        "Selamat Lebaran untuk Anda sekeluarga, semoga penuh berkah dan kehangatan.",
-        "Taqabbalallahu minna wa minkum. Selamat Idul Fitri!"
-      ],
-      "christmas": [
-        "Selamat Natal dan Tahun Baru! Semoga musim ini penuh kehangatan dan sukacita.",
-        "Selamat Natal, semoga tahun baru membawa banyak kebahagiaan.",
-        "Salam hangat di musim liburan — terima kasih telah menjadi bagian dari tahun kami."
-      ],
-      "thanks": [
-        "Terima kasih banyak — kebaikanmu sangat berarti.",
-        "Sedikit tanda terima kasih untuk semua yang sudah kamu lakukan.",
-        "Bersyukur ada kamu, hari ini dan seterusnya. Terima kasih!"
-      ],
-      "justBecause": [
-        "Tidak perlu alasan — sekadar ingin bilang aku memikirkanmu hari ini.",
-        "Semoga box kecil ini bikin kamu tersenyum!",
-        "Mengirimkan sedikit kebahagiaan untukmu."
-      ]
-    }
+    "noCard": "Tanpa kartu"
   },
   "review": {
     "notStarted": "Anda belum mulai membuat hampers.",
@@ -130,23 +72,13 @@
     "subtotal": "Subtotal",
     "empty": "Box Anda masih kosong.",
     "addItems": "Tambah produk",
-    "occasion": "Acara",
-    "recipients": "Untuk",
     "card": "Kartu",
     "noCard": "Tanpa kartu",
-    "delivery": "Pengiriman",
-    "toMe": "Ke saya",
-    "toRecipient": "Ke {name}",
-    "date": "Tanggal kirim",
-    "address": "Alamat",
-    "dateMissing": "Tanggal kirim belum dipilih",
-    "datePassed": "Tanggal ini sudah tidak tersedia — pilih tanggal baru.",
-    "pay": "Lanjut ke Pembayaran",
     "whatsapp": "Pesan via WhatsApp",
     "whatsappHint": "Ingin dibantu tim kami? Kirim box ini ke kami lewat WhatsApp.",
     "whatsappIntro": "Halo Studiokado, saya ingin memesan hampers ini:",
     "shippingNote": "Ongkos kirim dihitung saat checkout.",
-    "complete": "Lanjut ke Pembayaran"
+    "complete": "Selesaikan Box"
   },
   "bar": {
     "adding": "Menambahkan…",
@@ -165,62 +97,11 @@
     "continue": "Lanjutkan",
     "restart": "Mulai dari awal"
   },
-  "occasion": {
-    "occasionLabel": "Acaranya apa?",
-    "recipientsLabel": "Untuk siapa?",
-    "recipientsHint": "Opsional — boleh pilih lebih dari satu",
-    "next": "Lanjut: Pilih Box",
-    "required": "Pilih acara untuk melanjutkan.",
-    "options": {
-      "birthday": "Ulang Tahun",
-      "wedding": "Pernikahan",
-      "baby": "Kelahiran Bayi",
-      "graduation": "Wisuda",
-      "eid": "Hari Raya",
-      "christmas": "Natal & Tahun Baru",
-      "thanks": "Terima Kasih",
-      "justBecause": "Just Because"
-    },
-    "recipients": {
-      "friend": "Teman",
-      "family": "Keluarga",
-      "partner": "Pasangan",
-      "colleague": "Rekan Kerja",
-      "client": "Klien Pribadi"
-    }
-  },
   "package": {
     "sizeLabel": "Ukuran box",
     "colorLabel": "Warna",
     "slots": "Muat hingga {count} slot",
     "next": "Lanjut: Isi Box",
     "unavailable": "Tidak tersedia dalam warna ini"
-  },
-  "delivery": {
-    "toLabel": "Kirim ke",
-    "toMe": "Saya",
-    "toMeHint": "Box dikirim ke Anda untuk diberikan langsung",
-    "toRecipient": "Penerima",
-    "toRecipientHint": "Kami kirim langsung ke penerima",
-    "dateLabel": "Tanggal kirim",
-    "today": "Hari ini",
-    "tomorrow": "Besok",
-    "pickDate": "Pilih tanggal",
-    "todayClosed": "Pengiriman di hari yang sama ditutup pukul 15.00 WIB.",
-    "nameMe": "Nama Anda",
-    "nameRecipient": "Nama penerima",
-    "phoneMe": "Nomor HP Anda",
-    "phoneRecipient": "Nomor HP penerima",
-    "addressLabel": "Alamat pengiriman",
-    "addressPlaceholder": "Ketik nama jalan, gedung, atau daerah…",
-    "addressHint": "Pilih alamat dari daftar agar area dan ongkos kirim bisa ditemukan.",
-    "zip": "Kode pos",
-    "searching": "Mencari…",
-    "notFound": "Tempat tidak ditemukan — coba alamat lain.",
-    "picked": "Area: {area}",
-    "notes": "Catatan untuk kurir (opsional)",
-    "next": "Lanjut: Ringkasan",
-    "required": "Mohon lengkapi kolom yang ditandai.",
-    "checkoutNote": "Data ini otomatis terisi di checkout, dan masih bisa diubah di sana."
   }
 }

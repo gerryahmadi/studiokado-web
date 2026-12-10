@@ -104,23 +104,61 @@
       "restraint": "Restraint is a strength, not a weakness"
     }
   },
+  "reviews": {
+    "eyebrow": "CUSTOMER FEEDBACK",
+    "title": "Customer Reviews",
+    "description": "Read feedback from customers who have ordered from Studio Kado.",
+    "cta": "Shop Customer Favourites"
+  },
+  "faqHeading": {
+    "eyebrow": "SUPPORT",
+    "title": "Frequently asked questions",
+    "description": "Find answers about ordering, gift messages, delivery, and corporate orders."
+  },
   "faq": {
-    "recipients": {
-      "q": "Can you ship directly to the recipients?",
-      "a": "Yes, we can handle the delivery for you. You will just need to provide us the addresses of each recipient. We can also ship to your office if you prefer this."
+    "placeOrder": {
+      "q": "How do I place an order?",
+      "a": "Choose a product, add it to your order, and follow the checkout instructions. If you need a custom gift or cannot complete checkout, contact Studio Kado via WhatsApp."
     },
-    "nationwide": {
-      "q": "Do you ship to cities outside of Jakarta?",
-      "a": "Of course, we ship nationwide throughout Indonesia even to the most remote areas :)"
+    "giftMessage": {
+      "q": "Can I add a message to my gift?",
+      "a": "Gift-message options depend on the product and ordering method. Check the product page or contact us before placing the order."
     },
-    "international": {
-      "q": "Can you do international deliveries?",
-      "a": "Sure! For further information please contact us via whatsapp directly."
+    "deliveryArea": {
+      "q": "Where does Studio Kado deliver?",
+      "a": "Delivery areas depend on the product and destination. Enter the delivery address at checkout or contact us to confirm service for your location."
+    },
+    "deliveryTime": {
+      "q": "How long does delivery take?",
+      "a": "Delivery timing depends on the product, destination, and order date. Contact us before ordering if the gift is needed by a specific date."
+    },
+    "customise": {
+      "q": "Can I customise a hamper?",
+      "a": "Custom options depend on the product and order requirements. Contact us with the occasion, preferred items, and budget."
+    },
+    "bulkOrder": {
+      "q": "How do I place a corporate or bulk order?",
+      "a": "Send us the occasion, estimated quantity, budget, delivery locations, and required date using the corporate enquiry form. Minimum order quantity: 50+. We will confirm available options, pricing, and schedule after reviewing the brief."
     }
+  },
+  "corporateOrders": {
+    "eyebrow": "CORPORATE ORDERS",
+    "title": "Planning a Special Event?",
+    "description": "Share the occasion, quantity, budget, and delivery date. We'll help you work out the order requirements.",
+    "cta": "Discuss a Corporate Order →"
   },
   "specialEvent": {
     "title": "Planning a Special Event?",
     "description": "Need gifts for 20, 50, or even 200 guests? We'll help you create personalized hampers for every occasion.",
     "cta": "Start Your Inquiry →"
+  },
+  "personalGift": {
+    "meta": {
+      "title": "Personal Gifts",
+      "description": "Best-selling hampers, the Bride Story collection and gifts for birthdays, farewells and every personal occasion."
+    },
+    "bestSelling": {
+      "title": "Our Best Selling Hampers"
+    }
   }
 }

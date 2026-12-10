@@ -1,5 +1,7 @@
+import { ArrowUpRight } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
+import { QuoteForm } from "@/components/corporate/quote-form";
 import { Faq } from "@/components/home/faq";
 import { Testimonials } from "@/components/home/testimonials";
 import { ReachMap } from "@/components/corporate/reach-map";
@@ -8,20 +10,28 @@ import { Reveal, WordReveal } from "@/components/shared/reveal";
 import { SectionLabel } from "@/components/shared/section-label";
 import { getDictionary } from "@/i18n/server";
 import {
+  corporateBriefHref,
   corporateHero,
   corporateProjectHref,
+  expertiseCards,
+  expertiseHref,
+  liveCategorySlugs,
+  processImage,
+  processSteps,
   corporateSpecialists,
   merchandiseHref,
   orderDetailCards,
+  orderDetailIcons,
   whatsappHref,
   whyUsCards,
+  whyUsIcons,
   type CorporateLandingResponse,
 } from "@/lib/corporate-data";
 
-function Heading({ label, title, description }: { label: string; title: string; description?: string }) {
+function Heading({ label, title, description }: { label?: string; title: string; description?: string }) {
   return (
     <Reveal className="mx-auto flex w-full max-w-3xl flex-col items-center gap-4 text-center">
-      <SectionLabel>{label}</SectionLabel>
+      {label && <SectionLabel>{label}</SectionLabel>}
       <WordReveal as="h2" text={title} className="font-heading text-2xl md:text-3xl" />
       {description && <WordReveal text={description} delay={0.3} stagger={0.02} className="max-w-[80%] leading-relaxed" />}
     </Reveal>
@@ -54,36 +64,55 @@ function Marquee({ logos, reverse = false }: { logos: string[]; reverse?: boolea
 }
 
 export async function CorporateLanding({ data }: { data: CorporateLandingResponse }) {
-  const t = (await getDictionary()).corporate;
+  const dictionary = await getDictionary();
+  const t = dictionary.corporate;
+  const liveCategories = liveCategorySlugs(dictionary);
   const logos = data.logos.map((l) => l.image);
   // Two rows of logos scrolling in opposite directions.
   const half = Math.ceil(logos.length / 2);
   const whatsapp = whatsappHref(data.whatsapp);
+  const heroImage = data.hero?.image ?? corporateHero.landingImage;
+  const heroImageMobile = data.hero?.image_mobile ?? heroImage;
+  const heroColor = data.hero?.color ?? corporateHero.landingColor;
 
   return (
     <div className="bg-white px-5 pt-[calc(var(--top-bar-h)+80px)]">
-      {/* Hero */}
-      {/* Full-bleed: cancels the page's 20px side padding. Image is the Framer banner, not the admin one. */}
-      <section className="relative -mx-5 flex min-h-[560px] items-end overflow-hidden p-6 md:h-[746px] md:p-[60px]">
-        <Image src={corporateHero.image} alt="" fill priority sizes="100vw" className="object-cover" />
-        <div className="absolute inset-x-0 bottom-0 h-[652px] max-h-full bg-gradient-to-t from-black/60 to-transparent" />
-        <div className="relative z-10 flex w-full flex-col gap-6 text-white">
+      {/* Hero: Framer layout (photo, dark-blue heading and text, white eyebrow). Image and text color come from the
+          admin (Banner Images > "Corporate Gift - hero (new site)"), the copy from the revamp_corporate page. */}
+      {/* Full-bleed: cancels the page's 20px side padding. */}
+      <section
+        className="relative -mx-5 flex min-h-[630px] items-end overflow-hidden p-5 pb-12 md:h-[746px] md:items-start md:px-[60px] md:pb-[60px] md:pt-6"
+        style={{ color: heroColor }}
+      >
+        <Image
+          src={heroImage}
+          alt=""
+          fill
+          priority
+          sizes="100vw"
+          className={`object-cover object-[40%_center] md:object-right ${heroImageMobile !== heroImage ? "hidden md:block" : ""}`}
+        />
+        {heroImageMobile !== heroImage && (
+          <Image src={heroImageMobile} alt="" fill priority sizes="100vw" className="object-cover md:hidden" />
+        )}
+        <div className="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-black/50 to-transparent" />
+        <div className="relative z-10 flex w-full flex-col gap-6">
           <div className="flex flex-col gap-4">
-            <WordReveal text={t.hero.eyebrow} />
+            <WordReveal text={t.hero.eyebrow} className="text-white" />
             <WordReveal
               as="h1"
               text={t.hero.title}
               delay={0.15}
               stagger={0.06}
-              className="max-w-4xl font-heading text-4xl leading-[1.2] md:text-[64px]"
+              className="max-w-[75%] font-heading text-2xl leading-[1.25] md:max-w-[520px] md:text-[64px] md:leading-[1.1]"
             />
-            <WordReveal text={t.hero.description} delay={0.5} stagger={0.015} className="max-w-[691px]" />
+            <WordReveal text={t.hero.description} delay={0.5} stagger={0.015} className="max-w-[75%] md:max-w-[480px]" />
           </div>
-          <Reveal delay={0.8} className="flex flex-wrap gap-4">
-            <Link href={corporateHero.primaryHref} className={`${button} bg-[#8b5e3c] text-white`}>
+          <Reveal delay={0.8} className="flex gap-4">
+            <Link href={corporateHero.primaryHref} className={`${button} whitespace-nowrap bg-white !px-5 text-sm text-bistre md:!px-[30px] md:text-base`}>
               {t.hero.primary}
             </Link>
-            <Link href={corporateHero.secondaryHref} className={`${button} border border-white text-white`}>
+            <Link href={corporateHero.secondaryHref} className={`${button} whitespace-nowrap border border-white !px-5 text-sm text-white md:!px-[30px] md:text-base`}>
               {t.hero.secondary}
             </Link>
           </Reveal>
@@ -105,34 +134,47 @@ export async function CorporateLanding({ data }: { data: CorporateLandingRespons
       {/* Why Studiokado */}
       <section className="mx-auto flex max-w-[1200px] flex-col gap-6 py-[100px] md:px-[60px]">
         <Heading label={t.whyUs.label} title={t.whyUs.title} />
-        <FeatureCards cards={whyUsCards.map((key) => t.whyUs.cards[key])} />
+        <FeatureCards cards={whyUsCards.map((key) => ({ ...t.whyUs.cards[key], icon: whyUsIcons[key] }))} />
       </section>
 
-      <Testimonials items={data.testimonials} className="bg-white px-0 py-[100px]" />
+      {/* Placed above the expertise cards on purpose (commit "Move testimonials above custom gift boxes");
+          Framer has it further down. */}
+      <Testimonials items={data.testimonials} heading={t.clientFeedback} className="bg-white px-0 py-[100px]" />
 
-      {/* Custom gift boxes: image grid of featured projects */}
+      {/* Our expertise: one card per gifting occasion ("IXUCG0wzS" in Framer) */}
       <section className="mx-auto flex max-w-[1200px] flex-col items-center gap-12 py-[100px] md:px-[60px]">
         <Heading label={t.customGifts.label} title={t.customGifts.title} description={t.customGifts.description} />
-        <div className="grid w-full max-w-[1080px] grid-cols-2 gap-4 md:grid-cols-4">
-          {data.featured_projects.map((p, i) => (
-            <Reveal key={p.slug} delay={(i % 4) * 0.1}>
-              <Link
-                href={corporateProjectHref(p.slug)}
-                aria-label={p.client}
-                className="group relative block aspect-[314/284] overflow-hidden bg-ivory"
-              >
-                {p.image && (
-                  <Image
-                    src={p.image}
-                    alt={p.client}
-                    fill
-                    sizes="(min-width: 768px) 25vw, 50vw"
-                    className="object-cover transition-transform duration-500 group-hover:scale-105"
-                  />
-                )}
-              </Link>
-            </Reveal>
-          ))}
+        <div className="grid w-full gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          {expertiseCards.map((card, i) => {
+            const copy = t.customGifts.cards[card.key];
+            return (
+              <Reveal key={card.key} delay={(i % 3) * 0.1}>
+                <Link
+                  href={expertiseHref(card.key, liveCategories)}
+                  className="group flex h-full flex-col gap-8 rounded-[20px] border border-sandwisp bg-white p-5"
+                >
+                  <div className="flex items-start gap-7">
+                    <div className="flex flex-1 flex-col gap-4">
+                      <h3 className="font-heading text-xl leading-snug">{copy.title}</h3>
+                      <p className="text-xs leading-relaxed">{copy.description}</p>
+                    </div>
+                    <span className="flex size-12 shrink-0 items-center justify-center rounded-full bg-ivory transition-colors group-hover:bg-aloeswood group-hover:text-white">
+                      <ArrowUpRight className="size-5" aria-hidden />
+                    </span>
+                  </div>
+                  <div className="relative mt-auto aspect-[305/240] overflow-hidden rounded-[20px]">
+                    <Image
+                      src={card.image}
+                      alt=""
+                      fill
+                      sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
+                      className="object-cover transition-transform duration-500 group-hover:scale-105"
+                    />
+                  </div>
+                </Link>
+              </Reveal>
+            );
+          })}
         </div>
         <a href={whatsapp} target="_blank" rel="noopener noreferrer" className={outlineCta}>
           {t.customGifts.cta}
@@ -140,10 +182,51 @@ export async function CorporateLanding({ data }: { data: CorporateLandingRespons
       </section>
 
       {/* Order details */}
-      <section className="mx-auto flex max-w-[1200px] flex-col gap-6 py-[100px] md:px-[60px]">
-        <Heading label={t.orderDetails.label} title={t.orderDetails.title} />
-        <FeatureCards cards={orderDetailCards.map((key) => t.orderDetails.cards[key])} />
+      <section className="bg-sandwisp px-6 py-[100px] md:px-[60px]">
+        <div className="mx-auto flex max-w-[1080px] flex-col gap-6">
+          <Heading label={t.orderDetails.label} title={t.orderDetails.title} />
+          <FeatureCards
+            variant="plain"
+            cards={orderDetailCards.map((key) => ({ ...t.orderDetails.cards[key], icon: orderDetailIcons[key] }))}
+          />
+        </div>
       </section>
+
+      {/* Success stories: featured projects from the CMS in Framer's "Card - A" style */}
+      {data.featured_projects.length > 0 && (
+        <section className="mx-auto flex max-w-[1200px] flex-col items-center gap-9 py-[100px] md:px-[60px]">
+          <Heading label={t.successStories.label} title={t.successStories.title} />
+          <div className="grid w-full grid-cols-2 gap-4 md:grid-cols-4">
+            {data.featured_projects.slice(0, 4).map((p, i) => (
+              <Reveal key={p.slug} delay={i * 0.1}>
+                <Link
+                  href={corporateProjectHref(p.slug)}
+                  className="group relative block aspect-[258/252] overflow-hidden rounded-lg bg-ivory"
+                >
+                  {p.image && (
+                    <Image
+                      src={p.image}
+                      alt={p.client}
+                      fill
+                      sizes="(min-width: 768px) 25vw, 50vw"
+                      className="object-cover transition-transform duration-500 group-hover:scale-105"
+                    />
+                  )}
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-transparent" />
+                  <div className="absolute inset-x-0 bottom-0 flex flex-col gap-1 p-5 text-white">
+                    <span className="text-lg font-bold leading-tight md:text-xl">{p.client}</span>
+                    <span className="text-sm">{p.category}</span>
+                    <span className="mt-1 text-sm underline-offset-4 group-hover:underline">{t.successStories.viewProject}</span>
+                  </div>
+                </Link>
+              </Reveal>
+            ))}
+          </div>
+          <Link href={corporateBriefHref()} className={outlineCta}>
+            {t.successStories.cta}
+          </Link>
+        </section>
+      )}
 
       {/* Merchandise ("Card - A" in Framer) */}
       <section className="mx-auto flex max-w-[1200px] flex-col items-center gap-9 pb-[100px] pt-20 md:px-[60px]">
@@ -176,6 +259,37 @@ export async function CorporateLanding({ data }: { data: CorporateLandingRespons
         </Link>
       </section>
 
+      {/* How to order in 4 steps */}
+      <section className="mx-auto grid max-w-[1200px] items-center gap-12 py-[100px] md:grid-cols-2 md:px-[60px]">
+        <Reveal className="flex flex-col items-start gap-8">
+          <div className="flex flex-col items-start gap-4">
+            <SectionLabel>{t.process.label}</SectionLabel>
+            <h2 className="font-heading text-2xl md:text-3xl">{t.process.title}</h2>
+          </div>
+          <div className="relative aspect-[475/366] w-full overflow-hidden rounded-[32px]">
+            <Image src={processImage} alt="" fill sizes="(min-width: 768px) 40vw, 100vw" className="object-cover" />
+          </div>
+        </Reveal>
+        <ol className="flex flex-col gap-8">
+          {processSteps.map((key, i) => (
+            <Reveal as="li" key={key} delay={i * 0.1} className="flex items-start gap-5">
+              <span className="flex h-12 w-[60px] shrink-0 items-center justify-center rounded-full bg-aloeswood font-heading text-2xl text-white">
+                {String(i + 1).padStart(2, "0")}
+              </span>
+              <div className="flex flex-col gap-3">
+                <h3 className="font-heading text-xl md:text-2xl">{t.process.steps[key].title}</h3>
+                <p className="leading-relaxed">{t.process.steps[key].description}</p>
+              </div>
+            </Reveal>
+          ))}
+        </ol>
+      </section>
+
+      {/* Delivery options. Framer has an empty image box under it; the reach map below fills that role. */}
+      <section className="mx-auto flex max-w-[1200px] flex-col pt-[100px] md:px-[60px]">
+        <Heading label={t.delivery.label} title={t.delivery.title} description={t.delivery.description} />
+      </section>
+
       {/* Reach */}
       <section className="mx-auto flex max-w-[1200px] flex-col items-center gap-12 py-[100px] md:px-[60px]">
         <Heading label={t.reach.label} title={t.reach.title} description={t.reach.description} />
@@ -185,7 +299,13 @@ export async function CorporateLanding({ data }: { data: CorporateLandingRespons
         </Reveal>
       </section>
 
-      <Faq items={data.faq} className="bg-white px-0" />
+      {/* Request a quote */}
+      <section id="quote" className="mx-auto flex max-w-[1200px] scroll-mt-32 flex-col gap-8 pb-[100px] pt-[50px] md:px-[60px]">
+        <Heading title={t.quote.title} description={t.quote.description} />
+        <QuoteForm t={t.quote} options={dictionary.brief.options} />
+      </section>
+
+      <Faq items={data.faq} heading={t.faqHeading} narrow className="bg-white px-0" />
 
       {/* Specialists */}
       <section className="mb-20 flex flex-col gap-4 rounded-xl bg-[#fbf8f4] px-6 py-9 md:px-8">

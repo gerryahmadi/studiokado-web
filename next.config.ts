@@ -32,6 +32,8 @@ const nextConfig: NextConfig = {
       { source: "/products/:slug", destination: "/p/:slug", permanent: true },
       // Personal inquiry form renamed (Framer path /form-inquiry-personal).
       { source: "/form-inquiry-personal/:path*", destination: "/inquiry-form", permanent: true },
+      // Framer's per-occasion page is not built yet; temporary so it can take the path back later.
+      { source: "/occasions-page", destination: "/quick-hampers", permanent: false },
       // The single sample project page became one page per project.
       { source: "/corporate-gift/detail", destination: "/corporate-gift/projects", permanent: false },
       // Old site's corporate URLs. Category pages kept their URL (/corporate-hampers/all-projects/<category>);
@@ -40,7 +42,10 @@ const nextConfig: NextConfig = {
       { source: "/corporate-hampers/all-projects", destination: "/corporate-gift/projects", permanent: true },
       { source: "/corporate-hampers/all-projects/:category/:slug", destination: "/corporate-gift/projects/:slug", permanent: true },
       // Create Hampers has no index page; the flow starts at the box step.
-      { source: "/create-hampers", destination: "/create-hampers/occasion", permanent: false },
+      { source: "/create-hampers", destination: "/create-hampers/package", permanent: false },
+      // The occasion and delivery steps were dropped to follow the Framer flow (delivery is asked at checkout).
+      { source: "/create-hampers/occasion", destination: "/create-hampers/package", permanent: false },
+      { source: "/create-hampers/delivery", destination: "/create-hampers/review", permanent: false },
     ];
   },
 };

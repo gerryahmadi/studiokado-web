@@ -5,8 +5,8 @@
     "titleSuffix": "Studiokado"
   },
   "topBar": {
-    "text": "Blooming Raya 🌸 Limited Lebaran Collection –",
-    "cta": "Shop Now"
+    "text": "Corporate Gifting Collection –",
+    "cta": "Explore Our Selection"
   },
   "nav": {
     "home": "Studiokado home",
@@ -43,6 +43,10 @@
     "estimate": "≈ {amount} · Payment is processed in IDR."
   },
   "footer": {
+    "tagline": "Hampers, custom gift boxes, and corporate gifts for personal and business occasions.",
+    "connectWithUs": "Connect with us",
+    "weAccept": "We accept",
+    "rights": "{year} Studiokado. All rights reserved.",
     "columns": {
       "company": "Company",
       "help": "Help",
@@ -51,6 +55,7 @@
     "links": {
       "aboutUs": "About us",
       "createHampers": "Create hampers",
+      "quickHampers": "Quick hampers",
       "corporateHampers": "Corporate hampers",
       "faqs": "FAQs",
       "becomeVendor": "Become a vendor",

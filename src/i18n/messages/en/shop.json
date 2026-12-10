@@ -5,6 +5,17 @@
   "total": "{count} total",
   "filter": "filter",
   "clearFilters": "Clear filters",
+  "sort": {
+    "label": "Sort by",
+    "options": {
+      "relevance": "Relevance",
+      "newest": "Newest",
+      "price-asc": "Price: low to high",
+      "price-desc": "Price: high to low",
+      "name-asc": "Name: A–Z",
+      "name-desc": "Name: Z–A"
+    }
+  },
   "pagination": "Pagination",
   "empty": {
     "title": "No items found",
@@ -54,5 +65,10 @@
       }
     }
   },
-  "heading": "Quick Gift Hampers for Every Occasion"
+  "heading": "Quick Gift Hampers for Every Occasion",
+  "reviews": {
+    "eyebrow": "CUSTOMER FEEDBACK",
+    "title": "What are they saying",
+    "description": "A glimpse of the customers who have purchased our thoughtful hampers."
+  }
 }

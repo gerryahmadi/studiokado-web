@@ -1,10 +1,11 @@
 "use client";
 
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import { useI18n } from "@/i18n/client";
-import type { ShopFilter, ShopQuery } from "@/lib/shop-data";
+import { SHOP_SORTS, type ShopFilter, type ShopQuery } from "@/lib/shop-data";
 
-// Filter chips and page links shared by Quick Hampers and the Create Hampers items step.
+// Filter chips, sort select and page links shared by Quick Hampers and the Create Hampers items step.
 // Filtering and paging happen in Laravel; every control is a link that changes the query string.
 // Changing a filter resets to page 1, like the Laravel filter form.
 export const catalogHref = (basePath: string, query: ShopQuery, changes: ShopQuery) => {
@@ -96,5 +97,29 @@ export function CatalogPagination({
         );
       })}
     </nav>
+  );
+}
+
+// "Sort by" select (Framer: Quick Hampers "Sort Relevance", Create Hampers "Sort by: A-Z").
+// Sorting happens in Laravel; picking an option rewrites the query string and resets to page 1.
+export function CatalogSort({ basePath, query }: { basePath: string; query: ShopQuery }) {
+  const t = useI18n().t.shop.sort;
+  const router = useRouter();
+  const options = t.options as Record<string, string>;
+  return (
+    <label className="flex items-center gap-2 text-sm">
+      <span className="text-[#030607]/60">{t.label}</span>
+      <select
+        value={query.sort ?? ""}
+        onChange={(e) => router.push(catalogHref(basePath, query, { sort: e.target.value || undefined }), { scroll: false })}
+        className="rounded-md border border-bistre/20 bg-white px-3 py-1.5 text-sm text-bistre"
+      >
+        {SHOP_SORTS.map((value) => (
+          <option key={value} value={value}>
+            {options[value || "relevance"]}
+          </option>
+        ))}
+      </select>
+    </label>
   );
 }

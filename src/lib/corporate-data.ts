@@ -4,6 +4,7 @@
 // The page copy has no CMS field in Laravel; it lives in the `corporate` dictionary
 // (src/i18n/messages/*/corporate.json). This file keeps the non-text config.
 
+import { Boxes, Clock, Headset, Palette, Tags, Truck } from "lucide-react";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/messages/en";
 import { laravelHeaders, laravelUrl } from "./api";
@@ -29,14 +30,40 @@ export const corporateContact = { email: "corporate@studiokado.co.id", whatsapp:
 
 export const corporateHero = {
   image: img("hero.png"), // used when no corporate banner is uploaded in the admin
+  // Landing hero when the admin has no "Corporate Gift - hero (new site)" banner: the Framer photo and text color.
+  landingImage: img("hero-framer.jpg"),
+  landingColor: "#0f3e98",
   primaryHref: "/corporate-gift/brief",
   // Laravel has no single catalog file; the merchandise catalog page stands in for it.
   secondaryHref: "/corporate-merchandise",
 };
 
 export const whyUsCards = ["brand", "logistics", "manager"] as const;
+// Icons of the Why Studiokado and Order details cards (Framer uses Palette, Truck, Headset; its order-details
+// cards only have placeholder icons, so these pick ones that fit each card).
+export const whyUsIcons = { brand: Palette, logistics: Truck, manager: Headset } as const;
+export const orderDetailIcons = { moq: Boxes, pricing: Tags, leadTime: Clock } as const;
 
 export const orderDetailCards = ["moq", "pricing", "leadTime"] as const;
+
+// "OUR EXPERTISE" cards (Framer frame IXUCG0wzS). Keys other than "all" are CorporateCategory slugs;
+// copy in corporate.customGifts.cards.
+export const expertiseCards = [
+  { key: "all", image: img("expertise-all.png") },
+  { key: "employee-welcome-kit", image: img("expertise-welcome-kit.png") },
+  { key: "company-anniversary", image: img("expertise-anniversary.png") },
+  { key: "company-events", image: img("expertise-event.png") },
+  { key: "employee-appreciation", image: img("expertise-employee.png") },
+  { key: "client-appreciation", image: img("expertise-client.png") },
+] as const;
+
+// A card opens its category page once that page is live, the portfolio otherwise.
+export const expertiseHref = (key: (typeof expertiseCards)[number]["key"], liveSlugs: string[]) =>
+  key !== "all" && liveSlugs.includes(key) ? corporateCategoryHref(key) : "/corporate-gift/projects";
+
+// "SEAMLESS PROCESS" steps; copy in corporate.process.steps.
+export const processSteps = ["brief", "quote", "approval", "delivery"] as const;
+export const processImage = img("process.png");
 
 export const merchandiseHref = "/corporate-merchandise";
 
@@ -73,6 +100,8 @@ export type CorporateProject = { slug: string; client: string; category: string;
 
 export type CorporateLandingResponse = {
   hero_image: string | null;
+  /** Admin: Banner Images > "Corporate Gift - hero (new site)"; color is the heading/text color. */
+  hero: { image: string | null; image_mobile: string | null; color: string | null } | null;
   whatsapp: string | null;
   logos: { image: string; link: string | null }[];
   featured_projects: CorporateProject[];

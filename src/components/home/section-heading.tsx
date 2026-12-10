@@ -15,7 +15,7 @@ export function SectionHeading({
   description: string;
 }) {
   return (
-    <Reveal className="mx-auto flex w-full max-w-[900px] flex-col items-center gap-3 text-center">
+    <Reveal className="mx-auto flex w-full max-w-[900px] flex-col items-center gap-3 text-center text-aloeswood">
       {eyebrow && <p className="text-sm">{eyebrow}</p>}
       {label && (
         <div className="mb-3">

@@ -18,10 +18,9 @@ const MAX_MESSAGE = 250;
 
 // "Popup card product" in Framer: preview + From / To / Message for the chosen card.
 function CardDialog({ card, onClose }: { card: HamperCard; onClose: () => void }) {
-  const { selectCard, note, occasion } = useHamper();
+  const { selectCard, note } = useHamper();
   const { t: messages } = useI18n();
   const t = messages.shop.giftNote;
-  const templates = (messages.hamper.card.templates as Record<string, string[]>)[occasion] ?? [];
   const [from, setFrom] = useState(note.from);
   const [to, setTo] = useState(note.to);
   const [message, setMessage] = useState(note.message);
@@ -82,27 +81,6 @@ function CardDialog({ card, onClose }: { card: HamperCard; onClose: () => void }
             {message.length}/{MAX_MESSAGE}
           </span>
         </div>
-        {templates.length > 0 && (
-          <div className="flex flex-col gap-2">
-            <p className="text-sm font-medium">{messages.hamper.card.ideas}</p>
-            <ul className="flex flex-col gap-2">
-              {templates.map((text) => (
-                <li key={text}>
-                  <button
-                    type="button"
-                    onClick={() => setMessage(text.slice(0, MAX_MESSAGE))}
-                    aria-pressed={message === text}
-                    className={`w-full rounded-lg border px-3 py-2 text-left text-sm transition-colors ${
-                      message === text ? "border-bistre bg-bistre/5" : "border-black/10 hover:border-bistre/40"
-                    }`}
-                  >
-                    {text}
-                  </button>
-                </li>
-              ))}
-            </ul>
-          </div>
-        )}
         <button
           type="submit"
           className="h-12 rounded-full bg-[#690000] text-white transition-opacity hover:opacity-90"
@@ -187,7 +165,7 @@ export function CardStep({ cards }: { cards: HamperCard[] }) {
         )}
       </div>
       {open && <CardDialog key={open.id} card={open} onClose={() => setOpen(null)} />}
-      <HamperBottomBar ctaLabel={`${t.hamper.card.next} →`} ctaHref={hamperStepHref("delivery")} requireItems />
+      <HamperBottomBar ctaLabel={t.hamper.card.complete} ctaHref={hamperStepHref("review")} showTotalInCta requireItems />
     </>
   );
 }
