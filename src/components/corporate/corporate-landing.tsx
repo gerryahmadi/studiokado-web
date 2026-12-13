@@ -19,7 +19,7 @@ import {
   processImage,
   processSteps,
   corporateSpecialists,
-  merchandiseHref,
+  // merchandiseHref, // for the hidden Merchandise section below
   orderDetailCards,
   orderDetailIcons,
   whatsappHref,
@@ -76,7 +76,7 @@ export async function CorporateLanding({ data }: { data: CorporateLandingRespons
   const heroColor = data.hero?.color ?? corporateHero.landingColor;
 
   return (
-    <div className="bg-white px-5 pt-[calc(var(--top-bar-h)+80px)]">
+    <div className="bg-[#fffef5] px-5 pt-[calc(var(--top-bar-h)+80px)]">
       {/* Hero: Framer layout (photo, dark-blue heading and text, white eyebrow). Image and text color come from the
           admin (Banner Images > "Corporate Gift - hero (new site)"), the copy from the revamp_corporate page. */}
       {/* Full-bleed: cancels the page's 20px side padding. */}
@@ -139,7 +139,7 @@ export async function CorporateLanding({ data }: { data: CorporateLandingRespons
 
       {/* Placed above the expertise cards on purpose (commit "Move testimonials above custom gift boxes");
           Framer has it further down. */}
-      <Testimonials items={data.testimonials} heading={t.clientFeedback} className="bg-white px-0 py-[100px]" />
+      <Testimonials items={data.testimonials} heading={t.clientFeedback} className="px-0 py-[100px]" />
 
       {/* Our expertise: one card per gifting occasion ("IXUCG0wzS" in Framer) */}
       <section className="mx-auto flex max-w-[1200px] flex-col items-center gap-12 py-[100px] md:px-[60px]">
@@ -151,7 +151,7 @@ export async function CorporateLanding({ data }: { data: CorporateLandingRespons
               <Reveal key={card.key} delay={(i % 3) * 0.1}>
                 <Link
                   href={expertiseHref(card.key, liveCategories)}
-                  className="group flex h-full flex-col gap-8 rounded-[20px] border border-sandwisp bg-white p-5"
+                  className="group flex h-full flex-col gap-8 rounded-[20px] border border-sandwisp p-5"
                 >
                   <div className="flex items-start gap-7">
                     <div className="flex flex-1 flex-col gap-4">
@@ -228,7 +228,8 @@ export async function CorporateLanding({ data }: { data: CorporateLandingRespons
         </section>
       )}
 
-      {/* Merchandise ("Card - A" in Framer) */}
+      {/* Merchandise ("Card - A"): hidden because the Framer page doesn't have it, kept for later use.
+          To show it again, remove this comment and restore the merchandiseHref import.
       <section className="mx-auto flex max-w-[1200px] flex-col items-center gap-9 pb-[100px] pt-20 md:px-[60px]">
         <Heading label={t.merchandise.label} title={t.merchandise.title} description={t.merchandise.description} />
         <div className="grid w-full max-w-[1080px] grid-cols-2 gap-4 md:flex md:h-[500px]">
@@ -258,6 +259,7 @@ export async function CorporateLanding({ data }: { data: CorporateLandingRespons
           {t.merchandise.cta}
         </Link>
       </section>
+      */}
 
       {/* How to order in 4 steps */}
       <section className="mx-auto grid max-w-[1200px] items-center gap-12 py-[100px] md:grid-cols-2 md:px-[60px]">
@@ -285,15 +287,13 @@ export async function CorporateLanding({ data }: { data: CorporateLandingRespons
         </ol>
       </section>
 
-      {/* Delivery options. Framer has an empty image box under it; the reach map below fills that role. */}
-      <section className="mx-auto flex max-w-[1200px] flex-col pt-[100px] md:px-[60px]">
-        <Heading label={t.delivery.label} title={t.delivery.title} description={t.delivery.description} />
-      </section>
-
-      {/* Reach */}
+      {/* Delivery options. Framer's image box under the copy holds the dotted world map; hovering it lights up
+          the countries Studiokado ships to. */}
       <section className="mx-auto flex max-w-[1200px] flex-col items-center gap-12 py-[100px] md:px-[60px]">
+        <Heading label={t.delivery.label} title={t.delivery.title} description={t.delivery.description} />
+        {/* The map's own heading isn't in Framer, hidden but kept for later use:
         <Heading label={t.reach.label} title={t.reach.title} description={t.reach.description} />
-        {/* Dotted world map; hovering it lights up the countries Studiokado ships to. */}
+        */}
         <Reveal className="w-full">
           <ReachMap />
         </Reveal>
@@ -305,7 +305,7 @@ export async function CorporateLanding({ data }: { data: CorporateLandingRespons
         <QuoteForm t={t.quote} options={dictionary.brief.options} />
       </section>
 
-      <Faq items={data.faq} heading={t.faqHeading} narrow className="bg-white px-0" />
+      <Faq items={data.faq} heading={t.faqHeading} narrow className="px-0" />
 
       {/* Specialists */}
       <section className="mb-20 flex flex-col gap-4 rounded-xl bg-[#fbf8f4] px-6 py-9 md:px-8">
@@ -315,7 +315,7 @@ export async function CorporateLanding({ data }: { data: CorporateLandingRespons
         </Reveal>
         <div className="grid gap-10 px-5 pb-5 md:grid-cols-2 md:gap-[52px]">
           {corporateSpecialists.map((p, i) => (
-            <Reveal key={p.name} delay={i * 0.15} className="flex flex-col items-center gap-6 sm:flex-row">
+            <Reveal key={p.name} delay={i * 0.15} className="flex flex-col items-center gap-6 sm:flex-row md:[&+&]:border-l md:[&+&]:border-bistre/20 md:[&+&]:pl-[52px]">
               <div className="relative aspect-[0.65] w-40 shrink-0 overflow-hidden rounded-full sm:w-[38%]">
                 <Image src={p.image} alt={p.name} fill sizes="200px" className="object-cover" />
               </div>
