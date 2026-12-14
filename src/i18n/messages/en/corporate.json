@@ -8,7 +8,7 @@
   "hero": {
     "eyebrow": "PREMIUM CORPORATE GIFTING",
     "title": "Premium Corporate Hampers & Custom Business Gifts",
-    "description": "We help businesses design and deliver memorable gifts for employees, VIP clients, and corporate events. Share your vision, and we’ll handle everything from curation to nationwide delivery.",
+    "description": "We help businesses design and deliver memorable gifts for employees, VIP clients, and corporate events. Share your vision, and we’ll handle everything from curation to worldwide and nationwide delivery.",
     "primary": "Request a Quote",
     "secondary": "Download Catalog"
   },
@@ -25,7 +25,7 @@
         "description": "Full customization, from the products inside and the packaging design to your company logo and greeting cards."
       },
       "logistics": {
-        "title": "Hassle-Free Logistics & Delivery",
+        "title": "Seamless Logistics & Delivery",
         "description": "Hundreds of recipients in different cities? Send us the list, and we’ll handle packing and multi-address delivery safely."
       },
       "manager": {
@@ -96,8 +96,8 @@
   },
   "delivery": {
     "label": "DELIVERY OPTIONS",
-    "title": "Nationwide Delivery & Multi-Address Shipping for Bulk Gifts",
-    "description": "Whether you need all gifts sent in bulk to your headquarters or shipped individually to hundreds of remote employees across the country, our fulfillment logistics team ensures they arrive safely and on schedule."
+    "title": "Worldwide & Nationwide Delivery with Multi-Address Shipping for Bulk Gifts",
+    "description": "Whether you need all gifts sent in bulk to your headquarters or shipped individually to hundreds of remote employees across the country or around the world, our fulfillment logistics team ensures they arrive safely and on schedule."
   },
   "clientFeedback": {
     "label": "CLIENT FEEDBACK",
@@ -134,7 +134,7 @@
       "requirements": "Requirements"
     },
     "privacy": "We'll use your details to respond to this request securely.",
-    "submit": "Request a Free Proposal",
+    "submit": "Request a Proposal",
     "sending": "Sending…",
     "error": "We couldn't send your request. Please try again or contact us on WhatsApp.",
     "successTitle": "Thank you — your request has been sent",

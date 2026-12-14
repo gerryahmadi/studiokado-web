@@ -8,7 +8,7 @@
   "hero": {
     "eyebrow": "CORPORATE GIFTING PREMIUM",
     "title": "Hampers Corporate Premium & Kado Bisnis Custom",
-    "description": "Kami membantu perusahaan merancang dan mengirimkan kado berkesan untuk karyawan, klien VIP, dan acara perusahaan. Sampaikan visi Anda, dan kami tangani semuanya mulai dari kurasi hingga pengiriman ke seluruh Indonesia.",
+    "description": "Kami membantu perusahaan merancang dan mengirimkan kado berkesan untuk karyawan, klien VIP, dan acara perusahaan. Sampaikan visi Anda, dan kami tangani semuanya mulai dari kurasi hingga pengiriman ke seluruh dunia dan seluruh Indonesia.",
     "primary": "Minta Penawaran",
     "secondary": "Unduh Katalog"
   },
@@ -96,7 +96,7 @@
   },
   "delivery": {
     "label": "OPSI PENGIRIMAN",
-    "title": "Pengiriman ke Seluruh Indonesia & Multi-Alamat untuk Kado Massal",
+    "title": "Pengiriman ke Seluruh Dunia & Seluruh Indonesia dengan Multi-Alamat untuk Kado Massal",
     "description": "Baik semua kado dikirim sekaligus ke kantor pusat maupun satu per satu ke ratusan karyawan di berbagai kota, tim logistik fulfillment kami memastikan semuanya tiba dengan aman dan tepat waktu."
   },
   "clientFeedback": {
@@ -134,7 +134,7 @@
       "requirements": "Kebutuhan"
     },
     "privacy": "Data Anda hanya kami gunakan untuk menanggapi permintaan ini dengan aman.",
-    "submit": "Minta Proposal Gratis",
+    "submit": "Minta Proposal",
     "sending": "Mengirim…",
     "error": "Permintaan Anda gagal terkirim. Silakan coba lagi atau hubungi kami via WhatsApp.",
     "successTitle": "Terima kasih — permintaan Anda sudah terkirim",
